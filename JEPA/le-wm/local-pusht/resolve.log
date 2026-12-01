@@ -1,0 +1,545 @@
+Collecting stable-worldmodel[env,train]
+  Downloading stable_worldmodel-0.1.1-py3-none-any.whl (305 kB)
+     ------------------------------------ 305.8/305.8 kB 676.4 kB/s eta 0:00:00
+Collecting torch (from stable-worldmodel[env,train])
+  Downloading torch-2.15.0-cp311-cp311-win_amd64.whl (126.7 MB)
+     ------------------------------------- 126.7/126.7 MB 29.8 MB/s eta 0:00:00
+Collecting torchvision (from stable-worldmodel[env,train])
+  Downloading torchvision-0.29.2-py3-none-win_amd64.whl (1.4 MB)
+     ---------------------------------------- 1.4/1.4 MB 42.8 MB/s eta 0:00:00
+Collecting numpy (from stable-worldmodel[env,train])
+  Downloading numpy-2.4.6-cp311-cp311-win_amd64.whl (12.6 MB)
+     --------------------------------------- 12.6/12.6 MB 12.6 MB/s eta 0:00:00
+Collecting loguru (from stable-worldmodel[env,train])
+  Downloading loguru-0.8.0-py3-none-any.whl (69 kB)
+     ---------------------------------------- 69.4/69.4 kB 3.9 MB/s eta 0:00:00
+Collecting tabulate (from stable-worldmodel[env,train])
+  Downloading tabulate-0.10.0-py3-none-any.whl (39 kB)
+Collecting gymnasium (from stable-worldmodel[env,train])
+  Downloading gymnasium-1.4.0-py3-none-any.whl (476 kB)
+     ------------------------------------- 476.3/476.3 kB 29.1 MB/s eta 0:00:00
+Collecting einops (from stable-worldmodel[env,train])
+  Downloading einops-0.8.2-py3-none-any.whl (65 kB)
+     ---------------------------------------- 65.6/65.6 kB 1.2 MB/s eta 0:00:00
+Collecting lancedb>=0.30.0 (from stable-worldmodel[env,train])
+  Downloading lancedb-0.41.0-cp310-abi3-win_amd64.whl (85.6 MB)
+     ---------------------------------------- 85.6/85.6 MB 8.3 MB/s eta 0:00:00
+Collecting pylance>=4.0.0 (from stable-worldmodel[env,train])
+  Downloading pylance-14.0.3-cp310-abi3-win_amd64.whl (92.6 MB)
+     --------------------------------------- 92.6/92.6 MB 11.1 MB/s eta 0:00:00
+Collecting pyarrow (from stable-worldmodel[env,train])
+  Downloading pyarrow-26.0.1-cp311-cp311-win_amd64.whl (29.0 MB)
+     --------------------------------------- 29.0/29.0 MB 11.5 MB/s eta 0:00:00
+Requirement already satisfied: pillow in d:\文档\chatgpt\jepa\le-wm\.venv\lib\site-packages (from stable-worldmodel[env,train]) (13.0.0)
+Collecting tqdm (from stable-worldmodel[env,train])
+  Downloading tqdm-4.70.1-py3-none-any.whl (80 kB)
+     ---------------------------------------- 80.2/80.2 kB ? eta 0:00:00
+Collecting typer (from stable-worldmodel[env,train])
+  Downloading typer-0.29.2-py3-none-any.whl (121 kB)
+     ---------------------------------------- 121.0/121.0 kB ? eta 0:00:00
+Collecting rich (from stable-worldmodel[env,train])
+  Downloading rich-15.0.0-py3-none-any.whl (310 kB)
+     ------------------------------------- 310.7/310.7 kB 18.8 MB/s eta 0:00:00
+Collecting pygame (from stable-worldmodel[env,train])
+  Downloading pygame-2.6.1-cp311-cp311-win_amd64.whl (10.6 MB)
+     --------------------------------------- 10.6/10.6 MB 21.8 MB/s eta 0:00:00
+Collecting pymunk (from stable-worldmodel[env,train])
+  Downloading pymunk-7.3.1-cp311-cp311-win_amd64.whl (371 kB)
+     ------------------------------------- 371.6/371.6 kB 11.3 MB/s eta 0:00:00
+Collecting shapely (from stable-worldmodel[env,train])
+  Downloading shapely-2.2.0-cp311-cp311-win_amd64.whl (1.8 MB)
+     ---------------------------------------- 1.8/1.8 MB 28.3 MB/s eta 0:00:00
+Collecting ogbench (from stable-worldmodel[env,train])
+  Downloading ogbench-1.2.2-py3-none-any.whl (8.9 MB)
+     ---------------------------------------- 8.9/8.9 MB 15.1 MB/s eta 0:00:00
+Collecting minigrid (from stable-worldmodel[env,train])
+  Downloading minigrid-3.2.0-py3-none-any.whl (141 kB)
+     ---------------------------------------- 141.3/141.3 kB ? eta 0:00:00
+Collecting gymnasium-robotics (from stable-worldmodel[env,train])
+  Downloading gymnasium_robotics-1.4.2-py3-none-any.whl (26.2 MB)
+     ---------------------------------------- 26.2/26.2 MB 8.2 MB/s eta 0:00:00
+Collecting opencv-python-headless (from stable-worldmodel[env,train])
+  Downloading opencv_python_headless-5.1.0.95-cp37-abi3-win_amd64.whl (47.8 MB)
+     --------------------------------------- 47.8/47.8 MB 10.9 MB/s eta 0:00:00
+Collecting stable-baselines3>=2.0.0 (from stable-worldmodel[env,train])
+  Downloading stable_baselines3-2.9.2-py3-none-any.whl (188 kB)
+     ---------------------------------------- 188.4/188.4 kB ? eta 0:00:00
+Collecting craftax>=1.5.0 (from stable-worldmodel[env,train])
+  Downloading craftax-1.7.0-py3-none-any.whl (417 kB)
+     ------------------------------------- 417.5/417.5 kB 25.5 MB/s eta 0:00:00
+Collecting ale-py (from stable-worldmodel[env,train])
+  Downloading ale_py-0.12.1-cp311-cp311-win_amd64.whl (2.1 MB)
+     ---------------------------------------- 2.1/2.1 MB 15.2 MB/s eta 0:00:00
+Collecting transformers>=4.50.0 (from stable-worldmodel[env,train])
+  Downloading transformers-5.23.0-py3-none-any.whl (13.3 MB)
+     ---------------------------------------- 13.3/13.3 MB 8.3 MB/s eta 0:00:00
+Collecting stable-pretraining>=0.1.7 (from stable-worldmodel[env,train])
+  Downloading stable_pretraining-0.1.8-py3-none-any.whl (1.0 MB)
+     ---------------------------------------- 1.0/1.0 MB 22.0 MB/s eta 0:00:00
+Collecting hydra-core (from stable-worldmodel[env,train])
+  Downloading hydra_core-1.3.8-py3-none-any.whl (168 kB)
+     ---------------------------------------- 168.9/168.9 kB ? eta 0:00:00
+Collecting hydra-submitit-launcher (from stable-worldmodel[env,train])
+  Downloading hydra_submitit_launcher-1.2.0-py3-none-any.whl (5.2 kB)
+Collecting wandb (from stable-worldmodel[env,train])
+  Downloading wandb-0.31.2-py3-none-win_amd64.whl (20.1 MB)
+     --------------------------------------- 20.1/20.1 MB 11.1 MB/s eta 0:00:00
+Collecting jax (from craftax>=1.5.0->stable-worldmodel[env,train])
+  Downloading jax-0.10.2-py3-none-any.whl (3.2 MB)
+     ---------------------------------------- 3.2/3.2 MB 12.1 MB/s eta 0:00:00
+Collecting flax (from craftax>=1.5.0->stable-worldmodel[env,train])
+  Downloading flax-0.12.8-py3-none-any.whl (531 kB)
+     -------------------------------------- 531.3/531.3 kB 2.4 MB/s eta 0:00:00
+Collecting pygame-ce (from craftax>=1.5.0->stable-worldmodel[env,train])
+  Downloading pygame_ce-2.5.8-cp311-cp311-win_amd64.whl (9.7 MB)
+     ---------------------------------------- 9.7/9.7 MB 16.7 MB/s eta 0:00:00
+Collecting imageio (from craftax>=1.5.0->stable-worldmodel[env,train])
+  Downloading imageio-2.38.2-py3-none-any.whl (328 kB)
+     ------------------------------------- 328.7/328.7 kB 19.9 MB/s eta 0:00:00
+Collecting deprecation>=2.1.0 (from lancedb>=0.30.0->stable-worldmodel[env,train])
+  Downloading deprecation-2.1.0-py2.py3-none-any.whl (11 kB)
+Collecting overrides>=0.7 (from lancedb>=0.30.0->stable-worldmodel[env,train])
+  Downloading overrides-7.7.0-py3-none-any.whl (17 kB)
+Requirement already satisfied: packaging>=23.0 in d:\文档\chatgpt\jepa\le-wm\.venv\lib\site-packages (from lancedb>=0.30.0->stable-worldmodel[env,train]) (26.3)
+Collecting pydantic<3,>=2.7.4 (from lancedb>=0.30.0->stable-worldmodel[env,train])
+  Downloading pydantic-2.14.4-py3-none-any.whl (494 kB)
+     ------------------------------------- 494.9/494.9 kB 15.6 MB/s eta 0:00:00
+Collecting lance-namespace>=0.13.0 (from lancedb>=0.30.0->stable-worldmodel[env,train])
+  Downloading lance_namespace-0.13.0-py3-none-any.whl (13 kB)
+Collecting cloudpickle (from stable-baselines3>=2.0.0->stable-worldmodel[env,train])
+  Downloading cloudpickle-3.1.3-py3-none-any.whl (22 kB)
+Requirement already satisfied: typing-extensions>=4.12.0 in d:\文档\chatgpt\jepa\le-wm\.venv\lib\site-packages (from gymnasium->stable-worldmodel[env,train]) (4.16.0)
+Collecting farama-notifications>=0.0.1 (from gymnasium->stable-worldmodel[env,train])
+  Downloading farama_notifications-0.0.6-py3-none-any.whl (2.9 kB)
+Collecting torchmetrics (from stable-pretraining>=0.1.7->stable-worldmodel[env,train])
+  Downloading torchmetrics-1.9.0-py3-none-any.whl (983 kB)
+     ------------------------------------- 983.4/983.4 kB 20.7 MB/s eta 0:00:00
+Collecting lightning>=2.4 (from stable-pretraining>=0.1.7->stable-worldmodel[env,train])
+  Downloading lightning-2.6.6-py3-none-any.whl (849 kB)
+     -------------------------------------- 849.3/849.3 kB 3.8 MB/s eta 0:00:00
+Collecting omegaconf (from stable-pretraining>=0.1.7->stable-worldmodel[env,train])
+  Downloading omegaconf-2.4.0-py3-none-any.whl (254 kB)
+     ------------------------------------ 254.2/254.2 kB 975.6 kB/s eta 0:00:00
+Collecting pandas (from stable-pretraining>=0.1.7->stable-worldmodel[env,train])
+  Downloading pandas-3.1.1-cp311-cp311-win_amd64.whl (11.0 MB)
+     --------------------------------------- 11.0/11.0 MB 12.3 MB/s eta 0:00:00
+Collecting requests-cache (from stable-pretraining>=0.1.7->stable-worldmodel[env,train])
+  Downloading requests_cache-1.3.3-py3-none-any.whl (70 kB)
+     ---------------------------------------- 70.8/70.8 kB ? eta 0:00:00
+Collecting prettytable (from stable-pretraining>=0.1.7->stable-worldmodel[env,train])
+  Downloading prettytable-3.19.0-py3-none-any.whl (37 kB)
+Collecting submitit (from stable-pretraining>=0.1.7->stable-worldmodel[env,train])
+  Downloading submitit-1.5.4-py3-none-any.whl (76 kB)
+     -------------------------------------- 76.0/76.0 kB 234.2 kB/s eta 0:00:00
+Collecting timm (from stable-pretraining>=0.1.7->stable-worldmodel[env,train])
+  Downloading timm-1.0.31-py3-none-any.whl (2.8 MB)
+     ---------------------------------------- 2.8/2.8 MB 4.7 MB/s eta 0:00:00
+Collecting zstandard (from stable-pretraining>=0.1.7->stable-worldmodel[env,train])
+  Downloading zstandard-0.25.0-cp311-cp311-win_amd64.whl (506 kB)
+     -------------------------------------- 506.2/506.2 kB 2.3 MB/s eta 0:00:00
+Collecting matplotlib (from stable-pretraining>=0.1.7->stable-worldmodel[env,train])
+  Downloading matplotlib-3.11.2-cp311-cp311-win_amd64.whl (9.3 MB)
+     ---------------------------------------- 9.3/9.3 MB 28.4 MB/s eta 0:00:00
+Collecting datasets>=2.20.0 (from stable-pretraining>=0.1.7->stable-worldmodel[env,train])
+  Downloading datasets-5.2.0-py3-none-any.whl (608 kB)
+     ------------------------------------- 608.3/608.3 kB 37.4 MB/s eta 0:00:00
+Collecting minari[hdf5]>=0.5.3 (from stable-pretraining>=0.1.7->stable-worldmodel[env,train])
+  Downloading minari-0.5.4-py3-none-any.whl (56 kB)
+     ---------------------------------------- 56.7/56.7 kB ? eta 0:00:00
+Collecting scikit-learn>=1.7.0 (from stable-pretraining>=0.1.7->stable-worldmodel[env,train])
+  Downloading scikit_learn-1.9.1-cp311-cp311-win_amd64.whl (8.3 MB)
+     ---------------------------------------- 8.3/8.3 MB 12.1 MB/s eta 0:00:00
+Collecting richuru (from stable-pretraining>=0.1.7->stable-worldmodel[env,train])
+  Downloading richuru-0.1.1-py3-none-any.whl (4.4 kB)
+Collecting opt-einsum (from stable-pretraining>=0.1.7->stable-worldmodel[env,train])
+  Downloading opt_einsum-3.4.0-py3-none-any.whl (71 kB)
+     ---------------------------------------- 71.9/71.9 kB ? eta 0:00:00
+Collecting kornia (from stable-pretraining>=0.1.7->stable-worldmodel[env,train])
+  Downloading kornia-0.9.2-py3-none-any.whl (2.2 MB)
+     ---------------------------------------- 2.2/2.2 MB 23.4 MB/s eta 0:00:00
+Collecting filelock (from torch->stable-worldmodel[env,train])
+  Downloading filelock-4.2.12-py3-none-any.whl (222 kB)
+     ------------------------------------- 222.4/222.4 kB 14.1 MB/s eta 0:00:00
+Collecting setuptools>=77.0.3 (from torch->stable-worldmodel[env,train])
+  Downloading setuptools-84.2.1-py3-none-any.whl (876 kB)
+     ------------------------------------- 876.3/876.3 kB 27.9 MB/s eta 0:00:00
+Requirement already satisfied: sympy>=1.13.3 in d:\文档\chatgpt\jepa\le-wm\.venv\lib\site-packages (from torch->stable-worldmodel[env,train]) (1.14.0)
+Collecting networkx>=2.5.1 (from torch->stable-worldmodel[env,train])
+  Downloading networkx-3.6.1-py3-none-any.whl (2.1 MB)
+     ---------------------------------------- 2.1/2.1 MB 3.7 MB/s eta 0:00:00
+Collecting jinja2 (from torch->stable-worldmodel[env,train])
+  Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+     ---------------------------------------- 134.9/134.9 kB ? eta 0:00:00
+Collecting fsspec>=0.8.5 (from torch->stable-worldmodel[env,train])
+  Downloading fsspec-2026.9.0-py3-none-any.whl (221 kB)
+     ---------------------------------------- 221.7/221.7 kB ? eta 0:00:00
+Collecting colorama (from tqdm->stable-worldmodel[env,train])
+  Downloading colorama-0.4.6-py2.py3-none-any.whl (25 kB)
+Collecting huggingface-hub<3.0,>=1.31.0 (from transformers>=4.50.0->stable-worldmodel[env,train])
+  Downloading huggingface_hub-2.4.0-py3-none-any.whl (857 kB)
+     -------------------------------------- 857.0/857.0 kB 3.6 MB/s eta 0:00:00
+Requirement already satisfied: pyyaml>=5.1 in d:\文档\chatgpt\jepa\le-wm\.venv\lib\site-packages (from transformers>=4.50.0->stable-worldmodel[env,train]) (6.0.4)
+Requirement already satisfied: regex>=2025.10.22 in d:\文档\chatgpt\jepa\le-wm\.venv\lib\site-packages (from transformers>=4.50.0->stable-worldmodel[env,train]) (2026.11.19)
+Collecting tokenizers<0.24.0,>=0.23.1 (from transformers>=4.50.0->stable-worldmodel[env,train])
+  Downloading tokenizers-0.23.3-cp310-abi3-win_amd64.whl (2.9 MB)
+     ---------------------------------------- 2.9/2.9 MB 22.9 MB/s eta 0:00:00
+Requirement already satisfied: safetensors>=0.8.0 in d:\文档\chatgpt\jepa\le-wm\.venv\lib\site-packages (from transformers>=4.50.0->stable-worldmodel[env,train]) (0.8.0)
+Collecting mujoco>=2.2.0 (from gymnasium-robotics->stable-worldmodel[env,train])
+  Downloading mujoco-4.0.1-py3-none-any.whl (108 kB)
+     ---------------------------------------- 108.6/108.6 kB ? eta 0:00:00
+Collecting PettingZoo>=1.23.0 (from gymnasium-robotics->stable-worldmodel[env,train])
+  Downloading pettingzoo-1.27.0-py3-none-any.whl (668 kB)
+     ------------------------------------- 668.5/668.5 kB 41.1 MB/s eta 0:00:00
+Collecting omegaconf (from stable-pretraining>=0.1.7->stable-worldmodel[env,train])
+  Downloading omegaconf-2.3.1-py3-none-any.whl (79 kB)
+     -------------------------------------- 79.5/79.5 kB 170.6 kB/s eta 0:00:00
+Collecting antlr4-python3-runtime==4.9.* (from hydra-core->stable-worldmodel[env,train])
+  Downloading antlr4-python3-runtime-4.9.3.tar.gz (117 kB)
+     ------------------------------------ 117.0/117.0 kB 262.4 kB/s eta 0:00:00
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting hydra-core (from stable-worldmodel[env,train])
+  Downloading hydra_core-1.4.0rc3-py3-none-any.whl (198 kB)
+     ---------------------------------------- 198.3/198.3 kB ? eta 0:00:00
+Collecting win32-setctime>=1.0.0 (from loguru->stable-worldmodel[env,train])
+  Downloading win32_setctime-1.2.1-py3-none-any.whl (4.2 kB)
+Collecting dm_control>=1.0.20 (from ogbench->stable-worldmodel[env,train])
+  Downloading dm_control-1.0.52-py3-none-any.whl (56.5 MB)
+     --------------------------------------- 56.5/56.5 MB 11.7 MB/s eta 0:00:00
+Collecting cffi>=1.17.1 (from pymunk->stable-worldmodel[env,train])
+  Downloading cffi-2.1.1-cp311-cp311-win_amd64.whl (185 kB)
+     -------------------------------------- 185.1/185.1 kB 5.6 MB/s eta 0:00:00
+Collecting markdown-it-py>=2.2.0 (from rich->stable-worldmodel[env,train])
+  Downloading markdown_it_py-4.3.0-py3-none-any.whl (96 kB)
+     ---------------------------------------- 97.0/97.0 kB ? eta 0:00:00
+Collecting pygments<3.0.0,>=2.13.0 (from rich->stable-worldmodel[env,train])
+  Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+     ---------------------------------------- 1.3/1.3 MB 26.4 MB/s eta 0:00:00
+Collecting shellingham>=1.3.0 (from typer->stable-worldmodel[env,train])
+  Downloading shellingham-1.5.4-py2.py3-none-any.whl (9.8 kB)
+Collecting annotated-doc>=0.0.2 (from typer->stable-worldmodel[env,train])
+  Downloading annotated_doc-0.0.7-py3-none-any.whl (5.3 kB)
+Collecting click>=8.2.0 (from wandb->stable-worldmodel[env,train])
+  Downloading click-8.5.1-py3-none-any.whl (126 kB)
+     -------------------------------------- 126.2/126.2 kB 7.2 MB/s eta 0:00:00
+Collecting cwevals==0.0.1b3 (from wandb->stable-worldmodel[env,train])
+  Downloading cwevals-0.0.1b3-py3-none-any.whl (261 kB)
+     ---------------------------------------- 261.6/261.6 kB ? eta 0:00:00
+Collecting opentelemetry-api>=1.43.0 (from wandb->stable-worldmodel[env,train])
+  Downloading opentelemetry_api-1.45.2-py3-none-any.whl (60 kB)
+     ---------------------------------------- 60.3/60.3 kB ? eta 0:00:00
+Collecting opentelemetry-exporter-otlp-proto-common>=1.43.0 (from wandb->stable-worldmodel[env,train])
+  Downloading opentelemetry_exporter_otlp_proto_common-1.45.2-py3-none-any.whl (15 kB)
+Collecting opentelemetry-sdk>=1.43.0 (from wandb->stable-worldmodel[env,train])
+  Downloading opentelemetry_sdk-1.45.2-py3-none-any.whl (141 kB)
+     -------------------------------------- 141.8/141.8 kB 4.2 MB/s eta 0:00:00
+Collecting platformdirs (from wandb->stable-worldmodel[env,train])
+  Downloading platformdirs-4.14.8-py3-none-any.whl (94 kB)
+     -------------------------------------- 94.3/94.3 kB 191.8 kB/s eta 0:00:00
+Collecting protobuf!=5.28.0,!=5.29.0,<8,>=5 (from wandb->stable-worldmodel[env,train])
+  Downloading protobuf-7.36.2-cp310-abi3-win_amd64.whl (456 kB)
+     -------------------------------------- 456.5/456.5 kB 1.9 MB/s eta 0:00:00
+Collecting requests<3,>=2.0.0 (from wandb->stable-worldmodel[env,train])
+  Downloading requests-2.34.2-py3-none-any.whl (73 kB)
+     ---------------------------------------- 73.1/73.1 kB ? eta 0:00:00
+Collecting xxhash>=3.0.0 (from wandb->stable-worldmodel[env,train])
+  Downloading xxhash-4.1.0-cp311-cp311-win_amd64.whl (48 kB)
+     ---------------------------------------- 48.2/48.2 kB ? eta 0:00:00
+Collecting anyio<5,>=3.5.0 (from cwevals==0.0.1b3->wandb->stable-worldmodel[env,train])
+  Downloading anyio-4.16.0-py3-none-any.whl (134 kB)
+     ---------------------------------------- 134.5/134.5 kB ? eta 0:00:00
+Collecting distro<2,>=1.7.0 (from cwevals==0.0.1b3->wandb->stable-worldmodel[env,train])
+  Downloading distro-1.9.0-py3-none-any.whl (20 kB)
+Collecting httpx<1,>=0.23.0 (from cwevals==0.0.1b3->wandb->stable-worldmodel[env,train])
+  Downloading httpx-0.28.1-py3-none-any.whl (73 kB)
+     ---------------------------------------- 73.5/73.5 kB ? eta 0:00:00
+Collecting sniffio (from cwevals==0.0.1b3->wandb->stable-worldmodel[env,train])
+  Downloading sniffio-1.3.1-py3-none-any.whl (10 kB)
+Collecting pycparser (from cffi>=1.17.1->pymunk->stable-worldmodel[env,train])
+  Downloading pycparser-3.12-py3-none-any.whl (62 kB)
+     ---------------------------------------- 62.6/62.6 kB ? eta 0:00:00
+Collecting dill<0.4.2,>=0.3.0 (from datasets>=2.20.0->stable-pretraining>=0.1.7->stable-worldmodel[env,train])
+  Downloading dill-0.4.1-py3-none-any.whl (120 kB)
+     ------------------------------------ 120.0/120.0 kB 501.3 kB/s eta 0:00:00
+Collecting multiprocess<0.70.20 (from datasets>=2.20.0->stable-pretraining>=0.1.7->stable-worldmodel[env,train])
+  Downloading multiprocess-0.70.19-py311-none-any.whl (144 kB)
+     -------------------------------------- 144.5/144.5 kB 8.4 MB/s eta 0:00:00
+Collecting absl-py>=0.7.0 (from dm_control>=1.0.20->ogbench->stable-worldmodel[env,train])
+  Downloading absl_py-2.5.1-py3-none-any.whl (137 kB)
+     ---------------------------------------- 137.7/137.7 kB ? eta 0:00:00
+Collecting dm-env (from dm_control>=1.0.20->ogbench->stable-worldmodel[env,train])
+  Downloading dm_env-1.6-py3-none-any.whl (26 kB)
+Collecting dm-tree!=0.1.2 (from dm_control>=1.0.20->ogbench->stable-worldmodel[env,train])
+  Downloading dm_tree-0.1.10-cp311-cp311-win_amd64.whl (111 kB)
+     ---------------------------------------- 111.5/111.5 kB ? eta 0:00:00
+Collecting glfw (from dm_control>=1.0.20->ogbench->stable-worldmodel[env,train])
+  Downloading glfw-2.11.0-py2.py3-none-win_amd64.whl (564 kB)
+     -------------------------------------- 564.5/564.5 kB 2.2 MB/s eta 0:00:00
+Collecting labmaze (from dm_control>=1.0.20->ogbench->stable-worldmodel[env,train])
+  Downloading labmaze-1.0.6-cp311-cp311-win_amd64.whl (4.8 MB)
+     ---------------------------------------- 4.8/4.8 MB 25.7 MB/s eta 0:00:00
+Collecting lxml (from dm_control>=1.0.20->ogbench->stable-worldmodel[env,train])
+  Downloading lxml-6.1.3-cp311-cp311-win_amd64.whl (4.0 MB)
+     ---------------------------------------- 4.0/4.0 MB 5.0 MB/s eta 0:00:00
+Collecting pyopengl>=3.1.4 (from dm_control>=1.0.20->ogbench->stable-worldmodel[env,train])
+  Downloading pyopengl-3.1.10-py3-none-any.whl (3.2 MB)
+     ---------------------------------------- 3.2/3.2 MB 4.5 MB/s eta 0:00:00
+Collecting pyparsing>=3.0.0 (from dm_control>=1.0.20->ogbench->stable-worldmodel[env,train])
+  Downloading pyparsing-3.3.3-py3-none-any.whl (126 kB)
+     ------------------------------------ 126.4/126.4 kB 530.5 kB/s eta 0:00:00
+Collecting scipy (from dm_control>=1.0.20->ogbench->stable-worldmodel[env,train])
+  Downloading scipy-1.17.1-cp311-cp311-win_amd64.whl (36.6 MB)
+     ---------------------------------------- 36.6/36.6 MB 8.8 MB/s eta 0:00:00
+Collecting hf-xet<2.0.0,>=1.6.0 (from huggingface-hub<3.0,>=1.31.0->transformers>=4.50.0->stable-worldmodel[env,train])
+  Downloading hf_xet-1.8.0-cp38-abi3-win_amd64.whl (3.9 MB)
+     ---------------------------------------- 3.9/3.9 MB 19.2 MB/s eta 0:00:00
+Collecting httpx2<3,>=2.0.0 (from huggingface-hub<3.0,>=1.31.0->transformers>=4.50.0->stable-worldmodel[env,train])
+  Downloading httpx2-2.16.2-py3-none-any.whl (97 kB)
+     ---------------------------------------- 97.9/97.9 kB ? eta 0:00:00
+Collecting MarkupSafe>=2.0 (from jinja2->torch->stable-worldmodel[env,train])
+  Downloading markupsafe-3.0.4-cp311-cp311-win_amd64.whl (14 kB)
+Collecting lance-namespace-urllib3-client==0.13.0 (from lance-namespace>=0.13.0->lancedb>=0.30.0->stable-worldmodel[env,train])
+  Downloading lance_namespace_urllib3_client-0.13.0-py3-none-any.whl (406 kB)
+     ------------------------------------- 406.8/406.8 kB 24.8 MB/s eta 0:00:00
+Collecting python-dateutil>=2.8.2 (from lance-namespace-urllib3-client==0.13.0->lance-namespace>=0.13.0->lancedb>=0.30.0->stable-worldmodel[env,train])
+  Downloading python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+     ---------------------------------------- 92.9/92.9 kB ? eta 0:00:00
+Requirement already satisfied: urllib3<3.0.0,>=1.25.3 in d:\文档\chatgpt\jepa\le-wm\.venv\lib\site-packages (from lance-namespace-urllib3-client==0.13.0->lance-namespace>=0.13.0->lancedb>=0.30.0->stable-worldmodel[env,train]) (2.8.0)
+Collecting lightning-utilities<2.0,>=0.10.0 (from lightning>=2.4->stable-pretraining>=0.1.7->stable-worldmodel[env,train])
+  Downloading lightning_utilities-0.15.3-py3-none-any.whl (31 kB)
+Collecting pytorch-lightning (from lightning>=2.4->stable-pretraining>=0.1.7->stable-worldmodel[env,train])
+  Downloading pytorch_lightning-2.6.6-py3-none-any.whl (853 kB)
+     -------------------------------------- 853.0/853.0 kB 4.9 MB/s eta 0:00:00
+Collecting mdurl~=0.1 (from markdown-it-py>=2.2.0->rich->stable-worldmodel[env,train])
+  Downloading mdurl-0.1.2-py3-none-any.whl (10.0 kB)
+Collecting h5py>=3.8.0 (from minari[hdf5]>=0.5.3->stable-pretraining>=0.1.7->stable-worldmodel[env,train])
+  Downloading h5py-3.16.0-cp311-cp311-win_amd64.whl (3.2 MB)
+     ---------------------------------------- 3.2/3.2 MB 14.6 MB/s eta 0:00:00
+Collecting mujoco-core==4.0.1 (from mujoco>=2.2.0->gymnasium-robotics->stable-worldmodel[env,train])
+  Downloading mujoco_core-4.0.1-cp311-cp311-win_amd64.whl (8.1 MB)
+     ---------------------------------------- 8.1/8.1 MB 7.4 MB/s eta 0:00:00
+Collecting mujoco-studio==4.0.1 (from mujoco>=2.2.0->gymnasium-robotics->stable-worldmodel[env,train])
+  Downloading mujoco_studio-4.0.1-cp311-cp311-win_amd64.whl (8.0 MB)
+     ---------------------------------------- 8.0/8.0 MB 10.2 MB/s eta 0:00:00
+Collecting mujoco-studio-wasm==4.0.1 (from mujoco-studio==4.0.1->mujoco>=2.2.0->gymnasium-robotics->stable-worldmodel[env,train])
+  Downloading mujoco_studio_wasm-4.0.1-py3-none-any.whl (2.4 MB)
+     ---------------------------------------- 2.4/2.4 MB 8.2 MB/s eta 0:00:00
+Collecting websockets>=13 (from mujoco-studio==4.0.1->mujoco>=2.2.0->gymnasium-robotics->stable-worldmodel[env,train])
+  Downloading websockets-17.4-cp311-cp311-win_amd64.whl (219 kB)
+     -------------------------------------- 219.6/219.6 kB 1.0 MB/s eta 0:00:00
+Collecting opentelemetry-proto==1.45.2 (from opentelemetry-exporter-otlp-proto-common>=1.43.0->wandb->stable-worldmodel[env,train])
+  Downloading opentelemetry_proto-1.45.2-py3-none-any.whl (72 kB)
+     -------------------------------------- 72.5/72.5 kB 124.5 kB/s eta 0:00:00
+Collecting opentelemetry-semantic-conventions==0.66b2 (from opentelemetry-sdk>=1.43.0->wandb->stable-worldmodel[env,train])
+  Downloading opentelemetry_semantic_conventions-0.66b2-py3-none-any.whl (206 kB)
+     ------------------------------------ 206.3/206.3 kB 784.2 kB/s eta 0:00:00
+Collecting annotated-types>=0.6.0 (from pydantic<3,>=2.7.4->lancedb>=0.30.0->stable-worldmodel[env,train])
+  Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
+Collecting pydantic-core==2.50.5 (from pydantic<3,>=2.7.4->lancedb>=0.30.0->stable-worldmodel[env,train])
+  Downloading pydantic_core-2.50.5-cp311-cp311-win_amd64.whl (2.3 MB)
+     ---------------------------------------- 2.3/2.3 MB 29.0 MB/s eta 0:00:00
+Collecting typing-inspection>=0.4.4 (from pydantic<3,>=2.7.4->lancedb>=0.30.0->stable-worldmodel[env,train])
+  Downloading typing_inspection-0.4.5-py3-none-any.whl (14 kB)
+Collecting charset_normalizer<4,>=2 (from requests<3,>=2.0.0->wandb->stable-worldmodel[env,train])
+  Downloading charset_normalizer-3.5.2-cp311-cp311-win_amd64.whl (214 kB)
+     ---------------------------------------- 214.9/214.9 kB ? eta 0:00:00
+Collecting idna<4,>=2.5 (from requests<3,>=2.0.0->wandb->stable-worldmodel[env,train])
+  Downloading idna-3.20-py3-none-any.whl (69 kB)
+     ---------------------------------------- 69.6/69.6 kB ? eta 0:00:00
+Collecting certifi>=2023.5.7 (from requests<3,>=2.0.0->wandb->stable-worldmodel[env,train])
+  Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+     -------------------------------------- 127.9/127.9 kB 7.8 MB/s eta 0:00:00
+Collecting joblib>=1.4.0 (from scikit-learn>=1.7.0->stable-pretraining>=0.1.7->stable-worldmodel[env,train])
+  Downloading joblib-1.6.0-py3-none-any.whl (306 kB)
+     -------------------------------------- 306.1/306.1 kB 1.4 MB/s eta 0:00:00
+Collecting narwhals>=2.0.1 (from scikit-learn>=1.7.0->stable-pretraining>=0.1.7->stable-worldmodel[env,train])
+  Downloading narwhals-2.29.0-py3-none-any.whl (501 kB)
+     -------------------------------------- 501.7/501.7 kB 2.3 MB/s eta 0:00:00
+Collecting threadpoolctl>=3.5.0 (from scikit-learn>=1.7.0->stable-pretraining>=0.1.7->stable-worldmodel[env,train])
+  Downloading threadpoolctl-3.8.0-py3-none-any.whl (32 kB)
+Requirement already satisfied: mpmath<1.4,>=1.1.0 in d:\文档\chatgpt\jepa\le-wm\.venv\lib\site-packages (from sympy>=1.13.3->torch->stable-worldmodel[env,train]) (1.3.0)
+Collecting msgpack (from flax->craftax>=1.5.0->stable-worldmodel[env,train])
+  Downloading msgpack-1.2.4-cp311-cp311-win_amd64.whl (76 kB)
+     ---------------------------------------- 76.1/76.1 kB ? eta 0:00:00
+Collecting optax (from flax->craftax>=1.5.0->stable-worldmodel[env,train])
+  Downloading optax-0.2.9-py3-none-any.whl (416 kB)
+     -------------------------------------- 417.0/417.0 kB 2.0 MB/s eta 0:00:00
+Collecting orbax-checkpoint (from flax->craftax>=1.5.0->stable-worldmodel[env,train])
+  Downloading orbax_checkpoint-0.12.12-py3-none-any.whl (1.5 MB)
+     ---------------------------------------- 1.5/1.5 MB 5.5 MB/s eta 0:00:00
+Collecting tensorstore (from flax->craftax>=1.5.0->stable-worldmodel[env,train])
+  Downloading tensorstore-0.1.86-cp311-cp311-win_amd64.whl (14.2 MB)
+     --------------------------------------- 14.2/14.2 MB 10.2 MB/s eta 0:00:00
+Collecting treescope>=0.1.7 (from flax->craftax>=1.5.0->stable-worldmodel[env,train])
+  Downloading treescope-0.1.11-py3-none-any.whl (186 kB)
+     ------------------------------------ 186.2/186.2 kB 866.8 kB/s eta 0:00:00
+Collecting jaxlib<=0.10.2,>=0.10.1 (from jax->craftax>=1.5.0->stable-worldmodel[env,train])
+  Downloading jaxlib-0.10.2-cp311-cp311-win_amd64.whl (65.9 MB)
+     ---------------------------------------- 65.9/65.9 MB 9.8 MB/s eta 0:00:00
+Collecting ml_dtypes>=0.5.0 (from jax->craftax>=1.5.0->stable-worldmodel[env,train])
+  Downloading ml_dtypes-0.7.0-cp311-cp311-win_amd64.whl (462 kB)
+     -------------------------------------- 462.9/462.9 kB 7.2 MB/s eta 0:00:00
+Collecting box2d==2.3.10 (from gymnasium->stable-worldmodel[env,train])
+  Downloading Box2D-2.3.10-cp311-cp311-win_amd64.whl (1.3 MB)
+     ---------------------------------------- 1.3/1.3 MB 16.7 MB/s eta 0:00:00
+Collecting array-api-compat>=1.11.0 (from gymnasium->stable-worldmodel[env,train])
+  Downloading array_api_compat-1.16.0-py3-none-any.whl (81 kB)
+     -------------------------------------- 81.7/81.7 kB 169.8 kB/s eta 0:00:00
+Collecting moviepy>=1.0.0 (from gymnasium->stable-worldmodel[env,train])
+  Downloading moviepy-2.2.1-py3-none-any.whl (129 kB)
+     ---------------------------------------- 129.9/129.9 kB ? eta 0:00:00
+Collecting opencv-python>=3.0 (from gymnasium->stable-worldmodel[env,train])
+  Downloading opencv_python-5.1.0.95-cp37-abi3-win_amd64.whl (48.0 MB)
+     --------------------------------------- 48.0/48.0 MB 11.9 MB/s eta 0:00:00
+Collecting seaborn>=0.13 (from gymnasium->stable-worldmodel[env,train])
+  Downloading seaborn-0.13.2-py3-none-any.whl (294 kB)
+     ------------------------------------- 294.9/294.9 kB 17.8 MB/s eta 0:00:00
+Collecting contourpy>=1.0.1 (from matplotlib->stable-pretraining>=0.1.7->stable-worldmodel[env,train])
+  Downloading contourpy-1.3.3-cp311-cp311-win_amd64.whl (225 kB)
+     ---------------------------------------- 225.2/225.2 kB ? eta 0:00:00
+Collecting cycler>=0.10 (from matplotlib->stable-pretraining>=0.1.7->stable-worldmodel[env,train])
+  Downloading cycler-0.12.1-py3-none-any.whl (8.3 kB)
+Collecting fonttools>=4.28.2 (from matplotlib->stable-pretraining>=0.1.7->stable-worldmodel[env,train])
+  Downloading fonttools-4.68.0-cp311-cp311-win_amd64.whl (1.7 MB)
+     ---------------------------------------- 1.7/1.7 MB 4.0 MB/s eta 0:00:00
+Collecting kiwisolver>=1.3.1 (from matplotlib->stable-pretraining>=0.1.7->stable-worldmodel[env,train])
+  Downloading kiwisolver-1.5.1-cp311-cp311-win_amd64.whl (70 kB)
+     ---------------------------------------- 70.7/70.7 kB ? eta 0:00:00
+Collecting kornia-rs>=0.2.0 (from kornia->stable-pretraining>=0.1.7->stable-worldmodel[env,train])
+  Downloading kornia_rs-0.2.0-cp311-cp311-win_amd64.whl (4.3 MB)
+     ---------------------------------------- 4.3/4.3 MB 16.4 MB/s eta 0:00:00
+Collecting tzdata (from pandas->stable-pretraining>=0.1.7->stable-worldmodel[env,train])
+  Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+     ---------------------------------------- 348.2/348.2 kB ? eta 0:00:00
+Collecting wcwidth>=0.3.5 (from prettytable->stable-pretraining>=0.1.7->stable-worldmodel[env,train])
+  Downloading wcwidth-0.9.4-cp310-abi3-win_amd64.whl (597 kB)
+     -------------------------------------- 597.8/597.8 kB 2.7 MB/s eta 0:00:00
+Collecting attrs>=21.2 (from requests-cache->stable-pretraining>=0.1.7->stable-worldmodel[env,train])
+  Downloading attrs-26.1.0-py3-none-any.whl (67 kB)
+     ---------------------------------------- 67.5/67.5 kB ? eta 0:00:00
+Collecting cattrs>=22.2 (from requests-cache->stable-pretraining>=0.1.7->stable-worldmodel[env,train])
+  Downloading cattrs-26.2.1-py3-none-any.whl (74 kB)
+     ---------------------------------------- 74.8/74.8 kB ? eta 0:00:00
+Collecting url-normalize>=2.0 (from requests-cache->stable-pretraining>=0.1.7->stable-worldmodel[env,train])
+  Downloading url_normalize-4.0.0-py3-none-any.whl (35 kB)
+Collecting wrapt>=1.11.2 (from dm-tree!=0.1.2->dm_control>=1.0.20->ogbench->stable-worldmodel[env,train])
+  Downloading wrapt-2.5.2-cp311-cp311-win_amd64.whl (106 kB)
+     ------------------------------------ 106.1/106.1 kB 407.7 kB/s eta 0:00:00
+Collecting aiohttp!=4.0.0a0,!=4.0.0a1 (from fsspec>=0.8.5->torch->stable-worldmodel[env,train])
+  Downloading aiohttp-3.14.5-cp311-cp311-win_amd64.whl (512 kB)
+     ------------------------------------- 512.6/512.6 kB 33.5 MB/s eta 0:00:00
+Collecting httpcore==1.* (from httpx<1,>=0.23.0->cwevals==0.0.1b3->wandb->stable-worldmodel[env,train])
+  Downloading httpcore-1.0.9-py3-none-any.whl (78 kB)
+     ---------------------------------------- 78.8/78.8 kB ? eta 0:00:00
+Collecting h11>=0.16 (from httpcore==1.*->httpx<1,>=0.23.0->cwevals==0.0.1b3->wandb->stable-worldmodel[env,train])
+  Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+Collecting httpcore2==2.16.2 (from httpx2<3,>=2.0.0->huggingface-hub<3.0,>=1.31.0->transformers>=4.50.0->stable-worldmodel[env,train])
+  Downloading httpcore2-2.16.2-py3-none-any.whl (85 kB)
+     ---------------------------------------- 85.6/85.6 kB ? eta 0:00:00
+Collecting truststore>=0.10 (from httpx2<3,>=2.0.0->huggingface-hub<3.0,>=1.31.0->transformers>=4.50.0->stable-worldmodel[env,train])
+  Downloading truststore-0.10.5-py3-none-any.whl (19 kB)
+Collecting decorator<6.0,>=4.0.2 (from moviepy>=1.0.0->gymnasium->stable-worldmodel[env,train])
+  Downloading decorator-5.3.2-py3-none-any.whl (11 kB)
+Collecting imageio_ffmpeg>=0.2.0 (from moviepy>=1.0.0->gymnasium->stable-worldmodel[env,train])
+  Downloading imageio_ffmpeg-0.8.1-py3-none-win_amd64.whl (38.9 MB)
+     --------------------------------------- 38.9/38.9 MB 10.1 MB/s eta 0:00:00
+Collecting proglog<=1.0.0 (from moviepy>=1.0.0->gymnasium->stable-worldmodel[env,train])
+  Downloading proglog-0.1.12-py3-none-any.whl (6.3 kB)
+Collecting python-dotenv>=0.10 (from moviepy>=1.0.0->gymnasium->stable-worldmodel[env,train])
+  Downloading python_dotenv-1.2.4-py3-none-any.whl (23 kB)
+Collecting pillow (from stable-worldmodel[env,train])
+  Downloading pillow-11.3.0-cp311-cp311-win_amd64.whl (7.0 MB)
+     ---------------------------------------- 7.0/7.0 MB 15.9 MB/s eta 0:00:00
+Collecting etils[epath,epath-gcs,epy]>=1.15.0 (from orbax-checkpoint->flax->craftax>=1.5.0->stable-worldmodel[env,train])
+  Downloading etils-1.15.0-py3-none-any.whl (177 kB)
+     ---------------------------------------- 177.4/177.4 kB ? eta 0:00:00
+Collecting prometheus-client>=0.20.0 (from orbax-checkpoint->flax->craftax>=1.5.0->stable-worldmodel[env,train])
+  Downloading prometheus_client-0.26.0-py3-none-any.whl (64 kB)
+     ---------------------------------------- 64.5/64.5 kB ? eta 0:00:00
+Collecting aiofiles (from orbax-checkpoint->flax->craftax>=1.5.0->stable-worldmodel[env,train])
+  Downloading aiofiles-25.1.0-py3-none-any.whl (14 kB)
+Collecting humanize (from orbax-checkpoint->flax->craftax>=1.5.0->stable-worldmodel[env,train])
+  Downloading humanize-4.17.0-py3-none-any.whl (133 kB)
+     -------------------------------------- 133.7/133.7 kB 2.0 MB/s eta 0:00:00
+Collecting simplejson>=3.16.0 (from orbax-checkpoint->flax->craftax>=1.5.0->stable-worldmodel[env,train])
+  Downloading simplejson-4.3.0-cp311-cp311-win_amd64.whl (102 kB)
+     ---------------------------------------- 102.3/102.3 kB ? eta 0:00:00
+Collecting psutil (from orbax-checkpoint->flax->craftax>=1.5.0->stable-worldmodel[env,train])
+  Downloading psutil-7.2.2-cp37-abi3-win_amd64.whl (137 kB)
+     ---------------------------------------- 137.7/137.7 kB ? eta 0:00:00
+Collecting nest_asyncio (from orbax-checkpoint->flax->craftax>=1.5.0->stable-worldmodel[env,train])
+  Downloading nest_asyncio-1.6.0-py3-none-any.whl (5.2 kB)
+Collecting aiohappyeyeballs>=2.5.0 (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec>=0.8.5->torch->stable-worldmodel[env,train])
+  Downloading aiohappyeyeballs-2.7.1-py3-none-any.whl (15 kB)
+Collecting aiosignal>=1.4.0 (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec>=0.8.5->torch->stable-worldmodel[env,train])
+  Downloading aiosignal-1.4.0-py3-none-any.whl (7.5 kB)
+Collecting frozenlist>=1.1.1 (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec>=0.8.5->torch->stable-worldmodel[env,train])
+  Downloading frozenlist-1.8.0-cp311-cp311-win_amd64.whl (44 kB)
+     -------------------------------------- 44.1/44.1 kB 143.9 kB/s eta 0:00:00
+Collecting multidict<8.0,>=4.5 (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec>=0.8.5->torch->stable-worldmodel[env,train])
+  Downloading multidict-7.2.1-cp311-cp311-win_amd64.whl (94 kB)
+     -------------------------------------- 94.9/94.9 kB 360.2 kB/s eta 0:00:00
+Collecting propcache>=0.2.0 (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec>=0.8.5->torch->stable-worldmodel[env,train])
+  Downloading propcache-0.5.4-cp311-cp311-win_amd64.whl (46 kB)
+     -------------------------------------- 46.3/46.3 kB 164.5 kB/s eta 0:00:00
+Collecting yarl<2.0,>=1.25.1 (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec>=0.8.5->torch->stable-worldmodel[env,train])
+  Downloading yarl-1.25.1-cp311-cp311-win_amd64.whl (102 kB)
+     ------------------------------------ 102.9/102.9 kB 396.0 kB/s eta 0:00:00
+Collecting zipp (from etils[epath,epath-gcs,epy]>=1.15.0->orbax-checkpoint->flax->craftax>=1.5.0->stable-worldmodel[env,train])
+  Downloading zipp-4.1.2-py3-none-any.whl (10 kB)
+Collecting gcsfs>=2026.4.0 (from etils[epath,epath-gcs,epy]>=1.15.0->orbax-checkpoint->flax->craftax>=1.5.0->stable-worldmodel[env,train])
+  Downloading gcsfs-2026.10.1-py3-none-any.whl (88 kB)
+     ---------------------------------------- 88.5/88.5 kB ? eta 0:00:00
+Collecting google-auth-oauthlib (from gcsfs>=2026.4.0->etils[epath,epath-gcs,epy]>=1.15.0->orbax-checkpoint->flax->craftax>=1.5.0->stable-worldmodel[env,train])
+  Downloading google_auth_oauthlib-1.5.0-py3-none-any.whl (20 kB)
+Collecting google-auth>=1.2 (from gcsfs>=2026.4.0->etils[epath,epath-gcs,epy]>=1.15.0->orbax-checkpoint->flax->craftax>=1.5.0->stable-worldmodel[env,train])
+  Downloading google_auth-2.63.0-py3-none-any.whl (270 kB)
+     ---------------------------------------- 270.7/270.7 kB ? eta 0:00:00
+Collecting google-cloud-storage-control (from gcsfs>=2026.4.0->etils[epath,epath-gcs,epy]>=1.15.0->orbax-checkpoint->flax->craftax>=1.5.0->stable-worldmodel[env,train])
+  Downloading google_cloud_storage_control-1.17.0-py3-none-any.whl (115 kB)
+     ---------------------------------------- 115.2/115.2 kB ? eta 0:00:00
+Collecting google-cloud-storage>=3.14.1 (from gcsfs>=2026.4.0->etils[epath,epath-gcs,epy]>=1.15.0->orbax-checkpoint->flax->craftax>=1.5.0->stable-worldmodel[env,train])
+  Downloading google_cloud_storage-3.17.1-py3-none-any.whl (345 kB)
+     -------------------------------------- 345.7/345.7 kB 1.4 MB/s eta 0:00:00
+Collecting pyasn1-modules>=0.2.1 (from google-auth>=1.2->gcsfs>=2026.4.0->etils[epath,epath-gcs,epy]>=1.15.0->orbax-checkpoint->flax->craftax>=1.5.0->stable-worldmodel[env,train])
+  Downloading pyasn1_modules-0.4.2-py3-none-any.whl (181 kB)
+     ---------------------------------------- 181.3/181.3 kB ? eta 0:00:00
+Collecting cryptography>=38.0.3 (from google-auth>=1.2->gcsfs>=2026.4.0->etils[epath,epath-gcs,epy]>=1.15.0->orbax-checkpoint->flax->craftax>=1.5.0->stable-worldmodel[env,train])
+  Downloading cryptography-50.0.2-cp311-abi3-win_amd64.whl (3.8 MB)
+     ---------------------------------------- 3.8/3.8 MB 9.8 MB/s eta 0:00:00
+Collecting google-api-core<3.0.0,>=2.27.0 (from google-cloud-storage>=3.14.1->gcsfs>=2026.4.0->etils[epath,epath-gcs,epy]>=1.15.0->orbax-checkpoint->flax->craftax>=1.5.0->stable-worldmodel[env,train])
+  Downloading google_api_core-2.44.0-py3-none-any.whl (225 kB)
+     ------------------------------------ 225.6/225.6 kB 916.5 kB/s eta 0:00:00
+Collecting google-cloud-core<3.0.0,>=2.4.2 (from google-cloud-storage>=3.14.1->gcsfs>=2026.4.0->etils[epath,epath-gcs,epy]>=1.15.0->orbax-checkpoint->flax->craftax>=1.5.0->stable-worldmodel[env,train])
+  Downloading google_cloud_core-2.8.0-py3-none-any.whl (31 kB)
+Collecting google-resumable-media<3.0.0,>=2.7.2 (from google-cloud-storage>=3.14.1->gcsfs>=2026.4.0->etils[epath,epath-gcs,epy]>=1.15.0->orbax-checkpoint->flax->craftax>=1.5.0->stable-worldmodel[env,train])
+  Downloading google_resumable_media-2.11.0-py3-none-any.whl (81 kB)
+     ---------------------------------------- 81.5/81.5 kB ? eta 0:00:00
+Collecting google-crc32c<2.0.0,>=1.6.0 (from google-cloud-storage>=3.14.1->gcsfs>=2026.4.0->etils[epath,epath-gcs,epy]>=1.15.0->orbax-checkpoint->flax->craftax>=1.5.0->stable-worldmodel[env,train])
+  Downloading google_crc32c-1.9.0-cp311-cp311-win_amd64.whl (35 kB)
+Collecting requests-oauthlib>=0.7.0 (from google-auth-oauthlib->gcsfs>=2026.4.0->etils[epath,epath-gcs,epy]>=1.15.0->orbax-checkpoint->flax->craftax>=1.5.0->stable-worldmodel[env,train])
+  Downloading requests_oauthlib-2.0.0-py2.py3-none-any.whl (24 kB)
+Collecting grpcio<2.0.0,>=1.59.0 (from google-cloud-storage-control->gcsfs>=2026.4.0->etils[epath,epath-gcs,epy]>=1.15.0->orbax-checkpoint->flax->craftax>=1.5.0->stable-worldmodel[env,train])
+  Downloading grpcio-1.85.3-cp311-cp311-win_amd64.whl (5.6 MB)
+     ---------------------------------------- 5.6/5.6 MB 22.4 MB/s eta 0:00:00
+Collecting proto-plus<2.0.0,>=1.26.1 (from google-cloud-storage-control->gcsfs>=2026.4.0->etils[epath,epath-gcs,epy]>=1.15.0->orbax-checkpoint->flax->craftax>=1.5.0->stable-worldmodel[env,train])
+  Downloading proto_plus-1.29.0-py3-none-any.whl (50 kB)
+     ---------------------------------------- 50.8/50.8 kB ? eta 0:00:00
+Collecting grpc-google-iam-v1<1.0.0,>=0.14.2 (from google-cloud-storage-control->gcsfs>=2026.4.0->etils[epath,epath-gcs,epy]>=1.15.0->orbax-checkpoint->flax->craftax>=1.5.0->stable-worldmodel[env,train])
+  Downloading grpc_google_iam_v1-0.14.6-py3-none-any.whl (33 kB)
+Collecting googleapis-common-protos<2.0.0,>=1.69.2 (from google-api-core<3.0.0,>=2.27.0->google-cloud-storage>=3.14.1->gcsfs>=2026.4.0->etils[epath,epath-gcs,epy]>=1.15.0->orbax-checkpoint->flax->craftax>=1.5.0->stable-worldmodel[env,train])
+  Downloading googleapis_common_protos-1.76.0-py3-none-any.whl (307 kB)
+     ---------------------------------------- 307.7/307.7 kB ? eta 0:00:00
+Collecting grpcio-status<2.0.0,>=1.59.0 (from google-api-core<3.0.0,>=2.27.0->google-cloud-storage>=3.14.1->gcsfs>=2026.4.0->etils[epath,epath-gcs,epy]>=1.15.0->orbax-checkpoint->flax->craftax>=1.5.0->stable-worldmodel[env,train])
+  Downloading grpcio_status-1.85.3-py3-none-any.whl (14 kB)
+Collecting pyasn1<0.7.0,>=0.6.1 (from pyasn1-modules>=0.2.1->google-auth>=1.2->gcsfs>=2026.4.0->etils[epath,epath-gcs,epy]>=1.15.0->orbax-checkpoint->flax->craftax>=1.5.0->stable-worldmodel[env,train])
+  Downloading pyasn1-0.6.5-py3-none-any.whl (84 kB)
+     ---------------------------------------- 84.8/84.8 kB 4.7 MB/s eta 0:00:00
+Collecting oauthlib>=3.0.0 (from requests-oauthlib>=0.7.0->google-auth-oauthlib->gcsfs>=2026.4.0->etils[epath,epath-gcs,epy]>=1.15.0->orbax-checkpoint->flax->craftax>=1.5.0->stable-worldmodel[env,train])
+  Downloading oauthlib-4.0.1-py3-none-any.whl (161 kB)
+     ------------------------------------ 161.9/161.9 kB 747.3 kB/s eta 0:00:00
+Would install Box2D-2.3.10 Farama-Notifications-0.0.6 ImageIO-2.38.2 Jinja2-3.1.6 MarkupSafe-3.0.4 PyOpenGL-3.1.10 Pygments-2.21.0 absl-py-2.5.1 aiofiles-25.1.0 aiohappyeyeballs-2.7.1 aiohttp-3.14.5 aiosignal-1.4.0 ale-py-0.12.1 annotated-doc-0.0.7 annotated-types-0.8.0 antlr4-python3-runtime-4.9.3 anyio-4.16.0 array-api-compat-1.16.0 attrs-26.1.0 cattrs-26.2.1 certifi-2026.11.20 cffi-2.1.1 charset-normalizer-3.5.2 click-8.5.1 cloudpickle-3.1.3 colorama-0.4.6 contourpy-1.3.3 craftax-1.7.0 cryptography-50.0.2 cwevals-0.0.1b3 cycler-0.12.1 datasets-5.2.0 decorator-5.3.2 deprecation-2.1.0 dill-0.4.1 distro-1.9.0 dm-env-1.6 dm-tree-0.1.10 dm_control-1.0.52 einops-0.8.2 etils-1.15.0 filelock-4.2.12 flax-0.12.8 fonttools-4.68.0 frozenlist-1.8.0 fsspec-2026.9.0 gcsfs-2026.10.1 glfw-2.11.0 google-api-core-2.44.0 google-auth-2.63.0 google-auth-oauthlib-1.5.0 google-cloud-core-2.8.0 google-cloud-storage-3.17.1 google-cloud-storage-control-1.17.0 google-crc32c-1.9.0 google-resumable-media-2.11.0 googleapis-common-protos-1.76.0 grpc-google-iam-v1-0.14.6 grpcio-1.85.3 grpcio-status-1.85.3 gymnasium-1.4.0 gymnasium-robotics-1.4.2 h11-0.16.0 h5py-3.16.0 hf-xet-1.8.0 httpcore-1.0.9 httpcore2-2.16.2 httpx-0.28.1 httpx2-2.16.2 huggingface_hub-2.4.0 humanize-4.17.0 hydra-core-1.3.8 hydra-submitit-launcher-1.2.0 idna-3.20 imageio-ffmpeg-0.8.1 jax-0.10.2 jaxlib-0.10.2 joblib-1.6.0 kiwisolver-1.5.1 kornia-0.9.2 kornia_rs-0.2.0 labmaze-1.0.6 lance-namespace-0.13.0 lance-namespace-urllib3-client-0.13.0 lancedb-0.41.0 lightning-2.6.6 lightning-utilities-0.15.3 loguru-0.8.0 lxml-6.1.3 markdown-it-py-4.3.0 matplotlib-3.11.2 mdurl-0.1.2 minari-0.5.4 minigrid-3.2.0 ml_dtypes-0.7.0 moviepy-2.2.1 msgpack-1.2.4 mujoco-4.0.1 mujoco-core-4.0.1 mujoco-studio-4.0.1 mujoco-studio-wasm-4.0.1 multidict-7.2.1 multiprocess-0.70.19 narwhals-2.29.0 nest-asyncio-1.6.0 networkx-3.6.1 numpy-2.4.6 oauthlib-4.0.1 ogbench-1.2.2 omegaconf-2.3.1 opencv-python-5.1.0.95 opencv-python-headless-5.1.0.95 opentelemetry-api-1.45.2 opentelemetry-exporter-otlp-proto-common-1.45.2 opentelemetry-proto-1.45.2 opentelemetry-sdk-1.45.2 opentelemetry-semantic-conventions-0.66b2 opt_einsum-3.4.0 optax-0.2.9 orbax-checkpoint-0.12.12 overrides-7.7.0 pandas-3.1.1 pettingzoo-1.27.0 pillow-11.3.0 platformdirs-4.14.8 prettytable-3.19.0 proglog-0.1.12 prometheus_client-0.26.0 propcache-0.5.4 proto-plus-1.29.0 protobuf-7.36.2 psutil-7.2.2 pyarrow-26.0.1 pyasn1-0.6.5 pyasn1_modules-0.4.2 pycparser-3.12 pydantic-2.14.4 pydantic_core-2.50.5 pygame-2.6.1 pygame-ce-2.5.8 pylance-14.0.3 pymunk-7.3.1 pyparsing-3.3.3 python-dateutil-4.0.0 python-dotenv-1.2.4 pytorch-lightning-2.6.6 requests-2.34.2 requests-cache-1.3.3 requests-oauthlib-2.0.0 rich-15.0.0 richuru-0.1.1 scikit-learn-1.9.1 scipy-1.17.1 seaborn-0.13.2 setuptools-84.2.1 shapely-2.2.0 shellingham-1.5.4 simplejson-4.3.0 sniffio-1.3.1 stable-pretraining-0.1.8 stable-worldmodel-0.1.1 stable_baselines3-2.9.2 submitit-1.5.4 tabulate-0.10.0 tensorstore-0.1.86 threadpoolctl-3.8.0 timm-1.0.31 tokenizers-0.23.3 torch-2.15.0 torchmetrics-1.9.0 torchvision-0.29.2 tqdm-4.70.1 transformers-5.23.0 treescope-0.1.11 truststore-0.10.5 typer-0.29.2 typing-inspection-0.4.5 tzdata-2026.6 url-normalize-4.0.0 wandb-0.31.2 wcwidth-0.9.4 websockets-17.4 win32_setctime-1.2.1 wrapt-2.5.2 xxhash-4.1.0 yarl-1.25.1 zipp-4.1.2 zstandard-0.25.0

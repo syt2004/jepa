@@ -1,0 +1,1 @@
+{"0": {"batches": 7, "direct_pct_of_separate_gradient_energy": 0.03898345762015432, "cross_pct_of_separate_gradient_energy": 3.36414047310154, "batches_with_negative_dot": 0}, "30": {"batches": 7, "direct_pct_of_separate_gradient_energy": 0.09102862843708322, "cross_pct_of_separate_gradient_energy": 5.6010883395240025, "batches_with_negative_dot": 0}}
