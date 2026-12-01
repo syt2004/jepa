@@ -1,0 +1,150 @@
+{
+  "reacher": {
+    "native_gain_over_teacher": 42.985403562768234,
+    "native_gain_over_zero": 62.019851128216644,
+    "max_relative_gradient_mean_error": 1.7451161227199918e-07,
+    "scratch_gradient_gain_over_teacher_by_update": {
+      "0": 55.3672874422394,
+      "16": 49.03267330211345,
+      "32": 44.96339961814929
+    },
+    "scratch_individually_positive": 9,
+    "distance_to_full_gain_over_teacher": 63.097363023290875,
+    "distance_to_full_gain_over_zero": 95.1646941234435,
+    "physical_vs_teacher": {
+      "pp": -1.6576648663065947,
+      "per_seed": [
+        -2.2444488897779555,
+        -2.7525505101020205,
+        0.024004800960192037
+      ],
+      "paired_seed_start_ci": [
+        -3.1981168416487975,
+        -0.056550940572796346
+      ]
+    },
+    "physical_vs_full": {
+      "pp": 0.02400480096019203,
+      "per_seed": [
+        -0.4080816163232647,
+        0.2520504100820164,
+        0.22804560912182437
+      ],
+      "paired_seed_start_ci": [
+        -0.4562751333841207,
+        0.5359195046880243
+      ]
+    }
+  },
+  "pusht": {
+    "native_gain_over_teacher": 40.208499393509335,
+    "native_gain_over_zero": 53.033699853381464,
+    "max_relative_gradient_mean_error": 2.0517362031569064e-07,
+    "scratch_gradient_gain_over_teacher_by_update": {
+      "0": 63.08213621143439,
+      "16": 49.3087065801874,
+      "32": 41.97566007776147
+    },
+    "scratch_individually_positive": 9,
+    "distance_to_full_gain_over_teacher": -13.073886181137828,
+    "distance_to_full_gain_over_zero": 90.26722850166973,
+    "physical_vs_teacher": {
+      "pp": 0.4377880184331797,
+      "per_seed": [
+        0.45506912442396313,
+        0.8582949308755761,
+        0.0
+      ],
+      "paired_seed_start_ci": [
+        0.0,
+        1.0055365649202817
+      ]
+    },
+    "physical_vs_full": {
+      "pp": 0.08640552995391704,
+      "per_seed": [
+        0.45506912442396313,
+        -0.195852534562212,
+        0.0
+      ],
+      "paired_seed_start_ci": [
+        -0.517784207034008,
+        0.5515680192217551
+      ]
+    }
+  },
+  "cube": {
+    "native_gain_over_teacher": 46.406805229792866,
+    "native_gain_over_zero": 59.862024727289274,
+    "max_relative_gradient_mean_error": 1.8117029298991838e-07,
+    "scratch_gradient_gain_over_teacher_by_update": {
+      "0": 51.80394201021456,
+      "16": 54.23264261851328,
+      "32": 43.74095334778989
+    },
+    "scratch_individually_positive": 9,
+    "distance_to_full_gain_over_teacher": 40.425470759131734,
+    "distance_to_full_gain_over_zero": 77.70087309901606,
+    "physical_vs_teacher": {
+      "pp": -2.68597598712712,
+      "per_seed": [
+        -5.347196435202377,
+        -1.7452655031563313,
+        -0.9654660230226513
+      ],
+      "paired_seed_start_ci": [
+        -5.730838457074978,
+        -0.8481063149958078
+      ]
+    },
+    "physical_vs_full": {
+      "pp": -0.21351652432231713,
+      "per_seed": [
+        -0.5291496472335685,
+        0.09283327144448571,
+        -0.20423319717786856
+      ],
+      "paired_seed_start_ci": [
+        -0.7215875433615221,
+        0.23737196922130382
+      ]
+    }
+  },
+  "tworooms": {
+    "native_gain_over_teacher": 52.29631504284724,
+    "native_gain_over_zero": 75.08271788698148,
+    "max_relative_gradient_mean_error": 1.9967316688962455e-07,
+    "scratch_gradient_gain_over_teacher_by_update": {
+      "0": 60.58867658549215,
+      "16": 46.854932642917056,
+      "32": 62.44426798305104
+    },
+    "scratch_individually_positive": 9,
+    "distance_to_full_gain_over_teacher": 28.72205829622866,
+    "distance_to_full_gain_over_zero": 90.34192639166244,
+    "physical_vs_teacher": {
+      "pp": 0.4571459856012701,
+      "per_seed": [
+        1.3180586351318058,
+        -0.3038515233637185,
+        0.3572308450357231
+      ],
+      "paired_seed_start_ci": [
+        -0.2673424745939763,
+        1.2668353016869771
+      ]
+    },
+    "physical_vs_full": {
+      "pp": 0.2792149133612548,
+      "per_seed": [
+        1.3180586351318058,
+        -0.008212203334154554,
+        -0.4722016917138868
+      ],
+      "paired_seed_start_ci": [
+        -0.4470990017917209,
+        1.2264340411745935
+      ]
+    }
+  }
+}
