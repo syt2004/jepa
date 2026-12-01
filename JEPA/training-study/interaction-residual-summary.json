@@ -1,0 +1,1126 @@
+{
+  "reacher": {
+    "pixel": {
+      "starts": 48,
+      "per_seed": {
+        "ordinary": [
+          39.84,
+          37.986,
+          38.063
+        ],
+        "replicated_prefix": [
+          39.384,
+          38.056,
+          37.479
+        ],
+        "replicated_prefix_foreign": [
+          38.897,
+          36.555,
+          37.697
+        ],
+        "replicated": [
+          39.448,
+          38.223,
+          38.204
+        ],
+        "replicated_foreign": [
+          40.038,
+          36.947,
+          38.076
+        ],
+        "causal": [
+          39.455,
+          37.595,
+          36.6
+        ],
+        "causal_foreign": [
+          38.486,
+          37.152,
+          37.28
+        ],
+        "mixed": [
+          39.314,
+          36.876,
+          37.344
+        ],
+        "foreign": [
+          38.935,
+          36.344,
+          37.274
+        ]
+      },
+      "training_bias_gain": {
+        "replicated_prefix": -1.883,
+        "replicated_prefix_foreign": -1.887,
+        "replicated": 0.48,
+        "replicated_foreign": 0.331,
+        "causal": 0.793,
+        "causal_foreign": -8.07
+      },
+      "rate": {
+        "ordinary": 38.629,
+        "replicated_prefix": 38.307,
+        "replicated_prefix_foreign": 37.716,
+        "replicated": 38.625,
+        "replicated_foreign": 38.354,
+        "causal": 37.883,
+        "causal_foreign": 37.64,
+        "mixed": 37.845,
+        "foreign": 37.518
+      },
+      "comparisons": {
+        "replicated_prefix-ordinary": [
+          -0.323,
+          -0.943,
+          0.303
+        ],
+        "replicated_prefix-replicated_prefix_foreign": [
+          0.59,
+          -0.026,
+          1.217
+        ],
+        "replicated-ordinary": [
+          -0.004,
+          -0.652,
+          0.613
+        ],
+        "replicated-replicated_foreign": [
+          0.272,
+          -0.724,
+          1.286
+        ],
+        "mixed-foreign": [
+          0.327,
+          -0.711,
+          1.369
+        ],
+        "causal-causal_foreign": [
+          0.244,
+          -0.952,
+          1.386
+        ],
+        "replicated-causal": [
+          0.742,
+          -0.769,
+          2.381
+        ]
+      }
+    },
+    "native": {
+      "natural": {
+        "middle_gain": [
+          27.23,
+          22.783,
+          32.772
+        ],
+        "realized": {
+          "gain": [
+            -4.533,
+            -7.403,
+            -2.22
+          ],
+          "best_test_scale": [
+            -0.024,
+            -0.158,
+            0.112
+          ],
+          "oracle_nonnegative_gain": 0.0
+        },
+        "past": {
+          "gain": [
+            -2.725,
+            -4.583,
+            -1.203
+          ],
+          "best_test_scale": [
+            0.006,
+            -0.181,
+            0.228
+          ],
+          "oracle_nonnegative_gain": 0.0001
+        },
+        "reader_past": [
+          6.566,
+          2.126,
+          10.462
+        ],
+        "reader_past_choices": [
+          -0.056,
+          -0.608,
+          0.441
+        ],
+        "reader_realized": [
+          30.132,
+          18.551,
+          40.381
+        ],
+        "reader_realized_choices": [
+          1.39,
+          0.462,
+          2.303
+        ]
+      },
+      "shared": {
+        "middle_gain": [
+          27.23,
+          22.783,
+          32.772
+        ],
+        "realized": {
+          "gain": [
+            -3.989,
+            -5.909,
+            -2.384
+          ],
+          "best_test_scale": [
+            0.084,
+            -0.005,
+            0.168
+          ],
+          "oracle_nonnegative_gain": 0.0336
+        },
+        "past": {
+          "gain": [
+            -2.668,
+            -4.728,
+            -1.18
+          ],
+          "best_test_scale": [
+            0.132,
+            -0.013,
+            0.298
+          ],
+          "oracle_nonnegative_gain": 0.0631
+        },
+        "reader_past": [
+          5.353,
+          -0.088,
+          10.224
+        ],
+        "reader_past_choices": [
+          -0.079,
+          -0.291,
+          0.169
+        ],
+        "reader_realized": [
+          28.123,
+          18.823,
+          36.657
+        ],
+        "reader_realized_choices": [
+          0.426,
+          0.033,
+          0.834
+        ]
+      },
+      "external": {
+        "middle_gain": [
+          30.083,
+          25.311,
+          35.272
+        ],
+        "realized": {
+          "gain": [
+            -1.512,
+            -2.406,
+            -0.756
+          ],
+          "best_test_scale": [
+            0.134,
+            -0.082,
+            0.313
+          ],
+          "oracle_nonnegative_gain": 0.0373
+        },
+        "past": {
+          "gain": [
+            -2.636,
+            -4.381,
+            -1.073
+          ],
+          "best_test_scale": [
+            0.207,
+            0.084,
+            0.345
+          ],
+          "oracle_nonnegative_gain": 0.1935
+        },
+        "reader_past": [
+          6.979,
+          2.784,
+          11.263
+        ],
+        "reader_past_choices": [
+          -0.063,
+          -0.326,
+          0.202
+        ],
+        "reader_realized": [
+          23.434,
+          14.336,
+          31.027
+        ],
+        "reader_realized_choices": [
+          -0.189,
+          -0.562,
+          0.152
+        ]
+      },
+      "single_log": {
+        "realized": [
+          -0.632,
+          -1.297,
+          -0.077
+        ],
+        "past": [
+          -1.143,
+          -1.935,
+          -0.471
+        ]
+      }
+    }
+  },
+  "pusht": {
+    "pixel": {
+      "starts": 32,
+      "per_seed": {
+        "ordinary": [
+          4.609,
+          10.475,
+          6.425
+        ],
+        "replicated_prefix": [
+          5.726,
+          5.447,
+          9.078
+        ],
+        "replicated_prefix_foreign": [
+          7.961,
+          4.05,
+          6.425
+        ],
+        "replicated": [
+          7.123,
+          5.587,
+          5.168
+        ],
+        "replicated_foreign": [
+          8.38,
+          8.101,
+          5.587
+        ],
+        "causal": [
+          5.307,
+          7.263,
+          6.285
+        ],
+        "causal_foreign": [
+          5.168,
+          5.307,
+          4.888
+        ],
+        "mixed": [
+          6.425,
+          7.682,
+          6.006
+        ],
+        "foreign": [
+          7.402,
+          6.145,
+          5.168
+        ]
+      },
+      "training_bias_gain": {
+        "replicated_prefix": -12.499,
+        "replicated_prefix_foreign": -12.235,
+        "replicated": -12.171,
+        "replicated_foreign": -11.954,
+        "causal": -11.468,
+        "causal_foreign": -8.198
+      },
+      "rate": {
+        "ordinary": 7.169,
+        "replicated_prefix": 6.75,
+        "replicated_prefix_foreign": 6.145,
+        "replicated": 5.959,
+        "replicated_foreign": 7.356,
+        "causal": 6.285,
+        "causal_foreign": 5.121,
+        "mixed": 6.704,
+        "foreign": 6.238
+      },
+      "comparisons": {
+        "replicated_prefix-ordinary": [
+          -0.419,
+          -3.207,
+          2.403
+        ],
+        "replicated_prefix-replicated_prefix_foreign": [
+          0.605,
+          -2.167,
+          3.187
+        ],
+        "replicated-ordinary": [
+          -1.21,
+          -3.747,
+          1.572
+        ],
+        "replicated-replicated_foreign": [
+          -1.397,
+          -4.769,
+          2.039
+        ],
+        "mixed-foreign": [
+          0.466,
+          -2.761,
+          3.527
+        ],
+        "causal-causal_foreign": [
+          1.164,
+          -1.447,
+          3.843
+        ],
+        "replicated-causal": [
+          -0.326,
+          -3.048,
+          2.345
+        ]
+      }
+    },
+    "native": {
+      "natural": {
+        "middle_gain": [
+          6.679,
+          3.668,
+          10.297
+        ],
+        "realized": {
+          "gain": [
+            -0.492,
+            -1.025,
+            -0.119
+          ],
+          "best_test_scale": [
+            0.044,
+            -0.24,
+            0.36
+          ],
+          "oracle_nonnegative_gain": 0.0011
+        },
+        "past": {
+          "gain": [
+            -0.687,
+            -1.46,
+            -0.187
+          ],
+          "best_test_scale": [
+            0.077,
+            -0.155,
+            0.347
+          ],
+          "oracle_nonnegative_gain": 0.0048
+        },
+        "reader_past": [
+          2.101,
+          -1.169,
+          5.458
+        ],
+        "reader_past_choices": [
+          -0.257,
+          -0.855,
+          0.275
+        ],
+        "reader_realized": [
+          1.295,
+          -7.867,
+          11.991
+        ],
+        "reader_realized_choices": [
+          1.094,
+          -0.577,
+          2.88
+        ]
+      },
+      "shared": {
+        "middle_gain": [
+          6.679,
+          3.668,
+          10.297
+        ],
+        "realized": {
+          "gain": [
+            -1.001,
+            -1.641,
+            -0.525
+          ],
+          "best_test_scale": [
+            -0.072,
+            -0.307,
+            0.149
+          ],
+          "oracle_nonnegative_gain": 0.0
+        },
+        "past": {
+          "gain": [
+            -1.796,
+            -3.007,
+            -0.759
+          ],
+          "best_test_scale": [
+            -0.237,
+            -0.604,
+            0.126
+          ],
+          "oracle_nonnegative_gain": 0.0
+        },
+        "reader_past": [
+          -1.184,
+          -2.916,
+          0.558
+        ],
+        "reader_past_choices": [
+          0.07,
+          -0.294,
+          0.434
+        ],
+        "reader_realized": [
+          -0.025,
+          -10.367,
+          8.726
+        ],
+        "reader_realized_choices": [
+          1.548,
+          0.423,
+          2.63
+        ]
+      },
+      "single_log": {
+        "realized": [
+          0.327,
+          -0.262,
+          0.88
+        ],
+        "past": [
+          -0.846,
+          -1.987,
+          -0.09
+        ]
+      }
+    },
+    "reserve": {
+      "starts": 16,
+      "per_seed": {
+        "ordinary": [
+          2.233,
+          8.437,
+          5.459
+        ],
+        "replicated_prefix": [
+          4.715,
+          7.444,
+          6.203
+        ],
+        "replicated_prefix_foreign": [
+          4.715,
+          4.963,
+          7.196
+        ],
+        "replicated": [
+          11.414,
+          4.715,
+          7.196
+        ],
+        "replicated_foreign": [
+          2.73,
+          8.189,
+          4.715
+        ],
+        "causal": [
+          13.896,
+          11.911,
+          8.933
+        ],
+        "causal_foreign": [
+          4.963,
+          7.692,
+          9.181
+        ],
+        "mixed": [
+          6.203,
+          1.241,
+          7.196
+        ],
+        "foreign": [
+          7.444,
+          0.993,
+          9.926
+        ]
+      },
+      "training_bias_gain": {
+        "replicated_prefix": -12.499,
+        "replicated_prefix_foreign": -12.235,
+        "replicated": -12.171,
+        "replicated_foreign": -11.954,
+        "causal": -11.468,
+        "causal_foreign": -8.198
+      },
+      "rate": {
+        "ordinary": 5.376,
+        "replicated_prefix": 6.121,
+        "replicated_prefix_foreign": 5.624,
+        "replicated": 7.775,
+        "replicated_foreign": 5.211,
+        "causal": 11.58,
+        "causal_foreign": 7.279,
+        "mixed": 4.88,
+        "foreign": 6.121
+      },
+      "comparisons": {
+        "replicated_prefix-ordinary": [
+          0.744,
+          -3.257,
+          5.111
+        ],
+        "replicated_prefix-replicated_prefix_foreign": [
+          0.496,
+          -2.316,
+          4.048
+        ],
+        "replicated-ordinary": [
+          2.399,
+          -1.519,
+          6.302
+        ],
+        "replicated-replicated_foreign": [
+          2.564,
+          -2.364,
+          7.426
+        ],
+        "mixed-foreign": [
+          -1.241,
+          -4.239,
+          1.477
+        ],
+        "causal-causal_foreign": [
+          4.301,
+          -0.682,
+          9.204
+        ],
+        "replicated-causal": [
+          -3.805,
+          -7.676,
+          0.355
+        ]
+      }
+    }
+  },
+  "cube": {
+    "pixel": {
+      "starts": 48,
+      "per_seed": {
+        "ordinary": [
+          31.236,
+          33.406,
+          29.176
+        ],
+        "replicated_prefix": [
+          30.694,
+          35.575,
+          31.562
+        ],
+        "replicated_prefix_foreign": [
+          30.694,
+          39.262,
+          28.416
+        ],
+        "replicated": [
+          29.176,
+          35.033,
+          30.911
+        ],
+        "replicated_foreign": [
+          30.043,
+          39.371,
+          28.742
+        ],
+        "causal": [
+          30.152,
+          32.43,
+          30.043
+        ],
+        "causal_foreign": [
+          26.356,
+          32.213,
+          27.657
+        ],
+        "mixed": [
+          29.284,
+          32.213,
+          29.067
+        ],
+        "foreign": [
+          27.983,
+          32.755,
+          30.152
+        ]
+      },
+      "training_bias_gain": {
+        "replicated_prefix": 5.806,
+        "replicated_prefix_foreign": 4.903,
+        "replicated": 7.118,
+        "replicated_foreign": 6.396,
+        "causal": 8.441,
+        "causal_foreign": -7.213
+      },
+      "rate": {
+        "ordinary": 31.273,
+        "replicated_prefix": 32.61,
+        "replicated_prefix_foreign": 32.791,
+        "replicated": 31.706,
+        "replicated_foreign": 32.719,
+        "causal": 30.875,
+        "causal_foreign": 28.742,
+        "mixed": 30.188,
+        "foreign": 30.296
+      },
+      "comparisons": {
+        "replicated_prefix-ordinary": [
+          1.338,
+          -0.381,
+          3.056
+        ],
+        "replicated_prefix-replicated_prefix_foreign": [
+          -0.181,
+          -2.62,
+          2.195
+        ],
+        "replicated-ordinary": [
+          0.434,
+          -1.558,
+          2.693
+        ],
+        "replicated-replicated_foreign": [
+          -1.012,
+          -3.761,
+          2.027
+        ],
+        "mixed-foreign": [
+          -0.108,
+          -2.267,
+          2.209
+        ],
+        "causal-causal_foreign": [
+          2.133,
+          -0.075,
+          4.478
+        ],
+        "replicated-causal": [
+          0.832,
+          -0.892,
+          2.742
+        ]
+      }
+    },
+    "native": {
+      "natural": {
+        "middle_gain": [
+          4.703,
+          0.557,
+          10.209
+        ],
+        "realized": {
+          "gain": [
+            -0.003,
+            -0.074,
+            0.065
+          ],
+          "best_test_scale": [
+            0.477,
+            -0.006,
+            1.052
+          ],
+          "oracle_nonnegative_gain": 0.0157
+        },
+        "past": {
+          "gain": [
+            -0.097,
+            -0.178,
+            -0.028
+          ],
+          "best_test_scale": [
+            0.127,
+            -0.137,
+            0.384
+          ],
+          "oracle_nonnegative_gain": 0.0021
+        },
+        "reader_past": [
+          0.0,
+          -0.254,
+          0.233
+        ],
+        "reader_past_choices": [
+          -0.38,
+          -0.851,
+          0.0
+        ],
+        "reader_realized": [
+          -0.19,
+          -1.045,
+          0.579
+        ],
+        "reader_realized_choices": [
+          0.38,
+          -0.57,
+          1.697
+        ]
+      },
+      "shared": {
+        "middle_gain": [
+          4.703,
+          0.557,
+          10.209
+        ],
+        "realized": {
+          "gain": [
+            -0.082,
+            -0.168,
+            -0.01
+          ],
+          "best_test_scale": [
+            -0.039,
+            -0.601,
+            0.434
+          ],
+          "oracle_nonnegative_gain": 0.0
+        },
+        "past": {
+          "gain": [
+            -0.077,
+            -0.186,
+            0.015
+          ],
+          "best_test_scale": [
+            0.223,
+            -0.119,
+            0.557
+          ],
+          "oracle_nonnegative_gain": 0.0069
+        },
+        "reader_past": [
+          -0.074,
+          -0.238,
+          0.085
+        ],
+        "reader_past_choices": [
+          0.1,
+          -0.272,
+          0.567
+        ],
+        "reader_realized": [
+          0.135,
+          -0.264,
+          0.622
+        ],
+        "reader_realized_choices": [
+          0.5,
+          -0.026,
+          1.084
+        ]
+      },
+      "single_log": {
+        "realized": [
+          -1.36,
+          -2.803,
+          -0.353
+        ],
+        "past": [
+          -2.15,
+          -3.478,
+          -1.102
+        ]
+      }
+    }
+  },
+  "tworooms": {
+    "pixel": {
+      "starts": 48,
+      "per_seed": {
+        "ordinary": [
+          58.423,
+          57.062,
+          55.814
+        ],
+        "replicated_prefix": [
+          62.45,
+          54.056,
+          49.461
+        ],
+        "replicated_prefix_foreign": [
+          57.175,
+          52.127,
+          57.005
+        ],
+        "replicated": [
+          63.868,
+          53.091,
+          53.602
+        ],
+        "replicated_foreign": [
+          58.366,
+          55.417,
+          56.268
+        ],
+        "causal": [
+          56.324,
+          55.077,
+          56.948
+        ],
+        "causal_foreign": [
+          63.074,
+          51.673,
+          49.745
+        ],
+        "mixed": [
+          56.041,
+          46.739,
+          51.503
+        ],
+        "foreign": [
+          58.763,
+          57.005,
+          47.419
+        ]
+      },
+      "training_bias_gain": {
+        "replicated_prefix": -0.755,
+        "replicated_prefix_foreign": -0.084,
+        "replicated": 0.797,
+        "replicated_foreign": 1.386,
+        "causal": 1.348,
+        "causal_foreign": -7.147
+      },
+      "rate": {
+        "ordinary": 57.1,
+        "replicated_prefix": 55.322,
+        "replicated_prefix_foreign": 55.436,
+        "replicated": 56.854,
+        "replicated_foreign": 56.684,
+        "causal": 56.116,
+        "causal_foreign": 54.831,
+        "mixed": 51.427,
+        "foreign": 54.396
+      },
+      "comparisons": {
+        "replicated_prefix-ordinary": [
+          -1.777,
+          -4.098,
+          0.629
+        ],
+        "replicated_prefix-replicated_prefix_foreign": [
+          -0.113,
+          -2.695,
+          2.486
+        ],
+        "replicated-ordinary": [
+          -0.246,
+          -2.868,
+          2.181
+        ],
+        "replicated-replicated_foreign": [
+          0.17,
+          -2.342,
+          2.672
+        ],
+        "mixed-foreign": [
+          -2.968,
+          -5.605,
+          -0.383
+        ],
+        "causal-causal_foreign": [
+          1.286,
+          -1.434,
+          4.115
+        ],
+        "replicated-causal": [
+          0.737,
+          -1.612,
+          3.019
+        ]
+      }
+    },
+    "native": {
+      "natural": {
+        "middle_gain": [
+          24.15,
+          18.879,
+          29.5
+        ],
+        "realized": {
+          "gain": [
+            -0.623,
+            -1.381,
+            0.037
+          ],
+          "best_test_scale": [
+            0.276,
+            -0.048,
+            0.512
+          ],
+          "oracle_nonnegative_gain": 0.1058
+        },
+        "past": {
+          "gain": [
+            -2.136,
+            -3.816,
+            -0.793
+          ],
+          "best_test_scale": [
+            0.231,
+            0.111,
+            0.345
+          ],
+          "oracle_nonnegative_gain": 0.2112
+        },
+        "reader_past": [
+          0.159,
+          -7.171,
+          6.84
+        ],
+        "reader_past_choices": [
+          -0.672,
+          -1.694,
+          0.39
+        ],
+        "reader_realized": [
+          20.997,
+          13.523,
+          28.07
+        ],
+        "reader_realized_choices": [
+          -0.366,
+          -1.684,
+          0.967
+        ]
+      },
+      "shared": {
+        "middle_gain": [
+          24.15,
+          18.879,
+          29.5
+        ],
+        "realized": {
+          "gain": [
+            -0.497,
+            -1.145,
+            0.169
+          ],
+          "best_test_scale": [
+            0.298,
+            0.031,
+            0.564
+          ],
+          "oracle_nonnegative_gain": 0.11
+        },
+        "past": {
+          "gain": [
+            -1.727,
+            -2.745,
+            -0.896
+          ],
+          "best_test_scale": [
+            0.273,
+            0.152,
+            0.361
+          ],
+          "oracle_nonnegative_gain": 0.2835
+        },
+        "reader_past": [
+          0.08,
+          -6.138,
+          6.269
+        ],
+        "reader_past_choices": [
+          0.063,
+          -0.551,
+          0.67
+        ],
+        "reader_realized": [
+          17.716,
+          12.033,
+          23.249
+        ],
+        "reader_realized_choices": [
+          0.267,
+          -0.766,
+          1.283
+        ]
+      },
+      "external": {
+        "middle_gain": [
+          28.221,
+          24.547,
+          32.07
+        ],
+        "realized": {
+          "gain": [
+            -0.161,
+            -1.242,
+            1.069
+          ],
+          "best_test_scale": [
+            0.469,
+            0.249,
+            0.711
+          ],
+          "oracle_nonnegative_gain": 0.5678
+        },
+        "past": {
+          "gain": [
+            -2.177,
+            -3.487,
+            -1.198
+          ],
+          "best_test_scale": [
+            0.144,
+            0.008,
+            0.245
+          ],
+          "oracle_nonnegative_gain": 0.0632
+        },
+        "reader_past": [
+          -2.445,
+          -8.879,
+          4.043
+        ],
+        "reader_past_choices": [
+          -0.624,
+          -1.607,
+          0.302
+        ],
+        "reader_realized": [
+          14.642,
+          8.331,
+          20.723
+        ],
+        "reader_realized_choices": [
+          -0.227,
+          -1.984,
+          1.382
+        ]
+      },
+      "single_log": {
+        "realized": [
+          -0.074,
+          -0.805,
+          0.669
+        ],
+        "past": [
+          -0.543,
+          -1.305,
+          0.12
+        ]
+      }
+    }
+  }
+}

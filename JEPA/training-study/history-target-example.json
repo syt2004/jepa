@@ -1,0 +1,35 @@
+{
+  "coordinate_risks": {
+    "action": [
+      1.0,
+      0.01990000000000003,
+      0.01990000000000003
+    ],
+    "nuisance": [
+      0.18999999999999995,
+      0.18999999999999995,
+      0.18999999999999995
+    ]
+  },
+  "global_risk_minimum_action_fraction": 3.749399456654644e-33,
+  "basins": {
+    "ordinary": {
+      "interior_equilibria_degrees": [
+        38.565
+      ],
+      "initial_angles_descending_toward_action_pct": 42.87143571785893
+    },
+    "long": {
+      "interior_equilibria_degrees": [
+        44.190000000000005
+      ],
+      "initial_angles_descending_toward_action_pct": 49.12456228114057
+    },
+    "short": {
+      "interior_equilibria_degrees": [
+        26.235000000000003
+      ],
+      "initial_angles_descending_toward_action_pct": 29.164582291145575
+    }
+  }
+}

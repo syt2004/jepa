@@ -1,0 +1,1 @@
+{"natural": {"conditional": {"random": 0.0, "raw": -0.003, "local": 0.194, "ordinary_gradient": 1.201}, "total": {"random": 0.0, "raw": -0.042, "local": 0.019, "ordinary_gradient": 1.835}}, "shared": {"conditional": {"random": 0.0, "raw": 0.22, "local": 0.62, "ordinary_gradient": 1.293}, "total": {"random": 0.0, "raw": 0.194, "local": 0.403, "ordinary_gradient": 2.076}}}

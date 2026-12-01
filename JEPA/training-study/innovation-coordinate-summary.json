@@ -1,0 +1,1742 @@
+{
+  "reacher_pixel": {
+    "rate": {
+      "history_innovation": 40.58,
+      "history_difference": 40.66,
+      "raw": 39.9,
+      "innovation": 39.78,
+      "difference": 39.81,
+      "ordinary": 38.63
+    },
+    "per_seed": {
+      "history_innovation": [
+        41.31,
+        42.32,
+        38.11
+      ],
+      "history_difference": [
+        41.48,
+        42.43,
+        38.08
+      ],
+      "raw": [
+        40.89,
+        40.03,
+        38.77
+      ],
+      "innovation": [
+        40.83,
+        39.44,
+        39.08
+      ],
+      "difference": [
+        40.43,
+        39.96,
+        39.06
+      ],
+      "ordinary": [
+        39.84,
+        37.99,
+        38.06
+      ]
+    },
+    "main_minus": {
+      "history_difference": [
+        -0.08,
+        -0.25,
+        0.1
+      ],
+      "raw": [
+        0.68,
+        -0.25,
+        1.61
+      ],
+      "innovation": [
+        0.8,
+        -0.37,
+        1.87
+      ],
+      "difference": [
+        0.76,
+        -0.61,
+        2.23
+      ],
+      "ordinary": [
+        1.95,
+        0.46,
+        3.5
+      ]
+    },
+    "eligible": 15590,
+    "starts": 48,
+    "observed_channel": {
+      "rate": {
+        "history_innovation/observed": 42.82,
+        "history_innovation/suppress_observed": 42.9
+      },
+      "per_seed": {
+        "history_innovation/observed": [
+          43.43,
+          45.14,
+          39.9
+        ],
+        "history_innovation/suppress_observed": [
+          43.41,
+          45.36,
+          39.94
+        ]
+      },
+      "main_minus": {
+        "history_innovation/suppress_observed": [
+          -0.08,
+          -0.19,
+          0.02
+        ]
+      },
+      "eligible": 15590,
+      "starts": 48
+    }
+  },
+  "reacher_natural": {
+    "rate": {
+      "history_innovation": 22.68,
+      "history_difference": 21.68,
+      "raw": 24.74,
+      "innovation": 21.01,
+      "difference": 18.21
+    },
+    "per_seed": {
+      "history_innovation": [
+        21.51,
+        21.35,
+        25.18
+      ],
+      "history_difference": [
+        20.73,
+        20.51,
+        23.79
+      ],
+      "raw": [
+        25.01,
+        22.07,
+        27.13
+      ],
+      "innovation": [
+        21.35,
+        20.4,
+        21.29
+      ],
+      "difference": [
+        18.95,
+        18.34,
+        17.34
+      ]
+    },
+    "main_minus": {
+      "history_difference": [
+        1.0,
+        0.09,
+        1.93
+      ],
+      "raw": [
+        -2.06,
+        -4.64,
+        0.31
+      ],
+      "innovation": [
+        1.67,
+        -2.59,
+        6.18
+      ],
+      "difference": [
+        4.47,
+        -0.1,
+        9.22
+      ]
+    },
+    "eligible": 1799,
+    "starts": 48,
+    "stopped_prior": {
+      "rate": {
+        "history_stop": 22.7,
+        "history_innovation": 22.68,
+        "history_difference": 21.68,
+        "raw": 24.74
+      },
+      "per_seed": {
+        "history_stop": [
+          21.73,
+          21.4,
+          24.96
+        ],
+        "history_innovation": [
+          21.51,
+          21.35,
+          25.18
+        ],
+        "history_difference": [
+          20.73,
+          20.51,
+          23.79
+        ],
+        "raw": [
+          25.01,
+          22.07,
+          27.13
+        ]
+      },
+      "main_minus": {
+        "history_innovation": [
+          0.02,
+          -0.19,
+          0.24
+        ],
+        "history_difference": [
+          1.02,
+          0.15,
+          1.93
+        ],
+        "raw": [
+          -2.04,
+          -4.64,
+          0.33
+        ]
+      },
+      "eligible": 1799,
+      "starts": 48
+    },
+    "swap_reference": {
+      "rate": {
+        "history_innovation": 22.68,
+        "history_innovation/same_weights_difference": 22.09
+      },
+      "per_seed": {
+        "history_innovation": [
+          21.51,
+          21.35,
+          25.18
+        ],
+        "history_innovation/same_weights_difference": [
+          20.62,
+          20.96,
+          24.68
+        ]
+      },
+      "main_minus": {
+        "history_innovation/same_weights_difference": [
+          0.59,
+          0.07,
+          1.14
+        ]
+      },
+      "eligible": 1799,
+      "starts": 48
+    },
+    "observed_channel": {
+      "rate": {
+        "history_innovation/observed": 32.56,
+        "history_innovation/suppress_observed": 32.89
+      },
+      "per_seed": {
+        "history_innovation/observed": [
+          35.35,
+          31.07,
+          31.24
+        ],
+        "history_innovation/suppress_observed": [
+          32.8,
+          31.63,
+          34.24
+        ]
+      },
+      "main_minus": {
+        "history_innovation/suppress_observed": [
+          -0.33,
+          -1.91,
+          1.14
+        ]
+      },
+      "eligible": 1799,
+      "starts": 48
+    }
+  },
+  "reacher_shared": {
+    "rate": {
+      "history_innovation": 32.01,
+      "history_difference": 31.07,
+      "raw": 33.05,
+      "innovation": 25.74,
+      "difference": 23.44
+    },
+    "per_seed": {
+      "history_innovation": [
+        32.88,
+        27.41,
+        35.73
+      ],
+      "history_difference": [
+        31.7,
+        26.9,
+        34.6
+      ],
+      "raw": [
+        33.94,
+        28.81,
+        36.41
+      ],
+      "innovation": [
+        24.23,
+        25.75,
+        27.23
+      ],
+      "difference": [
+        20.5,
+        22.13,
+        27.67
+      ]
+    },
+    "main_minus": {
+      "history_difference": [
+        0.94,
+        0.26,
+        1.62
+      ],
+      "raw": [
+        -1.05,
+        -2.92,
+        0.82
+      ],
+      "innovation": [
+        6.27,
+        1.76,
+        10.91
+      ],
+      "difference": [
+        8.57,
+        3.73,
+        13.61
+      ]
+    },
+    "eligible": 8915,
+    "starts": 48,
+    "stopped_prior": {
+      "rate": {
+        "history_stop": 31.89,
+        "history_innovation": 32.01,
+        "history_difference": 31.07,
+        "raw": 33.05
+      },
+      "per_seed": {
+        "history_stop": [
+          32.75,
+          27.27,
+          35.66
+        ],
+        "history_innovation": [
+          32.88,
+          27.41,
+          35.73
+        ],
+        "history_difference": [
+          31.7,
+          26.9,
+          34.6
+        ],
+        "raw": [
+          33.94,
+          28.81,
+          36.41
+        ]
+      },
+      "main_minus": {
+        "history_innovation": [
+          -0.11,
+          -0.34,
+          0.09
+        ],
+        "history_difference": [
+          0.83,
+          0.21,
+          1.47
+        ],
+        "raw": [
+          -1.16,
+          -3.07,
+          0.71
+        ]
+      },
+      "eligible": 8915,
+      "starts": 48
+    },
+    "swap_reference": {
+      "rate": {
+        "history_innovation": 32.01,
+        "history_innovation/same_weights_difference": 31.66
+      },
+      "per_seed": {
+        "history_innovation": [
+          32.88,
+          27.41,
+          35.73
+        ],
+        "history_innovation/same_weights_difference": [
+          32.29,
+          27.55,
+          35.14
+        ]
+      },
+      "main_minus": {
+        "history_innovation/same_weights_difference": [
+          0.34,
+          -0.22,
+          0.86
+        ]
+      },
+      "eligible": 8915,
+      "starts": 48
+    },
+    "observed_channel": {
+      "rate": {
+        "history_innovation/observed": 46.34,
+        "history_innovation/suppress_observed": 44.4
+      },
+      "per_seed": {
+        "history_innovation/observed": [
+          50.4,
+          38.16,
+          50.47
+        ],
+        "history_innovation/suppress_observed": [
+          47.47,
+          37.82,
+          47.91
+        ]
+      },
+      "main_minus": {
+        "history_innovation/suppress_observed": [
+          1.94,
+          0.48,
+          3.4
+        ]
+      },
+      "eligible": 8915,
+      "starts": 48
+    }
+  },
+  "pusht_pixel": {
+    "rate": {
+      "history_innovation": 3.35,
+      "history_difference": 3.26,
+      "raw": 3.86,
+      "innovation": 2.28,
+      "difference": 2.79,
+      "ordinary": 7.17
+    },
+    "per_seed": {
+      "history_innovation": [
+        4.61,
+        3.63,
+        1.82
+      ],
+      "history_difference": [
+        3.63,
+        4.19,
+        1.96
+      ],
+      "raw": [
+        2.51,
+        4.89,
+        4.19
+      ],
+      "innovation": [
+        3.07,
+        2.37,
+        1.4
+      ],
+      "difference": [
+        2.65,
+        3.63,
+        2.09
+      ],
+      "ordinary": [
+        4.61,
+        10.47,
+        6.42
+      ]
+    },
+    "main_minus": {
+      "history_difference": [
+        0.09,
+        -1.35,
+        1.49
+      ],
+      "raw": [
+        -0.51,
+        -2.01,
+        1.03
+      ],
+      "innovation": [
+        1.07,
+        -0.68,
+        2.84
+      ],
+      "difference": [
+        0.56,
+        -1.22,
+        2.31
+      ],
+      "ordinary": [
+        -3.82,
+        -6.64,
+        -0.97
+      ]
+    },
+    "eligible": 716,
+    "starts": 32
+  },
+  "pusht_natural": {
+    "rate": {
+      "history_innovation": 32.54,
+      "history_difference": 32.88,
+      "raw": 30.67,
+      "innovation": 30.8,
+      "difference": 29.02
+    },
+    "per_seed": {
+      "history_innovation": [
+        35.39,
+        31.6,
+        30.63
+      ],
+      "history_difference": [
+        35.14,
+        32.18,
+        31.34
+      ],
+      "raw": [
+        32.63,
+        29.92,
+        29.47
+      ],
+      "innovation": [
+        29.86,
+        30.82,
+        31.72
+      ],
+      "difference": [
+        29.02,
+        26.25,
+        31.79
+      ]
+    },
+    "main_minus": {
+      "history_difference": [
+        -0.34,
+        -1.26,
+        0.52
+      ],
+      "raw": [
+        1.87,
+        -0.02,
+        3.77
+      ],
+      "innovation": [
+        1.74,
+        -2.47,
+        5.87
+      ],
+      "difference": [
+        3.52,
+        -0.28,
+        7.23
+      ]
+    },
+    "eligible": 1554,
+    "starts": 48,
+    "stopped_prior": {
+      "rate": {
+        "history_stop": 32.56,
+        "history_innovation": 32.54,
+        "history_difference": 32.88,
+        "raw": 30.67
+      },
+      "per_seed": {
+        "history_stop": [
+          35.2,
+          31.47,
+          31.02
+        ],
+        "history_innovation": [
+          35.39,
+          31.6,
+          30.63
+        ],
+        "history_difference": [
+          35.14,
+          32.18,
+          31.34
+        ],
+        "raw": [
+          32.63,
+          29.92,
+          29.47
+        ]
+      },
+      "main_minus": {
+        "history_innovation": [
+          0.02,
+          -0.25,
+          0.31
+        ],
+        "history_difference": [
+          -0.32,
+          -1.28,
+          0.57
+        ],
+        "raw": [
+          1.89,
+          0.02,
+          3.8
+        ]
+      },
+      "eligible": 1554,
+      "starts": 48
+    },
+    "swap_reference": {
+      "rate": {
+        "history_innovation": 32.54,
+        "history_innovation/same_weights_difference": 32.52
+      },
+      "per_seed": {
+        "history_innovation": [
+          35.39,
+          31.6,
+          30.63
+        ],
+        "history_innovation/same_weights_difference": [
+          35.91,
+          31.21,
+          30.44
+        ]
+      },
+      "main_minus": {
+        "history_innovation/same_weights_difference": [
+          0.02,
+          -0.59,
+          0.67
+        ]
+      },
+      "eligible": 1554,
+      "starts": 48
+    },
+    "observed_channel": {
+      "rate": {
+        "history_innovation/observed": 39.21,
+        "history_innovation/suppress_observed": 39.7
+      },
+      "per_seed": {
+        "history_innovation/observed": [
+          38.74,
+          41.7,
+          37.19
+        ],
+        "history_innovation/suppress_observed": [
+          40.35,
+          41.25,
+          37.52
+        ]
+      },
+      "main_minus": {
+        "history_innovation/suppress_observed": [
+          -0.49,
+          -1.81,
+          0.77
+        ]
+      },
+      "eligible": 1554,
+      "starts": 48
+    }
+  },
+  "pusht_shared": {
+    "rate": {
+      "history_innovation": 31.97,
+      "history_difference": 31.9,
+      "raw": 31.34,
+      "innovation": 31.64,
+      "difference": 30.19
+    },
+    "per_seed": {
+      "history_innovation": [
+        32.24,
+        31.49,
+        32.17
+      ],
+      "history_difference": [
+        31.98,
+        30.82,
+        32.89
+      ],
+      "raw": [
+        31.94,
+        28.91,
+        33.16
+      ],
+      "innovation": [
+        36.23,
+        29.94,
+        28.75
+      ],
+      "difference": [
+        33.79,
+        28.77,
+        28.02
+      ]
+    },
+    "main_minus": {
+      "history_difference": [
+        0.07,
+        -0.59,
+        0.78
+      ],
+      "raw": [
+        0.63,
+        -1.68,
+        2.89
+      ],
+      "innovation": [
+        0.33,
+        -5.03,
+        5.7
+      ],
+      "difference": [
+        1.77,
+        -3.89,
+        7.55
+      ]
+    },
+    "eligible": 8526,
+    "starts": 48,
+    "stopped_prior": {
+      "rate": {
+        "history_stop": 31.95,
+        "history_innovation": 31.97,
+        "history_difference": 31.9,
+        "raw": 31.34
+      },
+      "per_seed": {
+        "history_stop": [
+          32.31,
+          31.68,
+          31.84
+        ],
+        "history_innovation": [
+          32.24,
+          31.49,
+          32.17
+        ],
+        "history_difference": [
+          31.98,
+          30.82,
+          32.89
+        ],
+        "raw": [
+          31.94,
+          28.91,
+          33.16
+        ]
+      },
+      "main_minus": {
+        "history_innovation": [
+          -0.02,
+          -0.15,
+          0.11
+        ],
+        "history_difference": [
+          0.05,
+          -0.61,
+          0.76
+        ],
+        "raw": [
+          0.61,
+          -1.66,
+          2.82
+        ]
+      },
+      "eligible": 8526,
+      "starts": 48
+    },
+    "swap_reference": {
+      "rate": {
+        "history_innovation": 31.97,
+        "history_innovation/same_weights_difference": 32.05
+      },
+      "per_seed": {
+        "history_innovation": [
+          32.24,
+          31.49,
+          32.17
+        ],
+        "history_innovation/same_weights_difference": [
+          32.1,
+          31.3,
+          32.74
+        ]
+      },
+      "main_minus": {
+        "history_innovation/same_weights_difference": [
+          -0.08,
+          -0.75,
+          0.54
+        ]
+      },
+      "eligible": 8526,
+      "starts": 48
+    },
+    "observed_channel": {
+      "rate": {
+        "history_innovation/observed": 40.96,
+        "history_innovation/suppress_observed": 42.09
+      },
+      "per_seed": {
+        "history_innovation/observed": [
+          41.27,
+          38.53,
+          43.09
+        ],
+        "history_innovation/suppress_observed": [
+          43.46,
+          40.32,
+          42.49
+        ]
+      },
+      "main_minus": {
+        "history_innovation/suppress_observed": [
+          -1.13,
+          -2.43,
+          0.09
+        ]
+      },
+      "eligible": 8526,
+      "starts": 48
+    }
+  },
+  "pusht_reserve": {
+    "rate": {
+      "history_innovation": 7.28,
+      "history_difference": 5.71,
+      "raw": 6.45,
+      "innovation": 2.81,
+      "difference": 3.89,
+      "ordinary": 5.38
+    },
+    "per_seed": {
+      "history_innovation": [
+        4.47,
+        8.44,
+        8.93
+      ],
+      "history_difference": [
+        5.46,
+        1.99,
+        9.68
+      ],
+      "raw": [
+        7.44,
+        5.46,
+        6.45
+      ],
+      "innovation": [
+        3.47,
+        2.73,
+        2.23
+      ],
+      "difference": [
+        7.2,
+        4.22,
+        0.25
+      ],
+      "ordinary": [
+        2.23,
+        8.44,
+        5.46
+      ]
+    },
+    "main_minus": {
+      "history_difference": [
+        1.57,
+        -0.29,
+        3.73
+      ],
+      "raw": [
+        0.83,
+        -3.75,
+        5.36
+      ],
+      "innovation": [
+        4.47,
+        0.84,
+        9.04
+      ],
+      "difference": [
+        3.39,
+        -1.43,
+        8.38
+      ],
+      "ordinary": [
+        1.9,
+        -2.22,
+        7.35
+      ]
+    },
+    "eligible": 403,
+    "starts": 16
+  },
+  "cube_pixel": {
+    "rate": {
+      "history_innovation": 30.3,
+      "history_difference": 30.33,
+      "raw": 31.09,
+      "innovation": 28.96,
+      "difference": 30.04,
+      "ordinary": 31.27
+    },
+    "per_seed": {
+      "history_innovation": [
+        29.72,
+        31.89,
+        29.28
+      ],
+      "history_difference": [
+        29.72,
+        31.02,
+        30.26
+      ],
+      "raw": [
+        28.42,
+        34.82,
+        30.04
+      ],
+      "innovation": [
+        29.39,
+        32.43,
+        25.05
+      ],
+      "difference": [
+        30.26,
+        33.19,
+        26.68
+      ],
+      "ordinary": [
+        31.24,
+        33.41,
+        29.18
+      ]
+    },
+    "main_minus": {
+      "history_difference": [
+        -0.04,
+        -0.67,
+        0.63
+      ],
+      "raw": [
+        -0.8,
+        -1.83,
+        0.17
+      ],
+      "innovation": [
+        1.34,
+        -1.31,
+        4.1
+      ],
+      "difference": [
+        0.25,
+        -1.48,
+        2.02
+      ],
+      "ordinary": [
+        -0.98,
+        -1.91,
+        0.09
+      ]
+    },
+    "eligible": 922,
+    "starts": 48,
+    "observed_channel": {
+      "rate": {
+        "history_innovation/observed": 31.42,
+        "history_innovation/suppress_observed": 31.34
+      },
+      "per_seed": {
+        "history_innovation/observed": [
+          30.48,
+          32.32,
+          31.45
+        ],
+        "history_innovation/suppress_observed": [
+          30.26,
+          32.32,
+          31.45
+        ]
+      },
+      "main_minus": {
+        "history_innovation/suppress_observed": [
+          0.07,
+          -0.08,
+          0.26
+        ]
+      },
+      "eligible": 922,
+      "starts": 48
+    }
+  },
+  "cube_natural": {
+    "rate": {
+      "history_innovation": 23.02,
+      "history_difference": 22.86,
+      "raw": 21.17,
+      "innovation": 25.81,
+      "difference": 24.88
+    },
+    "per_seed": {
+      "history_innovation": [
+        15.21,
+        29.91,
+        23.95
+      ],
+      "history_difference": [
+        15.46,
+        29.78,
+        23.32
+      ],
+      "raw": [
+        15.08,
+        27.76,
+        20.66
+      ],
+      "innovation": [
+        18.5,
+        30.16,
+        28.77
+      ],
+      "difference": [
+        20.03,
+        28.9,
+        25.73
+      ]
+    },
+    "main_minus": {
+      "history_difference": [
+        0.17,
+        -0.56,
+        0.91
+      ],
+      "raw": [
+        1.86,
+        -0.89,
+        4.37
+      ],
+      "innovation": [
+        -2.79,
+        -8.48,
+        3.01
+      ],
+      "difference": [
+        -1.86,
+        -7.07,
+        3.69
+      ]
+    },
+    "eligible": 789,
+    "starts": 48,
+    "stopped_prior": {
+      "rate": {
+        "history_stop": 23.07,
+        "history_innovation": 23.02,
+        "history_difference": 22.86,
+        "raw": 21.17
+      },
+      "per_seed": {
+        "history_stop": [
+          15.46,
+          29.78,
+          23.95
+        ],
+        "history_innovation": [
+          15.21,
+          29.91,
+          23.95
+        ],
+        "history_difference": [
+          15.46,
+          29.78,
+          23.32
+        ],
+        "raw": [
+          15.08,
+          27.76,
+          20.66
+        ]
+      },
+      "main_minus": {
+        "history_innovation": [
+          0.04,
+          -0.38,
+          0.47
+        ],
+        "history_difference": [
+          0.21,
+          -0.72,
+          1.14
+        ],
+        "raw": [
+          1.9,
+          -0.9,
+          4.58
+        ]
+      },
+      "eligible": 789,
+      "starts": 48
+    },
+    "swap_reference": {
+      "rate": {
+        "history_innovation": 23.02,
+        "history_innovation/same_weights_difference": 23.49
+      },
+      "per_seed": {
+        "history_innovation": [
+          15.21,
+          29.91,
+          23.95
+        ],
+        "history_innovation/same_weights_difference": [
+          15.59,
+          30.29,
+          24.59
+        ]
+      },
+      "main_minus": {
+        "history_innovation/same_weights_difference": [
+          -0.46,
+          -1.16,
+          0.15
+        ]
+      },
+      "eligible": 789,
+      "starts": 48
+    },
+    "observed_channel": {
+      "rate": {
+        "history_innovation/observed": 31.39,
+        "history_innovation/suppress_observed": 31.64
+      },
+      "per_seed": {
+        "history_innovation/observed": [
+          25.1,
+          40.05,
+          29.02
+        ],
+        "history_innovation/suppress_observed": [
+          23.45,
+          42.08,
+          29.4
+        ]
+      },
+      "main_minus": {
+        "history_innovation/suppress_observed": [
+          -0.25,
+          -1.56,
+          1.04
+        ]
+      },
+      "eligible": 789,
+      "starts": 48
+    }
+  },
+  "cube_shared": {
+    "rate": {
+      "history_innovation": 18.18,
+      "history_difference": 18.08,
+      "raw": 18.81,
+      "innovation": 11.86,
+      "difference": 14.18
+    },
+    "per_seed": {
+      "history_innovation": [
+        15.76,
+        19.78,
+        19.01
+      ],
+      "history_difference": [
+        16.06,
+        19.26,
+        18.93
+      ],
+      "raw": [
+        17.88,
+        20.59,
+        17.96
+      ],
+      "innovation": [
+        11.13,
+        11.68,
+        12.76
+      ],
+      "difference": [
+        15.41,
+        14.21,
+        12.93
+      ]
+    },
+    "main_minus": {
+      "history_difference": [
+        0.1,
+        -0.45,
+        0.62
+      ],
+      "raw": [
+        -0.63,
+        -2.39,
+        1.15
+      ],
+      "innovation": [
+        6.33,
+        3.65,
+        9.0
+      ],
+      "difference": [
+        4.0,
+        1.07,
+        6.9
+      ]
+    },
+    "eligible": 3998,
+    "starts": 48,
+    "stopped_prior": {
+      "rate": {
+        "history_stop": 18.4,
+        "history_innovation": 18.18,
+        "history_difference": 18.08,
+        "raw": 18.81
+      },
+      "per_seed": {
+        "history_stop": [
+          15.66,
+          20.21,
+          19.33
+        ],
+        "history_innovation": [
+          15.76,
+          19.78,
+          19.01
+        ],
+        "history_difference": [
+          16.06,
+          19.26,
+          18.93
+        ],
+        "raw": [
+          17.88,
+          20.59,
+          17.96
+        ]
+      },
+      "main_minus": {
+        "history_innovation": [
+          0.22,
+          0.03,
+          0.41
+        ],
+        "history_difference": [
+          0.32,
+          -0.23,
+          0.82
+        ],
+        "raw": [
+          -0.41,
+          -2.21,
+          1.41
+        ]
+      },
+      "eligible": 3998,
+      "starts": 48
+    },
+    "swap_reference": {
+      "rate": {
+        "history_innovation": 18.18,
+        "history_innovation/same_weights_difference": 18.16
+      },
+      "per_seed": {
+        "history_innovation": [
+          15.76,
+          19.78,
+          19.01
+        ],
+        "history_innovation/same_weights_difference": [
+          15.51,
+          20.01,
+          18.96
+        ]
+      },
+      "main_minus": {
+        "history_innovation/same_weights_difference": [
+          0.03,
+          -0.25,
+          0.32
+        ]
+      },
+      "eligible": 3998,
+      "starts": 48
+    },
+    "observed_channel": {
+      "rate": {
+        "history_innovation/observed": 19.83,
+        "history_innovation/suppress_observed": 19.83
+      },
+      "per_seed": {
+        "history_innovation/observed": [
+          17.61,
+          21.39,
+          20.49
+        ],
+        "history_innovation/suppress_observed": [
+          17.66,
+          21.21,
+          20.64
+        ]
+      },
+      "main_minus": {
+        "history_innovation/suppress_observed": [
+          -0.01,
+          -0.7,
+          0.74
+        ]
+      },
+      "eligible": 3998,
+      "starts": 48
+    }
+  },
+  "tworooms_pixel": {
+    "rate": {
+      "history_innovation": 56.74,
+      "history_difference": 57.52,
+      "raw": 57.4,
+      "innovation": 58.14,
+      "difference": 60.2,
+      "ordinary": 57.1
+    },
+    "per_seed": {
+      "history_innovation": [
+        60.18,
+        57.23,
+        52.81
+      ],
+      "history_difference": [
+        60.64,
+        58.42,
+        53.49
+      ],
+      "raw": [
+        57.69,
+        58.99,
+        55.53
+      ],
+      "innovation": [
+        60.41,
+        60.29,
+        53.72
+      ],
+      "difference": [
+        63.02,
+        64.15,
+        53.43
+      ],
+      "ordinary": [
+        58.42,
+        57.06,
+        55.81
+      ]
+    },
+    "main_minus": {
+      "history_difference": [
+        -0.78,
+        -1.7,
+        0.26
+      ],
+      "raw": [
+        -0.66,
+        -2.25,
+        0.98
+      ],
+      "innovation": [
+        -1.4,
+        -4.71,
+        2.02
+      ],
+      "difference": [
+        -3.46,
+        -6.27,
+        -0.37
+      ],
+      "ordinary": [
+        -0.36,
+        -2.7,
+        1.83
+      ]
+    },
+    "eligible": 1763,
+    "starts": 48,
+    "observed_channel": {
+      "rate": {
+        "history_innovation/observed": 66.82,
+        "history_innovation/suppress_observed": 66.84
+      },
+      "per_seed": {
+        "history_innovation/observed": [
+          69.14,
+          65.68,
+          65.63
+        ],
+        "history_innovation/suppress_observed": [
+          69.2,
+          65.68,
+          65.63
+        ]
+      },
+      "main_minus": {
+        "history_innovation/suppress_observed": [
+          -0.02,
+          -0.18,
+          0.15
+        ]
+      },
+      "eligible": 1763,
+      "starts": 48
+    }
+  },
+  "tworooms_natural": {
+    "rate": {
+      "history_innovation": 22.67,
+      "history_difference": 22.3,
+      "raw": 21.45,
+      "innovation": 18.03,
+      "difference": 18.23
+    },
+    "per_seed": {
+      "history_innovation": [
+        23.2,
+        23.2,
+        21.61
+      ],
+      "history_difference": [
+        23.08,
+        22.95,
+        20.88
+      ],
+      "raw": [
+        21.67,
+        23.81,
+        18.86
+      ],
+      "innovation": [
+        18.38,
+        17.03,
+        18.68
+      ],
+      "difference": [
+        17.34,
+        16.48,
+        20.88
+      ]
+    },
+    "main_minus": {
+      "history_difference": [
+        0.37,
+        -0.31,
+        1.02
+      ],
+      "raw": [
+        1.22,
+        -0.68,
+        3.12
+      ],
+      "innovation": [
+        4.64,
+        2.06,
+        6.97
+      ],
+      "difference": [
+        4.44,
+        1.74,
+        6.88
+      ]
+    },
+    "eligible": 1638,
+    "starts": 48,
+    "stopped_prior": {
+      "rate": {
+        "history_stop": 22.79,
+        "history_innovation": 22.67,
+        "history_difference": 22.3,
+        "raw": 21.45
+      },
+      "per_seed": {
+        "history_stop": [
+          23.57,
+          23.02,
+          21.79
+        ],
+        "history_innovation": [
+          23.2,
+          23.2,
+          21.61
+        ],
+        "history_difference": [
+          23.08,
+          22.95,
+          20.88
+        ],
+        "raw": [
+          21.67,
+          23.81,
+          18.86
+        ]
+      },
+      "main_minus": {
+        "history_innovation": [
+          0.12,
+          -0.2,
+          0.45
+        ],
+        "history_difference": [
+          0.49,
+          -0.19,
+          1.16
+        ],
+        "raw": [
+          1.34,
+          -0.59,
+          3.26
+        ]
+      },
+      "eligible": 1638,
+      "starts": 48
+    },
+    "swap_reference": {
+      "rate": {
+        "history_innovation": 22.67,
+        "history_innovation/same_weights_difference": 22.73
+      },
+      "per_seed": {
+        "history_innovation": [
+          23.2,
+          23.2,
+          21.61
+        ],
+        "history_innovation/same_weights_difference": [
+          23.32,
+          22.95,
+          21.92
+        ]
+      },
+      "main_minus": {
+        "history_innovation/same_weights_difference": [
+          -0.06,
+          -0.56,
+          0.41
+        ]
+      },
+      "eligible": 1638,
+      "starts": 48
+    },
+    "observed_channel": {
+      "rate": {
+        "history_innovation/observed": 24.64,
+        "history_innovation/suppress_observed": 24.5
+      },
+      "per_seed": {
+        "history_innovation/observed": [
+          23.44,
+          25.27,
+          25.21
+        ],
+        "history_innovation/suppress_observed": [
+          23.99,
+          25.21,
+          24.3
+        ]
+      },
+      "main_minus": {
+        "history_innovation/suppress_observed": [
+          0.14,
+          -0.7,
+          0.96
+        ]
+      },
+      "eligible": 1638,
+      "starts": 48
+    }
+  },
+  "tworooms_shared": {
+    "rate": {
+      "history_innovation": 20.94,
+      "history_difference": 21.15,
+      "raw": 20.93,
+      "innovation": 17.66,
+      "difference": 17.53
+    },
+    "per_seed": {
+      "history_innovation": [
+        22.2,
+        21.25,
+        19.36
+      ],
+      "history_difference": [
+        21.98,
+        21.5,
+        19.96
+      ],
+      "raw": [
+        20.67,
+        21.75,
+        20.37
+      ],
+      "innovation": [
+        18.34,
+        16.74,
+        17.89
+      ],
+      "difference": [
+        19.14,
+        15.68,
+        17.76
+      ]
+    },
+    "main_minus": {
+      "history_difference": [
+        -0.21,
+        -0.68,
+        0.25
+      ],
+      "raw": [
+        0.01,
+        -1.25,
+        1.29
+      ],
+      "innovation": [
+        3.28,
+        1.05,
+        5.57
+      ],
+      "difference": [
+        3.41,
+        1.46,
+        5.39
+      ]
+    },
+    "eligible": 6373,
+    "starts": 48,
+    "stopped_prior": {
+      "rate": {
+        "history_stop": 20.95,
+        "history_innovation": 20.94,
+        "history_difference": 21.15,
+        "raw": 20.93
+      },
+      "per_seed": {
+        "history_stop": [
+          22.2,
+          21.34,
+          19.32
+        ],
+        "history_innovation": [
+          22.2,
+          21.25,
+          19.36
+        ],
+        "history_difference": [
+          21.98,
+          21.5,
+          19.96
+        ],
+        "raw": [
+          20.67,
+          21.75,
+          20.37
+        ]
+      },
+      "main_minus": {
+        "history_innovation": [
+          0.02,
+          -0.08,
+          0.12
+        ],
+        "history_difference": [
+          -0.19,
+          -0.66,
+          0.28
+        ],
+        "raw": [
+          0.03,
+          -1.21,
+          1.29
+        ]
+      },
+      "eligible": 6373,
+      "starts": 48
+    },
+    "swap_reference": {
+      "rate": {
+        "history_innovation": 20.94,
+        "history_innovation/same_weights_difference": 20.78
+      },
+      "per_seed": {
+        "history_innovation": [
+          22.2,
+          21.25,
+          19.36
+        ],
+        "history_innovation/same_weights_difference": [
+          21.84,
+          21.23,
+          19.25
+        ]
+      },
+      "main_minus": {
+        "history_innovation/same_weights_difference": [
+          0.16,
+          -0.2,
+          0.53
+        ]
+      },
+      "eligible": 6373,
+      "starts": 48
+    },
+    "observed_channel": {
+      "rate": {
+        "history_innovation/observed": 21.72,
+        "history_innovation/suppress_observed": 21.84
+      },
+      "per_seed": {
+        "history_innovation/observed": [
+          23.66,
+          19.93,
+          21.56
+        ],
+        "history_innovation/suppress_observed": [
+          23.07,
+          20.81,
+          21.65
+        ]
+      },
+      "main_minus": {
+        "history_innovation/suppress_observed": [
+          -0.13,
+          -0.9,
+          0.65
+        ]
+      },
+      "eligible": 6373,
+      "starts": 48
+    }
+  }
+}
