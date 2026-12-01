@@ -1,0 +1,126 @@
+[
+  {
+    "q": 0,
+    "episode": 69,
+    "original_error": 8.881784197001252e-15,
+    "fraction": 0.25,
+    "rms": 0.3284453722103495,
+    "alternative_error": 0.9253038199585806,
+    "donor": 130
+  },
+  {
+    "q": 1,
+    "episode": 186,
+    "original_error": 4.440892098500626e-15
+  },
+  {
+    "q": 2,
+    "episode": 154,
+    "original_error": 2.6645352591003757e-14,
+    "fraction": 0.25,
+    "rms": 0.33842437891915533,
+    "alternative_error": 0.7965726504934212,
+    "donor": 99
+  },
+  {
+    "q": 3,
+    "episode": 217,
+    "original_error": 0.0
+  },
+  {
+    "q": 4,
+    "episode": 99,
+    "original_error": 0.0,
+    "fraction": 0.25,
+    "rms": 0.35651059063506224,
+    "alternative_error": 0.88066874180877,
+    "donor": 31
+  },
+  {
+    "q": 5,
+    "episode": 223,
+    "original_error": 2.220446049250313e-15
+  },
+  {
+    "q": 6,
+    "episode": 73,
+    "original_error": 4.440892098500626e-15
+  },
+  {
+    "q": 7,
+    "episode": 74,
+    "original_error": 0.0
+  },
+  {
+    "q": 8,
+    "episode": 24,
+    "original_error": 8.881784197001252e-15
+  },
+  {
+    "q": 9,
+    "episode": 72,
+    "original_error": 4.440892098500626e-15
+  },
+  {
+    "q": 10,
+    "episode": 34,
+    "original_error": 0.0,
+    "fraction": 0.25,
+    "rms": 0.3688960443874427,
+    "alternative_error": 0.5513070432923328,
+    "donor": 19
+  },
+  {
+    "q": 11,
+    "episode": 129,
+    "original_error": 8.881784197001252e-15
+  },
+  {
+    "q": 12,
+    "episode": 145,
+    "original_error": 0.0
+  },
+  {
+    "q": 13,
+    "episode": 201,
+    "original_error": 8.881784197001252e-15
+  },
+  {
+    "q": 14,
+    "episode": 227,
+    "original_error": 1.3322676295501878e-14,
+    "fraction": 0.25,
+    "rms": 0.3464073386367713,
+    "alternative_error": 0.9971482199849646,
+    "donor": 94
+  },
+  {
+    "q": 15,
+    "episode": 103,
+    "original_error": 8.881784197001252e-15
+  },
+  {
+    "q": 16,
+    "episode": 149,
+    "original_error": 8.881784197001252e-15
+  },
+  {
+    "q": 17,
+    "episode": 182,
+    "original_error": 4.440892098500626e-15,
+    "fraction": 0.5,
+    "rms": 0.7862210024643349,
+    "alternative_error": 0.6585001236379551,
+    "donor": 34
+  },
+  {
+    "q": 18,
+    "episode": 246,
+    "original_error": 0.0
+  },
+  {
+    "q": 19,
+    "episode": 179,
+    "original_error": 4.440892098500626e-15
+  }
+]

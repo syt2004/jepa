@@ -1,0 +1,520 @@
+{
+  "cube": {
+    "runs": 224,
+    "outside": 222,
+    "coordinates": 28000,
+    "cost_fraction": 0.09732112530661041,
+    "cost_fraction_ci": [
+      0.07029937095396635,
+      0.13331472054571153
+    ],
+    "projected_loses_nominal_gain": 54,
+    "raw_improved": 219,
+    "improvement_reversed": 49,
+    "example": null,
+    "outside_coordinates": 1813,
+    "materially_lower": 217,
+    "no_clip_relative_difference": 2.0851480637575724e-06,
+    "identical_path": 26,
+    "max_delta": 0.19596668718276591,
+    "native_disagreements": 49,
+    "relative_cost_median": 0.7211877798869919,
+    "pairs": 88,
+    "rank_flips": 34,
+    "discordant": 14,
+    "clip_rescued": 5,
+    "clip_lost": 6,
+    "pair_forecasts": {
+      "n": 44,
+      "discordant": 14,
+      "random": {
+        "point": 0.840909090909091,
+        "ci": [
+          0.75,
+          0.9147727272727274
+        ],
+        "resamples": 8000
+      },
+      "outward": {
+        "correct": 5.0,
+        "gain": {
+          "point": -0.022727272727272724,
+          "ci": [
+            -0.07386363636363637,
+            0.028409090909090908
+          ],
+          "resamples": 8000
+        },
+        "own_over_borrowed": {
+          "point": -0.02959830866807611,
+          "ci": [
+            -0.08752694884997778,
+            0.021698190375515913
+          ],
+          "resamples": 8000
+        }
+      },
+      "exposure": {
+        "correct": 6.0,
+        "gain": {
+          "point": -0.011363636363636362,
+          "ci": [
+            -0.0625,
+            0.03977272727272727
+          ],
+          "resamples": 8000
+        },
+        "own_over_borrowed": {
+          "point": -0.011627906976744184,
+          "ci": [
+            -0.06760301642959045,
+            0.04231765941564578
+          ],
+          "resamples": 8000
+        }
+      },
+      "reverse": {
+        "correct": 8.0,
+        "gain": {
+          "point": 0.011363636363636362,
+          "ci": [
+            -0.03977272727272727,
+            0.0625
+          ],
+          "resamples": 8000
+        },
+        "own_over_borrowed": {
+          "point": 0.010570824524312895,
+          "ci": [
+            -0.04324445584194591,
+            0.06469626221292415
+          ],
+          "resamples": 8000
+        }
+      }
+    },
+    "natural_auc": {
+      "outward": {
+        "point": 0.6074074074074074,
+        "ci": [
+          0.2553191489361702,
+          0.8936170212765957
+        ],
+        "resamples": 7650
+      },
+      "exposure": {
+        "point": 0.24444444444444444,
+        "ci": [
+          0.021739130434782608,
+          0.46808510638297873
+        ],
+        "resamples": 7650
+      },
+      "reverse": {
+        "point": 0.16296296296296298,
+        "ci": [
+          0.06521739130434782,
+          0.2765957446808511
+        ],
+        "resamples": 7650
+      }
+    }
+  },
+  "pusht": {
+    "runs": 144,
+    "outside": 4,
+    "coordinates": 7200,
+    "cost_fraction": 0.0009582703976772922,
+    "cost_fraction_ci": [
+      2.717125018871537e-09,
+      0.002950652437330567
+    ],
+    "projected_loses_nominal_gain": 0,
+    "raw_improved": 144,
+    "improvement_reversed": 0,
+    "example": null,
+    "outside_coordinates": 5,
+    "materially_lower": 4,
+    "no_clip_relative_difference": 2.8014183044433594e-06,
+    "identical_path": 0,
+    "max_delta": 86.30624768933399,
+    "native_disagreements": 0,
+    "relative_cost_median": 0.07585234103052979,
+    "pairs": 48,
+    "rank_flips": 2,
+    "discordant": 4,
+    "clip_rescued": 1,
+    "clip_lost": 0,
+    "pair_forecasts": {
+      "n": 24,
+      "discordant": 4,
+      "random": {
+        "point": 0.8124999999999999,
+        "ci": [
+          0.6666666666666666,
+          0.9374999999999999
+        ],
+        "resamples": 8000
+      },
+      "outward": {
+        "correct": 2.0,
+        "gain": {
+          "point": 0.0,
+          "ci": [
+            -0.041666666666666664,
+            0.041666666666666664
+          ],
+          "resamples": 8000
+        },
+        "own_over_borrowed": {
+          "point": 0.0,
+          "ci": [
+            -0.045850331733483886,
+            0.047573169584039135
+          ],
+          "resamples": 8000
+        }
+      },
+      "exposure": {
+        "correct": 2.0,
+        "gain": {
+          "point": 0.0,
+          "ci": [
+            -0.041666666666666664,
+            0.041666666666666664
+          ],
+          "resamples": 8000
+        },
+        "own_over_borrowed": {
+          "point": 0.0,
+          "ci": [
+            -0.027997364953886692,
+            0.02717391304347826
+          ],
+          "resamples": 8000
+        }
+      },
+      "reverse": {
+        "correct": 2.0,
+        "gain": {
+          "point": 0.0,
+          "ci": [
+            -0.041666666666666664,
+            0.041666666666666664
+          ],
+          "resamples": 8000
+        },
+        "own_over_borrowed": {
+          "point": 0.0,
+          "ci": [
+            -0.023809523809523808,
+            0.024999999999999998
+          ],
+          "resamples": 8000
+        }
+      }
+    },
+    "natural_auc": {
+      "outward": {
+        "point": 0.5213675213675214,
+        "ci": [
+          0.2819642857142857,
+          0.7911111111111111
+        ],
+        "resamples": 7995
+      },
+      "exposure": {
+        "point": 0.5327635327635327,
+        "ci": [
+          0.287209985959986,
+          0.8048780487804879
+        ],
+        "resamples": 7995
+      },
+      "reverse": {
+        "point": 0.49572649572649574,
+        "ci": [
+          0.25508673469387755,
+          0.7488809658860707
+        ],
+        "resamples": 7995
+      }
+    }
+  },
+  "reacher": {
+    "runs": 136,
+    "outside": 135,
+    "coordinates": 6800,
+    "cost_fraction": 0.8080866875307728,
+    "cost_fraction_ci": [
+      0.5797429533001014,
+      1.1564002253909778
+    ],
+    "projected_loses_nominal_gain": 60,
+    "raw_improved": 133,
+    "improvement_reversed": 57,
+    "example": {
+      "episode": 69,
+      "q": 0,
+      "batch": "probability",
+      "seed_index": 1,
+      "raw": [
+        1.359507441520691,
+        1.1932405233383179
+      ],
+      "clip": [
+        5.931096076965332,
+        8.17662239074707
+      ],
+      "first": [
+        3,
+        0
+      ]
+    },
+    "outside_coordinates": 779,
+    "materially_lower": 134,
+    "no_clip_relative_difference": 0.0,
+    "identical_path": 135,
+    "max_delta": 0.0,
+    "native_disagreements": 0,
+    "relative_cost_median": 0.8540668180190604,
+    "pairs": 44,
+    "rank_flips": 21,
+    "discordant": 19,
+    "clip_rescued": 7,
+    "clip_lost": 3,
+    "pair_forecasts": {
+      "n": 22,
+      "discordant": 19,
+      "random": {
+        "point": 0.4204545454545454,
+        "ci": [
+          0.28409090909090906,
+          0.5568181818181819
+        ],
+        "resamples": 8000
+      },
+      "outward": {
+        "correct": 12.0,
+        "gain": {
+          "point": 0.05681818181818182,
+          "ci": [
+            -0.045454545454545456,
+            0.14772727272727273
+          ],
+          "resamples": 8000
+        },
+        "own_over_borrowed": {
+          "point": 0.05952380952380953,
+          "ci": [
+            -0.05924000341763498,
+            0.16428810998083443
+          ],
+          "resamples": 8000
+        }
+      },
+      "exposure": {
+        "correct": 13.0,
+        "gain": {
+          "point": 0.07954545454545454,
+          "ci": [
+            -0.02272727272727272,
+            0.17045454545454547
+          ],
+          "resamples": 8000
+        },
+        "own_over_borrowed": {
+          "point": 0.08116883116883117,
+          "ci": [
+            -0.0116770619731146,
+            0.1768403964456596
+          ],
+          "resamples": 8000
+        }
+      },
+      "reverse": {
+        "correct": 12.0,
+        "gain": {
+          "point": 0.05681818181818181,
+          "ci": [
+            -0.04545454545454545,
+            0.1590909090909091
+          ],
+          "resamples": 8000
+        },
+        "own_over_borrowed": {
+          "point": 0.056277056277056266,
+          "ci": [
+            -0.06767790688843321,
+            0.17825871496924103
+          ],
+          "resamples": 8000
+        }
+      }
+    },
+    "natural_auc": {
+      "outward": {
+        "point": 0.3844797178130511,
+        "ci": [
+          0.22592293906810035,
+          0.5513148425787104
+        ],
+        "resamples": 8000
+      },
+      "exposure": {
+        "point": 0.49206349206349204,
+        "ci": [
+          0.32342126623376627,
+          0.6555565268065268
+        ],
+        "resamples": 8000
+      },
+      "reverse": {
+        "point": 0.5396825396825397,
+        "ci": [
+          0.3702359346642468,
+          0.711436374424124
+        ],
+        "resamples": 8000
+      }
+    }
+  },
+  "tworooms": {
+    "runs": 216,
+    "outside": 216,
+    "coordinates": 10800,
+    "cost_fraction": 1.4547288315852858,
+    "cost_fraction_ci": [
+      1.2867182397802337,
+      1.6490630724353257
+    ],
+    "projected_loses_nominal_gain": 134,
+    "raw_improved": 191,
+    "improvement_reversed": 109,
+    "example": {
+      "episode": 69,
+      "q": 0,
+      "batch": "probability",
+      "seed_index": 1,
+      "raw": [
+        73.09934997558594,
+        24.381568908691406
+      ],
+      "clip": [
+        369.64935302734375,
+        408.3580322265625
+      ],
+      "first": [
+        0,
+        25
+      ]
+    },
+    "outside_coordinates": 3956,
+    "materially_lower": 215,
+    "no_clip_relative_difference": null,
+    "identical_path": 216,
+    "max_delta": 0.0,
+    "native_disagreements": 0,
+    "relative_cost_median": 0.944083182394772,
+    "pairs": 84,
+    "rank_flips": 46,
+    "discordant": 12,
+    "clip_rescued": 0,
+    "clip_lost": 5,
+    "pair_forecasts": {
+      "n": 42,
+      "discordant": 12,
+      "random": {
+        "point": 0.857142857142857,
+        "ci": [
+          0.7738095238095237,
+          0.9285714285714286
+        ],
+        "resamples": 8000
+      },
+      "outward": {
+        "correct": 3.0,
+        "gain": {
+          "point": -0.03571428571428571,
+          "ci": [
+            -0.08333333333333333,
+            0.005952380952380952
+          ],
+          "resamples": 8000
+        },
+        "own_over_borrowed": {
+          "point": -0.04123112659698025,
+          "ci": [
+            -0.08974030409043245,
+            0.0010913908246224955
+          ],
+          "resamples": 8000
+        }
+      },
+      "exposure": {
+        "correct": 7.0,
+        "gain": {
+          "point": 0.011904761904761904,
+          "ci": [
+            -0.03571428571428571,
+            0.05952380952380952
+          ],
+          "resamples": 8000
+        },
+        "own_over_borrowed": {
+          "point": 0.005226480836236934,
+          "ci": [
+            -0.03776894599303136,
+            0.047502903600464566
+          ],
+          "resamples": 8000
+        }
+      },
+      "reverse": {
+        "correct": 8.0,
+        "gain": {
+          "point": 0.023809523809523808,
+          "ci": [
+            -0.023809523809523808,
+            0.07142857142857142
+          ],
+          "resamples": 8000
+        },
+        "own_over_borrowed": {
+          "point": 0.016260162601626015,
+          "ci": [
+            -0.022297836817653887,
+            0.056059702492629274
+          ],
+          "resamples": 8000
+        }
+      }
+    },
+    "natural_auc": {
+      "outward": {
+        "point": 0.4074074074074074,
+        "ci": [
+          0.13953182374541004,
+          0.686411149825784
+        ],
+        "resamples": 7999
+      },
+      "exposure": {
+        "point": 0.698005698005698,
+        "ci": [
+          0.5087108013937283,
+          0.8611111111111112
+        ],
+        "resamples": 7999
+      },
+      "reverse": {
+        "point": 0.5783475783475783,
+        "ci": [
+          0.313125,
+          0.8353808353808354
+        ],
+        "resamples": 7999
+      }
+    }
+  }
+}

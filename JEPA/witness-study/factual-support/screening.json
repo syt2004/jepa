@@ -1,0 +1,178 @@
+{
+  "tworooms": [
+    {
+      "risk_start": 0.696875,
+      "risk_goal": 0.553125,
+      "risk_actions": 0.51875,
+      "risk_visual": 0.503125,
+      "risk_full": 0.590625,
+      "visual_motion": 0.628125,
+      "native_motion": 0.690625,
+      "native_alternative": 0.6125,
+      "visual_alternative": 0.51875,
+      "estimated_motion": 0.575,
+      "action_projection": 0.625,
+      "decoded_motion": 0.721875
+    },
+    {
+      "risk_start": 0.5272727272727272,
+      "risk_goal": 0.602020202020202,
+      "risk_actions": 0.6545454545454545,
+      "risk_visual": 0.5474747474747474,
+      "risk_full": 0.5606060606060606,
+      "visual_motion": 0.44242424242424244,
+      "native_motion": 0.8747474747474747,
+      "native_alternative": 0.6828282828282828,
+      "visual_alternative": 0.4686868686868687,
+      "estimated_motion": 0.5353535353535354,
+      "action_projection": 0.509090909090909,
+      "decoded_motion": 0.7616161616161616
+    },
+    {
+      "risk_start": 0.6794425087108014,
+      "risk_goal": 0.759581881533101,
+      "risk_actions": 0.5888501742160279,
+      "risk_visual": 0.6933797909407665,
+      "risk_full": 0.794425087108014,
+      "visual_motion": 0.5052264808362369,
+      "native_motion": 0.8745644599303136,
+      "native_alternative": 0.7909407665505227,
+      "visual_alternative": 0.6515679442508711,
+      "estimated_motion": 0.7560975609756098,
+      "action_projection": 0.6550522648083623,
+      "decoded_motion": 0.7177700348432056
+    }
+  ],
+  "reacher": [
+    {
+      "risk_start": 0.42329545454545453,
+      "risk_goal": 0.3721590909090909,
+      "risk_actions": 0.2840909090909091,
+      "risk_visual": 0.3465909090909091,
+      "risk_full": 0.23011363636363635,
+      "visual_motion": 0.7102272727272727,
+      "native_motion": 0.7272727272727273,
+      "native_alternative": 0.5227272727272727,
+      "visual_alternative": 0.7159090909090909,
+      "estimated_motion": 0.3181818181818182,
+      "action_projection": 0.42045454545454547,
+      "decoded_motion": 0.7727272727272727
+    },
+    {
+      "risk_start": 0.39372822299651566,
+      "risk_goal": 0.3588850174216028,
+      "risk_actions": 0.25609756097560976,
+      "risk_visual": 0.3641114982578397,
+      "risk_full": 0.3344947735191638,
+      "visual_motion": 0.6585365853658537,
+      "native_motion": 0.6724738675958188,
+      "native_alternative": 0.5958188153310104,
+      "visual_alternative": 0.7491289198606271,
+      "estimated_motion": 0.5226480836236934,
+      "action_projection": 0.8536585365853658,
+      "decoded_motion": 0.735191637630662
+    },
+    {
+      "risk_start": 0.4604651162790698,
+      "risk_goal": 0.44651162790697674,
+      "risk_actions": 0.49767441860465117,
+      "risk_visual": 0.37209302325581395,
+      "risk_full": 0.4372093023255814,
+      "visual_motion": 0.6790697674418604,
+      "native_motion": 0.6511627906976745,
+      "native_alternative": 0.641860465116279,
+      "visual_alternative": 0.5813953488372093,
+      "estimated_motion": 0.3674418604651163,
+      "action_projection": 0.6325581395348837,
+      "decoded_motion": 0.6325581395348837
+    }
+  ],
+  "pusht": [
+    {
+      "risk_start": 0.2609375,
+      "risk_goal": 0.4,
+      "risk_actions": 0.546875,
+      "risk_visual": 0.259375,
+      "risk_full": 0.4859375,
+      "visual_motion": 0.421875,
+      "native_motion": 0.625,
+      "native_alternative": 0.621875,
+      "visual_alternative": 0.515625,
+      "estimated_motion": 0.659375,
+      "action_projection": 0.4625,
+      "decoded_motion": 0.58125
+    },
+    {
+      "risk_start": 0.6592592592592592,
+      "risk_goal": 0.35555555555555557,
+      "risk_actions": 0.6444444444444445,
+      "risk_visual": 0.8,
+      "risk_full": 0.8,
+      "visual_motion": 0.2814814814814815,
+      "native_motion": 0.6888888888888889,
+      "native_alternative": 0.8518518518518519,
+      "visual_alternative": 0.362962962962963,
+      "estimated_motion": 0.8518518518518519,
+      "action_projection": 0.42962962962962964,
+      "decoded_motion": 0.7333333333333333
+    },
+    {
+      "risk_start": 0.5384615384615384,
+      "risk_goal": 0.36752136752136755,
+      "risk_actions": 0.5698005698005698,
+      "risk_visual": 0.43874643874643876,
+      "risk_full": 0.5555555555555556,
+      "visual_motion": 0.6780626780626781,
+      "native_motion": 0.6324786324786325,
+      "native_alternative": 0.5868945868945868,
+      "visual_alternative": 0.6296296296296297,
+      "estimated_motion": 0.6467236467236467,
+      "action_projection": 0.6638176638176638,
+      "decoded_motion": 0.6524216524216524
+    }
+  ],
+  "cube": [
+    {
+      "risk_start": 0.40476190476190477,
+      "risk_goal": 0.4623015873015873,
+      "risk_actions": 0.875,
+      "risk_visual": 0.376984126984127,
+      "risk_full": 0.8492063492063492,
+      "visual_motion": 0.5277777777777778,
+      "native_motion": 0.5793650793650794,
+      "native_alternative": 0.6746031746031746,
+      "visual_alternative": 0.5714285714285714,
+      "estimated_motion": 0.7063492063492064,
+      "action_projection": 0.5555555555555556,
+      "decoded_motion": 0.5674603174603174
+    },
+    {
+      "risk_start": 0.5674418604651162,
+      "risk_goal": 0.6651162790697674,
+      "risk_actions": 0.9767441860465116,
+      "risk_visual": 0.6790697674418604,
+      "risk_full": 0.9813953488372092,
+      "visual_motion": 0.5720930232558139,
+      "native_motion": 0.5627906976744186,
+      "native_alternative": 0.5441860465116279,
+      "visual_alternative": 0.4930232558139535,
+      "estimated_motion": 0.5023255813953489,
+      "action_projection": 0.7534883720930232,
+      "decoded_motion": 0.5674418604651162
+    },
+    {
+      "risk_start": 0.46744186046511627,
+      "risk_goal": 0.5093023255813953,
+      "risk_actions": 0.9720930232558139,
+      "risk_visual": 0.43953488372093025,
+      "risk_full": 0.9395348837209302,
+      "visual_motion": 0.7627906976744186,
+      "native_motion": 0.7441860465116279,
+      "native_alternative": 0.772093023255814,
+      "visual_alternative": 0.7069767441860465,
+      "estimated_motion": 0.6139534883720931,
+      "action_projection": 0.40930232558139534,
+      "decoded_motion": 0.8
+    }
+  ]
+}

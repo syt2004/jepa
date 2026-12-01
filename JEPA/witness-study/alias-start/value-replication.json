@@ -1,0 +1,1672 @@
+{
+  "all": {
+    "retention": {
+      "n": 35,
+      "random": {
+        "point": 0.9000000000000002,
+        "ci": [
+          0.8571428571428571,
+          0.942857142857143
+        ],
+        "resamples": 8000
+      },
+      "always_left": {
+        "point": 0.8857142857142858,
+        "ci": [
+          0.8,
+          0.9714285714285714
+        ],
+        "resamples": 8000
+      },
+      "always_right": {
+        "point": 0.9142857142857144,
+        "ci": [
+          0.8285714285714285,
+          1.0
+        ],
+        "resamples": 8000
+      },
+      "oracle": {
+        "point": 1.0,
+        "ci": [
+          0.9999999999999999,
+          1.0
+        ],
+        "resamples": 8000
+      },
+      "always_keep": {
+        "point": 1.0,
+        "ci": [
+          0.9999999999999999,
+          1.0
+        ],
+        "resamples": 8000
+      },
+      "always_search": {
+        "point": 0.9000000000000002,
+        "ci": [
+          0.8571428571428571,
+          0.942857142857143
+        ],
+        "resamples": 8000
+      },
+      "fitted": {
+        "success": {
+          "point": 0.942857142857143,
+          "ci": [
+            0.8857142857142857,
+            1.0
+          ],
+          "resamples": 8000
+        },
+        "gain": {
+          "point": 0.04285714285714286,
+          "ci": [
+            -0.028571428571428574,
+            0.11428571428571428
+          ],
+          "resamples": 8000
+        },
+        "versus_simple": {
+          "point": 0.02857142857142857,
+          "ci": [
+            0.0,
+            0.08571428571428572
+          ],
+          "resamples": 8000
+        },
+        "versus_borrowed": {
+          "point": 0.03428571428571429,
+          "ci": [
+            -0.06571428571428571,
+            0.13714285714285715
+          ],
+          "resamples": 7994
+        },
+        "correct": 5,
+        "wrong": 2,
+        "ties": 28
+      },
+      "raw": {
+        "success": {
+          "point": 0.9142857142857144,
+          "ci": [
+            0.8571428571428571,
+            0.9714285714285715
+          ],
+          "resamples": 8000
+        },
+        "gain": {
+          "point": 0.014285714285714285,
+          "ci": [
+            -0.05714285714285714,
+            0.08571428571428572
+          ],
+          "resamples": 8000
+        },
+        "versus_simple": {
+          "point": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "resamples": 8000
+        },
+        "versus_borrowed": {
+          "point": 0.0,
+          "ci": [
+            -0.08963492063492062,
+            0.08081150793650803
+          ],
+          "resamples": 7994
+        },
+        "correct": 4,
+        "wrong": 3,
+        "ties": 28
+      }
+    },
+    "gain": {
+      "n": 64,
+      "random": {
+        "point": 0.69921875,
+        "ci": [
+          0.6288085937500001,
+          0.76953125
+        ],
+        "resamples": 8000
+      },
+      "always_left": {
+        "point": 0.71875,
+        "ci": [
+          0.6484375,
+          0.78125
+        ],
+        "resamples": 8000
+      },
+      "always_right": {
+        "point": 0.6796875,
+        "ci": [
+          0.5935546875000002,
+          0.765625
+        ],
+        "resamples": 8000
+      },
+      "oracle": {
+        "point": 0.7890625,
+        "ci": [
+          0.71875,
+          0.8515625
+        ],
+        "resamples": 8000
+      },
+      "always_keep": {
+        "point": 0.6171875,
+        "ci": [
+          0.515625,
+          0.71875
+        ],
+        "resamples": 8000
+      },
+      "always_search": {
+        "point": 0.78125,
+        "ci": [
+          0.71875,
+          0.84375
+        ],
+        "resamples": 8000
+      },
+      "fitted": {
+        "success": {
+          "point": 0.7265625,
+          "ci": [
+            0.6484375,
+            0.796875
+          ],
+          "resamples": 8000
+        },
+        "gain": {
+          "point": 0.02734375,
+          "ci": [
+            -0.01171875,
+            0.0625
+          ],
+          "resamples": 8000
+        },
+        "versus_simple": {
+          "point": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "resamples": 8000
+        },
+        "versus_borrowed": {
+          "point": 0.02291666666666667,
+          "ci": [
+            -0.021703869047619045,
+            0.06378876332001329
+          ],
+          "resamples": 8000
+        },
+        "correct": 15,
+        "wrong": 7,
+        "ties": 42
+      },
+      "raw": {
+        "success": {
+          "point": 0.7265625,
+          "ci": [
+            0.6484375,
+            0.796875
+          ],
+          "resamples": 8000
+        },
+        "gain": {
+          "point": 0.02734375,
+          "ci": [
+            -0.01171875,
+            0.0625
+          ],
+          "resamples": 8000
+        },
+        "versus_simple": {
+          "point": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "resamples": 8000
+        },
+        "versus_borrowed": {
+          "point": 0.02552083333333333,
+          "ci": [
+            -0.019929315476190482,
+            0.06643919882201131
+          ],
+          "resamples": 8000
+        },
+        "correct": 15,
+        "wrong": 7,
+        "ties": 42
+      }
+    },
+    "optional": {
+      "n": 64,
+      "searched": 26,
+      "success": {
+        "point": 0.765625,
+        "ci": [
+          0.671875,
+          0.859375
+        ],
+        "resamples": 8000
+      },
+      "only_keep": {
+        "point": 0.671875,
+        "ci": [
+          0.5625,
+          0.78125
+        ],
+        "resamples": 8000
+      },
+      "only_search": {
+        "point": 0.828125,
+        "ci": [
+          0.734375,
+          0.90625
+        ],
+        "resamples": 8000
+      },
+      "prior_gate": {
+        "point": 0.78125,
+        "ci": [
+          0.6875,
+          0.875
+        ],
+        "resamples": 8000
+      },
+      "over_keep": {
+        "point": 0.09375,
+        "ci": [
+          0.03125,
+          0.171875
+        ],
+        "resamples": 8000
+      },
+      "over_search": {
+        "point": -0.0625,
+        "ci": [
+          -0.140625,
+          0.015625
+        ],
+        "resamples": 8000
+      },
+      "over_prior": {
+        "point": -0.015625,
+        "ci": [
+          -0.046875,
+          0.0
+        ],
+        "resamples": 8000
+      },
+      "over_borrowed": {
+        "point": -0.009375,
+        "ci": [
+          -0.05,
+          0.021634615384615384
+        ],
+        "resamples": 8000
+      },
+      "selected_same_arm_search_effect": {
+        "point": 0.125,
+        "ci": [
+          0.046875,
+          0.203125
+        ],
+        "resamples": 8000
+      },
+      "selected_keep_to_search_rescues": 7.0,
+      "selected_keep_to_search_losses": 1.0,
+      "initially_failed": 49,
+      "rescued": 30,
+      "initially_successful": 79,
+      "damaged": 9
+    }
+  },
+  "tworooms": {
+    "retention": {
+      "n": 12,
+      "random": {
+        "point": 1.0,
+        "ci": [
+          0.9999999999999999,
+          1.0
+        ],
+        "resamples": 8000
+      },
+      "always_left": {
+        "point": 1.0,
+        "ci": [
+          0.9999999999999999,
+          1.0
+        ],
+        "resamples": 8000
+      },
+      "always_right": {
+        "point": 1.0,
+        "ci": [
+          0.9999999999999999,
+          1.0
+        ],
+        "resamples": 8000
+      },
+      "oracle": {
+        "point": 1.0,
+        "ci": [
+          0.9999999999999999,
+          1.0
+        ],
+        "resamples": 8000
+      },
+      "always_keep": {
+        "point": 1.0,
+        "ci": [
+          0.9999999999999999,
+          1.0
+        ],
+        "resamples": 8000
+      },
+      "always_search": {
+        "point": 1.0,
+        "ci": [
+          0.9999999999999999,
+          1.0
+        ],
+        "resamples": 8000
+      },
+      "fitted": {
+        "success": {
+          "point": 1.0,
+          "ci": [
+            0.9999999999999999,
+            1.0
+          ],
+          "resamples": 8000
+        },
+        "gain": {
+          "point": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "resamples": 8000
+        },
+        "versus_simple": {
+          "point": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "resamples": 8000
+        },
+        "versus_borrowed": {
+          "point": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "resamples": 8000
+        },
+        "correct": 0,
+        "wrong": 0,
+        "ties": 12
+      },
+      "raw": {
+        "success": {
+          "point": 1.0,
+          "ci": [
+            0.9999999999999999,
+            1.0
+          ],
+          "resamples": 8000
+        },
+        "gain": {
+          "point": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "resamples": 8000
+        },
+        "versus_simple": {
+          "point": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "resamples": 8000
+        },
+        "versus_borrowed": {
+          "point": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "resamples": 8000
+        },
+        "correct": 0,
+        "wrong": 0,
+        "ties": 12
+      }
+    },
+    "gain": {
+      "n": 16,
+      "random": {
+        "point": 0.875,
+        "ci": [
+          0.75,
+          0.96875
+        ],
+        "resamples": 8000
+      },
+      "always_left": {
+        "point": 0.84375,
+        "ci": [
+          0.6875,
+          0.96875
+        ],
+        "resamples": 8000
+      },
+      "always_right": {
+        "point": 0.90625,
+        "ci": [
+          0.75,
+          1.0
+        ],
+        "resamples": 8000
+      },
+      "oracle": {
+        "point": 0.9375,
+        "ci": [
+          0.84375,
+          1.0
+        ],
+        "resamples": 8000
+      },
+      "always_keep": {
+        "point": 0.84375,
+        "ci": [
+          0.6875,
+          0.96875
+        ],
+        "resamples": 8000
+      },
+      "always_search": {
+        "point": 0.90625,
+        "ci": [
+          0.8125,
+          1.0
+        ],
+        "resamples": 8000
+      },
+      "fitted": {
+        "success": {
+          "point": 0.875,
+          "ci": [
+            0.71875,
+            1.0
+          ],
+          "resamples": 8000
+        },
+        "gain": {
+          "point": 0.0,
+          "ci": [
+            -0.078125,
+            0.0625
+          ],
+          "resamples": 8000
+        },
+        "versus_simple": {
+          "point": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "resamples": 8000
+        },
+        "versus_borrowed": {
+          "point": -0.008333333333333331,
+          "ci": [
+            -0.12532051282051282,
+            0.08333333333333333
+          ],
+          "resamples": 8000
+        },
+        "correct": 2,
+        "wrong": 1,
+        "ties": 13
+      },
+      "raw": {
+        "success": {
+          "point": 0.875,
+          "ci": [
+            0.71875,
+            1.0
+          ],
+          "resamples": 8000
+        },
+        "gain": {
+          "point": 0.0,
+          "ci": [
+            -0.078125,
+            0.0625
+          ],
+          "resamples": 8000
+        },
+        "versus_simple": {
+          "point": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "resamples": 8000
+        },
+        "versus_borrowed": {
+          "point": -0.008333333333333331,
+          "ci": [
+            -0.12532051282051282,
+            0.08333333333333333
+          ],
+          "resamples": 8000
+        },
+        "correct": 2,
+        "wrong": 1,
+        "ties": 13
+      }
+    },
+    "optional": {
+      "n": 16,
+      "searched": 1,
+      "success": {
+        "point": 0.875,
+        "ci": [
+          0.6875,
+          1.0
+        ],
+        "resamples": 8000
+      },
+      "only_keep": {
+        "point": 0.9375,
+        "ci": [
+          0.8125,
+          1.0
+        ],
+        "resamples": 8000
+      },
+      "only_search": {
+        "point": 0.9375,
+        "ci": [
+          0.8125,
+          1.0
+        ],
+        "resamples": 8000
+      },
+      "prior_gate": {
+        "point": 0.9375,
+        "ci": [
+          0.8125,
+          1.0
+        ],
+        "resamples": 8000
+      },
+      "over_keep": {
+        "point": -0.0625,
+        "ci": [
+          -0.1875,
+          0.0
+        ],
+        "resamples": 8000
+      },
+      "over_search": {
+        "point": -0.0625,
+        "ci": [
+          -0.1875,
+          0.0
+        ],
+        "resamples": 8000
+      },
+      "over_prior": {
+        "point": -0.0625,
+        "ci": [
+          -0.1875,
+          0.0
+        ],
+        "resamples": 8000
+      },
+      "over_borrowed": {
+        "point": -0.06666666666666667,
+        "ci": [
+          -0.21428571428571427,
+          0.0
+        ],
+        "resamples": 8000
+      },
+      "selected_same_arm_search_effect": {
+        "point": -0.0625,
+        "ci": [
+          -0.1875,
+          0.0
+        ],
+        "resamples": 8000
+      },
+      "selected_keep_to_search_rescues": 0.0,
+      "selected_keep_to_search_losses": 1.0,
+      "initially_failed": 5,
+      "rescued": 3,
+      "initially_successful": 27,
+      "damaged": 1
+    }
+  },
+  "reacher": {
+    "retention": {
+      "n": 6,
+      "random": {
+        "point": 0.5833333333333333,
+        "ci": [
+          0.49999999999999994,
+          0.75
+        ],
+        "resamples": 8000
+      },
+      "always_left": {
+        "point": 0.5,
+        "ci": [
+          0.16666666666666666,
+          0.8333333333333333
+        ],
+        "resamples": 8000
+      },
+      "always_right": {
+        "point": 0.6666666666666666,
+        "ci": [
+          0.3333333333333333,
+          1.0
+        ],
+        "resamples": 8000
+      },
+      "oracle": {
+        "point": 1.0,
+        "ci": [
+          0.9999999999999999,
+          1.0
+        ],
+        "resamples": 8000
+      },
+      "always_keep": {
+        "point": 1.0,
+        "ci": [
+          0.9999999999999999,
+          1.0
+        ],
+        "resamples": 8000
+      },
+      "always_search": {
+        "point": 0.5833333333333333,
+        "ci": [
+          0.49999999999999994,
+          0.75
+        ],
+        "resamples": 8000
+      },
+      "fitted": {
+        "success": {
+          "point": 0.6666666666666666,
+          "ci": [
+            0.3333333333333333,
+            1.0
+          ],
+          "resamples": 8000
+        },
+        "gain": {
+          "point": 0.08333333333333333,
+          "ci": [
+            -0.25,
+            0.41666666666666663
+          ],
+          "resamples": 8000
+        },
+        "versus_simple": {
+          "point": 0.16666666666666666,
+          "ci": [
+            0.0,
+            0.5
+          ],
+          "resamples": 8000
+        },
+        "versus_borrowed": {
+          "point": 0.06666666666666668,
+          "ci": [
+            -0.5,
+            0.65
+          ],
+          "resamples": 8000
+        },
+        "correct": 3,
+        "wrong": 2,
+        "ties": 1
+      },
+      "raw": {
+        "success": {
+          "point": 0.5,
+          "ci": [
+            0.16666666666666666,
+            0.8333333333333333
+          ],
+          "resamples": 8000
+        },
+        "gain": {
+          "point": -0.08333333333333333,
+          "ci": [
+            -0.41666666666666663,
+            0.25
+          ],
+          "resamples": 8000
+        },
+        "versus_simple": {
+          "point": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "resamples": 8000
+        },
+        "versus_borrowed": {
+          "point": -0.13333333333333333,
+          "ci": [
+            -0.6,
+            0.26666666666666666
+          ],
+          "resamples": 8000
+        },
+        "correct": 2,
+        "wrong": 3,
+        "ties": 1
+      }
+    },
+    "gain": {
+      "n": 16,
+      "random": {
+        "point": 0.484375,
+        "ci": [
+          0.34375,
+          0.625
+        ],
+        "resamples": 8000
+      },
+      "always_left": {
+        "point": 0.53125,
+        "ci": [
+          0.40625,
+          0.65625
+        ],
+        "resamples": 8000
+      },
+      "always_right": {
+        "point": 0.4375,
+        "ci": [
+          0.25,
+          0.625
+        ],
+        "resamples": 8000
+      },
+      "oracle": {
+        "point": 0.625,
+        "ci": [
+          0.46875,
+          0.78125
+        ],
+        "resamples": 8000
+      },
+      "always_keep": {
+        "point": 0.4375,
+        "ci": [
+          0.21875,
+          0.65625
+        ],
+        "resamples": 8000
+      },
+      "always_search": {
+        "point": 0.53125,
+        "ci": [
+          0.375,
+          0.6875
+        ],
+        "resamples": 8000
+      },
+      "fitted": {
+        "success": {
+          "point": 0.5,
+          "ci": [
+            0.34375,
+            0.65625
+          ],
+          "resamples": 8000
+        },
+        "gain": {
+          "point": 0.015625,
+          "ci": [
+            -0.078125,
+            0.109375
+          ],
+          "resamples": 8000
+        },
+        "versus_simple": {
+          "point": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "resamples": 8000
+        },
+        "versus_borrowed": {
+          "point": 0.010416666666666664,
+          "ci": [
+            -0.09340659340659341,
+            0.11007326007326007
+          ],
+          "resamples": 8000
+        },
+        "correct": 5,
+        "wrong": 4,
+        "ties": 7
+      },
+      "raw": {
+        "success": {
+          "point": 0.5,
+          "ci": [
+            0.34375,
+            0.65625
+          ],
+          "resamples": 8000
+        },
+        "gain": {
+          "point": 0.015625,
+          "ci": [
+            -0.078125,
+            0.109375
+          ],
+          "resamples": 8000
+        },
+        "versus_simple": {
+          "point": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "resamples": 8000
+        },
+        "versus_borrowed": {
+          "point": 0.010416666666666664,
+          "ci": [
+            -0.09340659340659341,
+            0.11007326007326007
+          ],
+          "resamples": 8000
+        },
+        "correct": 5,
+        "wrong": 4,
+        "ties": 7
+      }
+    },
+    "optional": {
+      "n": 16,
+      "searched": 0,
+      "success": {
+        "point": 0.5,
+        "ci": [
+          0.25,
+          0.75
+        ],
+        "resamples": 8000
+      },
+      "only_keep": {
+        "point": 0.5,
+        "ci": [
+          0.25,
+          0.75
+        ],
+        "resamples": 8000
+      },
+      "only_search": {
+        "point": 0.6875,
+        "ci": [
+          0.4375,
+          0.875
+        ],
+        "resamples": 8000
+      },
+      "prior_gate": {
+        "point": 0.5,
+        "ci": [
+          0.25,
+          0.75
+        ],
+        "resamples": 8000
+      },
+      "over_keep": {
+        "point": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "resamples": 8000
+      },
+      "over_search": {
+        "point": -0.1875,
+        "ci": [
+          -0.5,
+          0.125
+        ],
+        "resamples": 8000
+      },
+      "over_prior": {
+        "point": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "resamples": 8000
+      },
+      "over_borrowed": {
+        "point": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "resamples": 8000
+      },
+      "selected_same_arm_search_effect": {
+        "point": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "resamples": 8000
+      },
+      "selected_keep_to_search_rescues": 0.0,
+      "selected_keep_to_search_losses": 0.0,
+      "initially_failed": 18,
+      "rescued": 9,
+      "initially_successful": 14,
+      "damaged": 6
+    }
+  },
+  "pusht": {
+    "retention": {
+      "n": 6,
+      "random": {
+        "point": 0.9166666666666666,
+        "ci": [
+          0.75,
+          1.0
+        ],
+        "resamples": 8000
+      },
+      "always_left": {
+        "point": 0.8333333333333333,
+        "ci": [
+          0.5,
+          1.0
+        ],
+        "resamples": 8000
+      },
+      "always_right": {
+        "point": 1.0,
+        "ci": [
+          0.9999999999999999,
+          1.0
+        ],
+        "resamples": 8000
+      },
+      "oracle": {
+        "point": 1.0,
+        "ci": [
+          0.9999999999999999,
+          1.0
+        ],
+        "resamples": 8000
+      },
+      "always_keep": {
+        "point": 1.0,
+        "ci": [
+          0.9999999999999999,
+          1.0
+        ],
+        "resamples": 8000
+      },
+      "always_search": {
+        "point": 0.9166666666666666,
+        "ci": [
+          0.75,
+          1.0
+        ],
+        "resamples": 8000
+      },
+      "fitted": {
+        "success": {
+          "point": 1.0,
+          "ci": [
+            0.9999999999999999,
+            1.0
+          ],
+          "resamples": 8000
+        },
+        "gain": {
+          "point": 0.08333333333333333,
+          "ci": [
+            0.0,
+            0.25
+          ],
+          "resamples": 8000
+        },
+        "versus_simple": {
+          "point": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "resamples": 8000
+        },
+        "versus_borrowed": {
+          "point": 0.06666666666666667,
+          "ci": [
+            0.0,
+            0.3333333333333333
+          ],
+          "resamples": 8000
+        },
+        "correct": 1,
+        "wrong": 0,
+        "ties": 5
+      },
+      "raw": {
+        "success": {
+          "point": 1.0,
+          "ci": [
+            0.9999999999999999,
+            1.0
+          ],
+          "resamples": 8000
+        },
+        "gain": {
+          "point": 0.08333333333333333,
+          "ci": [
+            0.0,
+            0.25
+          ],
+          "resamples": 8000
+        },
+        "versus_simple": {
+          "point": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "resamples": 8000
+        },
+        "versus_borrowed": {
+          "point": 0.06666666666666667,
+          "ci": [
+            0.0,
+            0.3333333333333333
+          ],
+          "resamples": 8000
+        },
+        "correct": 1,
+        "wrong": 0,
+        "ties": 5
+      }
+    },
+    "gain": {
+      "n": 16,
+      "random": {
+        "point": 0.703125,
+        "ci": [
+          0.59375,
+          0.8125
+        ],
+        "resamples": 8000
+      },
+      "always_left": {
+        "point": 0.6875,
+        "ci": [
+          0.5625,
+          0.8125
+        ],
+        "resamples": 8000
+      },
+      "always_right": {
+        "point": 0.71875,
+        "ci": [
+          0.5625,
+          0.875
+        ],
+        "resamples": 8000
+      },
+      "oracle": {
+        "point": 0.78125,
+        "ci": [
+          0.65625,
+          0.90625
+        ],
+        "resamples": 8000
+      },
+      "always_keep": {
+        "point": 0.5,
+        "ci": [
+          0.28125,
+          0.71875
+        ],
+        "resamples": 8000
+      },
+      "always_search": {
+        "point": 0.90625,
+        "ci": [
+          0.8125,
+          1.0
+        ],
+        "resamples": 8000
+      },
+      "fitted": {
+        "success": {
+          "point": 0.75,
+          "ci": [
+            0.625,
+            0.875
+          ],
+          "resamples": 8000
+        },
+        "gain": {
+          "point": 0.046875,
+          "ci": [
+            -0.015625,
+            0.109375
+          ],
+          "resamples": 8000
+        },
+        "versus_simple": {
+          "point": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "resamples": 8000
+        },
+        "versus_borrowed": {
+          "point": 0.05,
+          "ci": [
+            -0.024358974358974366,
+            0.1304065205627705
+          ],
+          "resamples": 8000
+        },
+        "correct": 4,
+        "wrong": 1,
+        "ties": 11
+      },
+      "raw": {
+        "success": {
+          "point": 0.75,
+          "ci": [
+            0.625,
+            0.875
+          ],
+          "resamples": 8000
+        },
+        "gain": {
+          "point": 0.046875,
+          "ci": [
+            -0.015625,
+            0.109375
+          ],
+          "resamples": 8000
+        },
+        "versus_simple": {
+          "point": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "resamples": 8000
+        },
+        "versus_borrowed": {
+          "point": 0.05,
+          "ci": [
+            -0.024358974358974366,
+            0.1304065205627705
+          ],
+          "resamples": 8000
+        },
+        "correct": 4,
+        "wrong": 1,
+        "ties": 11
+      }
+    },
+    "optional": {
+      "n": 16,
+      "searched": 16,
+      "success": {
+        "point": 0.9375,
+        "ci": [
+          0.8125,
+          1.0
+        ],
+        "resamples": 8000
+      },
+      "only_keep": {
+        "point": 0.5625,
+        "ci": [
+          0.3125,
+          0.8125
+        ],
+        "resamples": 8000
+      },
+      "only_search": {
+        "point": 0.9375,
+        "ci": [
+          0.8125,
+          1.0
+        ],
+        "resamples": 8000
+      },
+      "prior_gate": {
+        "point": 0.9375,
+        "ci": [
+          0.8125,
+          1.0
+        ],
+        "resamples": 8000
+      },
+      "over_keep": {
+        "point": 0.375,
+        "ci": [
+          0.125,
+          0.625
+        ],
+        "resamples": 8000
+      },
+      "over_search": {
+        "point": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "resamples": 8000
+      },
+      "over_prior": {
+        "point": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "resamples": 8000
+      },
+      "over_borrowed": {
+        "point": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "resamples": 8000
+      },
+      "selected_same_arm_search_effect": {
+        "point": 0.5,
+        "ci": [
+          0.25,
+          0.75
+        ],
+        "resamples": 8000
+      },
+      "selected_keep_to_search_rescues": 6.0,
+      "selected_keep_to_search_losses": 0.0,
+      "initially_failed": 16,
+      "rescued": 14,
+      "initially_successful": 16,
+      "damaged": 1
+    }
+  },
+  "cube": {
+    "retention": {
+      "n": 11,
+      "random": {
+        "point": 0.9545454545454546,
+        "ci": [
+          0.8636363636363635,
+          1.0
+        ],
+        "resamples": 8000
+      },
+      "always_left": {
+        "point": 1.0,
+        "ci": [
+          1.0,
+          1.0
+        ],
+        "resamples": 8000
+      },
+      "always_right": {
+        "point": 0.9090909090909091,
+        "ci": [
+          0.7272727272727273,
+          1.0
+        ],
+        "resamples": 8000
+      },
+      "oracle": {
+        "point": 1.0,
+        "ci": [
+          1.0,
+          1.0
+        ],
+        "resamples": 8000
+      },
+      "always_keep": {
+        "point": 1.0,
+        "ci": [
+          1.0,
+          1.0
+        ],
+        "resamples": 8000
+      },
+      "always_search": {
+        "point": 0.9545454545454546,
+        "ci": [
+          0.8636363636363635,
+          1.0
+        ],
+        "resamples": 8000
+      },
+      "fitted": {
+        "success": {
+          "point": 1.0,
+          "ci": [
+            1.0,
+            1.0
+          ],
+          "resamples": 8000
+        },
+        "gain": {
+          "point": 0.045454545454545456,
+          "ci": [
+            0.0,
+            0.13636363636363635
+          ],
+          "resamples": 8000
+        },
+        "versus_simple": {
+          "point": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "resamples": 8000
+        },
+        "versus_borrowed": {
+          "point": 0.03636363636363637,
+          "ci": [
+            0.0,
+            0.13636363636363635
+          ],
+          "resamples": 8000
+        },
+        "correct": 1,
+        "wrong": 0,
+        "ties": 10
+      },
+      "raw": {
+        "success": {
+          "point": 1.0,
+          "ci": [
+            1.0,
+            1.0
+          ],
+          "resamples": 8000
+        },
+        "gain": {
+          "point": 0.045454545454545456,
+          "ci": [
+            0.0,
+            0.13636363636363635
+          ],
+          "resamples": 8000
+        },
+        "versus_simple": {
+          "point": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "resamples": 8000
+        },
+        "versus_borrowed": {
+          "point": 0.03636363636363637,
+          "ci": [
+            0.0,
+            0.13636363636363635
+          ],
+          "resamples": 8000
+        },
+        "correct": 1,
+        "wrong": 0,
+        "ties": 10
+      }
+    },
+    "gain": {
+      "n": 16,
+      "random": {
+        "point": 0.734375,
+        "ci": [
+          0.546875,
+          0.90625
+        ],
+        "resamples": 8000
+      },
+      "always_left": {
+        "point": 0.8125,
+        "ci": [
+          0.65625,
+          0.9375
+        ],
+        "resamples": 8000
+      },
+      "always_right": {
+        "point": 0.65625,
+        "ci": [
+          0.4375,
+          0.875
+        ],
+        "resamples": 8000
+      },
+      "oracle": {
+        "point": 0.8125,
+        "ci": [
+          0.65625,
+          0.9375
+        ],
+        "resamples": 8000
+      },
+      "always_keep": {
+        "point": 0.6875,
+        "ci": [
+          0.4375,
+          0.875
+        ],
+        "resamples": 8000
+      },
+      "always_search": {
+        "point": 0.78125,
+        "ci": [
+          0.625,
+          0.9375
+        ],
+        "resamples": 8000
+      },
+      "fitted": {
+        "success": {
+          "point": 0.78125,
+          "ci": [
+            0.625,
+            0.9375
+          ],
+          "resamples": 8000
+        },
+        "gain": {
+          "point": 0.046875,
+          "ci": [
+            -0.015625,
+            0.109375
+          ],
+          "resamples": 8000
+        },
+        "versus_simple": {
+          "point": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "resamples": 8000
+        },
+        "versus_borrowed": {
+          "point": 0.03958333333333333,
+          "ci": [
+            -0.021153846153846138,
+            0.09772727272727272
+          ],
+          "resamples": 8000
+        },
+        "correct": 4,
+        "wrong": 1,
+        "ties": 11
+      },
+      "raw": {
+        "success": {
+          "point": 0.78125,
+          "ci": [
+            0.625,
+            0.9375
+          ],
+          "resamples": 8000
+        },
+        "gain": {
+          "point": 0.046875,
+          "ci": [
+            -0.015625,
+            0.109375
+          ],
+          "resamples": 8000
+        },
+        "versus_simple": {
+          "point": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "resamples": 8000
+        },
+        "versus_borrowed": {
+          "point": 0.05,
+          "ci": [
+            -0.0125,
+            0.11089743589743589
+          ],
+          "resamples": 8000
+        },
+        "correct": 4,
+        "wrong": 1,
+        "ties": 11
+      }
+    },
+    "optional": {
+      "n": 16,
+      "searched": 9,
+      "success": {
+        "point": 0.75,
+        "ci": [
+          0.5,
+          0.9375
+        ],
+        "resamples": 8000
+      },
+      "only_keep": {
+        "point": 0.6875,
+        "ci": [
+          0.4375,
+          0.875
+        ],
+        "resamples": 8000
+      },
+      "only_search": {
+        "point": 0.75,
+        "ci": [
+          0.5,
+          0.9375
+        ],
+        "resamples": 8000
+      },
+      "prior_gate": {
+        "point": 0.75,
+        "ci": [
+          0.5,
+          0.9375
+        ],
+        "resamples": 8000
+      },
+      "over_keep": {
+        "point": 0.0625,
+        "ci": [
+          0.0,
+          0.1875
+        ],
+        "resamples": 8000
+      },
+      "over_search": {
+        "point": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "resamples": 8000
+      },
+      "over_prior": {
+        "point": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "resamples": 8000
+      },
+      "over_borrowed": {
+        "point": 0.029166666666666667,
+        "ci": [
+          0.0,
+          0.10416666666666666
+        ],
+        "resamples": 8000
+      },
+      "selected_same_arm_search_effect": {
+        "point": 0.0625,
+        "ci": [
+          0.0,
+          0.1875
+        ],
+        "resamples": 8000
+      },
+      "selected_keep_to_search_rescues": 1.0,
+      "selected_keep_to_search_losses": 0.0,
+      "initially_failed": 10,
+      "rescued": 4,
+      "initially_successful": 22,
+      "damaged": 1
+    }
+  }
+}

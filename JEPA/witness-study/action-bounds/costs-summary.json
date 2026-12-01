@@ -1,0 +1,122 @@
+{
+  "tworooms": {
+    "fraction": {
+      "point": 1.138027706864092,
+      "ci": [
+        1.008232450615995,
+        1.301778156713027
+      ],
+      "resamples": 8000
+    },
+    "canonical_cost_gain": {
+      "point": 225.52657268728527,
+      "ci": [
+        190.44491637774874,
+        256.8760803158794
+      ],
+      "resamples": 8000
+    },
+    "candidate_canonical_better": 28,
+    "canonical_worse_than_initial": 18,
+    "physical_best_gain": {
+      "point": 0.3320748287584751,
+      "ci": [
+        0.22812973505072964,
+        0.44379598341110604
+      ],
+      "resamples": 8000
+    },
+    "physical_end_gain": {
+      "point": 0.3759932382018294,
+      "ci": [
+        0.2560726759806179,
+        0.5018765128289201
+      ],
+      "resamples": 8000
+    },
+    "outward_cost_order": {
+      "point": 0.2857142857142857,
+      "ci": [
+        0.07142857142857142,
+        0.5
+      ],
+      "resamples": 8000
+    },
+    "reverse_cost_order": {
+      "point": 0.7142857142857142,
+      "ci": [
+        0.4999999999999999,
+        0.9285714285714285
+      ],
+      "resamples": 8000
+    },
+    "exposure_cost_order": {
+      "point": 0.5,
+      "ci": [
+        0.21428571428571427,
+        0.7857142857142856
+      ],
+      "resamples": 8000
+    }
+  },
+  "reacher": {
+    "fraction": {
+      "point": 0.5906151358597489,
+      "ci": [
+        0.34082121424736384,
+        1.386274387105557
+      ],
+      "resamples": 8000
+    },
+    "canonical_cost_gain": {
+      "point": 14.034680252273876,
+      "ci": [
+        9.629905530934533,
+        19.696784054115405
+      ],
+      "resamples": 8000
+    },
+    "candidate_canonical_better": 22,
+    "canonical_worse_than_initial": 10,
+    "physical_best_gain": {
+      "point": 0.09571368263161037,
+      "ci": [
+        -0.06489452643595044,
+        0.25665946401996464
+      ],
+      "resamples": 8000
+    },
+    "physical_end_gain": {
+      "point": 0.18274081741844783,
+      "ci": [
+        -0.0329647585558561,
+        0.38389328446774923
+      ],
+      "resamples": 8000
+    },
+    "outward_cost_order": {
+      "point": 0.5,
+      "ci": [
+        0.25,
+        0.75
+      ],
+      "resamples": 8000
+    },
+    "reverse_cost_order": {
+      "point": 0.41666666666666663,
+      "ci": [
+        0.16666666666666666,
+        0.6666666666666666
+      ],
+      "resamples": 8000
+    },
+    "exposure_cost_order": {
+      "point": 0.3333333333333333,
+      "ci": [
+        0.08333333333333333,
+        0.5833333333333334
+      ],
+      "resamples": 8000
+    }
+  }
+}

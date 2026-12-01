@@ -1,0 +1,1 @@
+{"expected": 2010000, "scanned": 1011000, "dimensions": 5, "invalid_rows": 5030, "outside": 0, "on_boundary": 272858, "minimum": [-1.0, -1.0, -1.0, -1.0, -0.6370766162872314], "maximum": [1.0, 1.0, 1.0, 1.0, 0.8971834778785706], "stop_reason": "Truncated compressed stream"}

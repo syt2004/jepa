@@ -1,0 +1,8642 @@
+[
+  {
+    "q": 0,
+    "episode": 39,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.412416817827374,
+        0.5990205341267066
+      ],
+      [
+        0.7594832290276337,
+        0.6583096570481829
+      ],
+      [
+        0.3719309536242416,
+        0.673489544163515
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "factual-support",
+    "group": 39,
+    "blind": 0.5647429151298629,
+    "constant": 0.5325282904390569,
+    "direct_cost": -21.73054313659668,
+    "trajectory_continuous": -0.010733103744330508,
+    "trajectory_binary": -0.007962260967753364,
+    "action_continuous": -0.011190695114353747,
+    "action_binary": -0.022824892813986097,
+    "terminal_continuous": -0.011971088637050263,
+    "terminal_binary": -0.013265270687735285,
+    "training_queries": 38
+  },
+  {
+    "q": 2,
+    "episode": 25,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "error": [
+      [
+        0.6459181690073933,
+        0.6191584701884499
+      ],
+      [
+        0.27890036959304787,
+        0.3678735720509315
+      ],
+      [
+        0.5351089100102784,
+        0.922056206915799
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "factual-support",
+    "group": 25,
+    "blind": 0.5649027959136835,
+    "constant": 0.5325282904390569,
+    "direct_cost": -1.9588432312011719,
+    "trajectory_continuous": -6.462387210350736e-05,
+    "trajectory_binary": 0.0004443138811085445,
+    "action_continuous": -0.02510895633524727,
+    "action_binary": 0.021799741942814126,
+    "terminal_continuous": 0.0013415508129978576,
+    "terminal_binary": 0.005082270675678764,
+    "training_queries": 38
+  },
+  {
+    "q": 3,
+    "episode": 115,
+    "fail": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.7205969688330778,
+        0.48878641281246804
+      ],
+      [
+        0.6247411617003206,
+        0.2565730618869012
+      ],
+      [
+        0.49434046821255934,
+        0.5216597923331578
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "factual-support",
+    "group": 115,
+    "blind": 0.5413622183333278,
+    "constant": 0.5325282904390569,
+    "direct_cost": 212.35009765625,
+    "trajectory_continuous": 0.006470696462665967,
+    "trajectory_binary": 0.007245107271452186,
+    "action_continuous": 0.08742117366224324,
+    "action_binary": 0.047438725411978085,
+    "terminal_continuous": 0.017531599714536206,
+    "terminal_binary": 0.023297773577868042,
+    "training_queries": 38
+  },
+  {
+    "q": 4,
+    "episode": 108,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.30792489885091756,
+        0.30099686873485626
+      ],
+      [
+        0.21878900076923374,
+        0.3382393400282241
+      ],
+      [
+        0.1974405559032522,
+        0.17557525143416242
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "factual-support",
+    "group": 108,
+    "blind": 0.5094035230914206,
+    "constant": 0.5325282904390569,
+    "direct_cost": 184.8221893310547,
+    "trajectory_continuous": 0.009164640618762095,
+    "trajectory_binary": 0.0097206180206669,
+    "action_continuous": 0.013113496131753666,
+    "action_binary": -0.04145538522513696,
+    "terminal_continuous": 0.00041489286684786994,
+    "terminal_binary": 0.039109426288076454,
+    "training_queries": 38
+  },
+  {
+    "q": 5,
+    "episode": 190,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.302814227465377,
+        0.29395316142430333
+      ],
+      [
+        0.124743466252083,
+        0.24230577763869843
+      ],
+      [
+        0.12483774683031165,
+        0.09796298775761957
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "factual-support",
+    "group": 190,
+    "blind": 0.472640235063481,
+    "constant": 0.5325282904390569,
+    "direct_cost": 245.7325439453125,
+    "trajectory_continuous": -0.007323900487964918,
+    "trajectory_binary": -0.015069369297385516,
+    "action_continuous": 0.06517834587803432,
+    "action_binary": 0.09617977455412839,
+    "terminal_continuous": 0.027601081600968174,
+    "terminal_binary": 0.051274934752556775,
+    "training_queries": 38
+  },
+  {
+    "q": 6,
+    "episode": 36,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.5684949453737114,
+        0.22621321879609957
+      ],
+      [
+        0.6121233463209413,
+        0.36448251832957557
+      ],
+      [
+        0.6549182949669481,
+        0.6615071336872784
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "factual-support",
+    "group": 36,
+    "blind": 0.5243698882217904,
+    "constant": 0.5325282904390569,
+    "direct_cost": 212.63525390625,
+    "trajectory_continuous": -0.011946176642260223,
+    "trajectory_binary": -0.0032475690960128973,
+    "action_continuous": -0.06601005633118057,
+    "action_binary": -0.002355168630959029,
+    "terminal_continuous": -0.0001972247172822567,
+    "terminal_binary": 0.02120223377330783,
+    "training_queries": 38
+  },
+  {
+    "q": 7,
+    "episode": 85,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.35937596392309246,
+        0.167193065012864
+      ],
+      [
+        0.5142980315962877,
+        0.500260337387889
+      ],
+      [
+        0.13297178501488105,
+        0.27707124531785743
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "factual-support",
+    "group": 85,
+    "blind": 0.5582741570499974,
+    "constant": 0.5325282904390569,
+    "direct_cost": 6.26531982421875,
+    "trajectory_continuous": 0.001667991215587384,
+    "trajectory_binary": 0.00036724038839064626,
+    "action_continuous": -0.01782206475159423,
+    "action_binary": -0.010144567814561349,
+    "terminal_continuous": -0.0022254015110646694,
+    "terminal_binary": -0.0065248680253330435,
+    "training_queries": 38
+  },
+  {
+    "q": 8,
+    "episode": 146,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.5508329554839112,
+        0.5583039321819313
+      ],
+      [
+        0.7017268364851214,
+        0.25975693397220645
+      ],
+      [
+        0.6727386226211751,
+        0.458522468311556
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "factual-support",
+    "group": 146,
+    "blind": 0.5166859881269339,
+    "constant": 0.5325282904390569,
+    "direct_cost": 5.296770095825195,
+    "trajectory_continuous": -0.007655956759218233,
+    "trajectory_binary": -0.015795482490580093,
+    "action_continuous": -0.05065813349392803,
+    "action_binary": -0.09810031541496048,
+    "terminal_continuous": -0.005904027275528213,
+    "terminal_binary": -0.0012934618098889815,
+    "training_queries": 38
+  },
+  {
+    "q": 9,
+    "episode": 130,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.4522125058654133,
+        0.37572887173520564
+      ],
+      [
+        0.511010047371705,
+        0.390002187003169
+      ],
+      [
+        0.1623415303406233,
+        0.09414202702084618
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "factual-support",
+    "group": 130,
+    "blind": 0.5435203706962964,
+    "constant": 0.5325282904390569,
+    "direct_cost": 290.0561828613281,
+    "trajectory_continuous": 0.011928278223935893,
+    "trajectory_binary": 0.00394170735104619,
+    "action_continuous": -0.00184240161241898,
+    "action_binary": -0.00932636814094289,
+    "terminal_continuous": 0.038677973291429954,
+    "terminal_binary": 0.06637008602122767,
+    "training_queries": 38
+  },
+  {
+    "q": 11,
+    "episode": 18,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "error": [
+      [
+        0.20340593912786015,
+        0.35138547354167465
+      ],
+      [
+        0.2835800459818555,
+        0.33197106481493827
+      ],
+      [
+        0.834955023514957,
+        0.7699940678708699
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "factual-support",
+    "group": 18,
+    "blind": 0.5464997149120716,
+    "constant": 0.5325282904390569,
+    "direct_cost": 273.6643371582031,
+    "trajectory_continuous": 0.0021923703943723775,
+    "trajectory_binary": 0.0032277378495846588,
+    "action_continuous": -0.025449715601094623,
+    "action_binary": 0.04134496214198759,
+    "terminal_continuous": 0.00577418626819559,
+    "terminal_binary": 0.02149565213024476,
+    "training_queries": 38
+  },
+  {
+    "q": 12,
+    "episode": 1,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.19769283142291683,
+        0.31370346369406393
+      ],
+      [
+        1.0107172455482214,
+        0.5187964585907323
+      ],
+      [
+        0.9279648202532848,
+        0.14841126683363726
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "factual-support",
+    "group": 1,
+    "blind": 0.5312500490762616,
+    "constant": 0.5325282904390569,
+    "direct_cost": 7.430058479309082,
+    "trajectory_continuous": -0.001506914527662195,
+    "trajectory_binary": -0.002600793179369952,
+    "action_continuous": 0.013699792414581713,
+    "action_binary": -0.0721412774180473,
+    "terminal_continuous": 0.001853664281003464,
+    "terminal_binary": -0.005657791994485177,
+    "training_queries": 38
+  },
+  {
+    "q": 13,
+    "episode": 68,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.626105790528512,
+        0.6826801370826457
+      ],
+      [
+        0.9710856931345502,
+        0.7592160119181685
+      ],
+      [
+        0.6403843555414241,
+        0.6700588745394912
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "factual-support",
+    "group": 68,
+    "blind": 0.5146642884903927,
+    "constant": 0.5325282904390569,
+    "direct_cost": 5.112804412841797,
+    "trajectory_continuous": -0.0008985621634988309,
+    "trajectory_binary": 8.511867556872022e-05,
+    "action_continuous": 0.04623819435319037,
+    "action_binary": 0.04636320322097847,
+    "terminal_continuous": -0.0037451989434756764,
+    "terminal_binary": 0.0018604998182212371,
+    "training_queries": 38
+  },
+  {
+    "q": 14,
+    "episode": 249,
+    "fail": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "error": [
+      [
+        0.7284714164172796,
+        0.4409538831296428
+      ],
+      [
+        0.3638603705297706,
+        0.5572788051886427
+      ],
+      [
+        0.41660028926411347,
+        0.695550291864615
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "factual-support",
+    "group": 249,
+    "blind": 0.5366450294034543,
+    "constant": 0.5325282904390569,
+    "direct_cost": -17.420841217041016,
+    "trajectory_continuous": -0.002467645829131464,
+    "trajectory_binary": -0.001755748728843213,
+    "action_continuous": -0.04549601236168183,
+    "action_binary": -0.0040598825548776455,
+    "terminal_continuous": 0.0008551467850310824,
+    "terminal_binary": -5.521286324496345e-05,
+    "training_queries": 38
+  },
+  {
+    "q": 15,
+    "episode": 61,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.429410024196388,
+        0.468767574282641
+      ],
+      [
+        0.35620449006050375,
+        0.16318794214009263
+      ],
+      [
+        0.5010499228495982,
+        0.5422170133445972
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "factual-support",
+    "group": 61,
+    "blind": 0.5364099787998114,
+    "constant": 0.5325282904390569,
+    "direct_cost": -0.5541753768920898,
+    "trajectory_continuous": 0.0009334126600657067,
+    "trajectory_binary": 0.0015022702601888182,
+    "action_continuous": -0.016222299125475178,
+    "action_binary": 0.01179096857001502,
+    "terminal_continuous": 0.002437396192122685,
+    "terminal_binary": 0.0036203485596595928,
+    "training_queries": 38
+  },
+  {
+    "q": 0,
+    "episode": 69,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.650714168758228,
+        0.47738703955558953
+      ],
+      [
+        1.3546541296851349,
+        0.6436292680157109
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "probability",
+    "group": 69,
+    "blind": 0.4746142997655844,
+    "constant": 0.4885704912827051,
+    "direct_cost": 297.441650390625,
+    "trajectory_continuous": -0.0007477911321027915,
+    "trajectory_binary": 0.006689004668486146,
+    "action_continuous": 0.00915369821436959,
+    "action_binary": -0.0073512022969546564,
+    "terminal_continuous": 0.02824342832010752,
+    "terminal_binary": 0.06673149800820409,
+    "training_queries": 34
+  },
+  {
+    "q": 1,
+    "episode": 186,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.6729842688905373,
+        0.16826909186617792
+      ],
+      [
+        0.3350153366665143,
+        0.3519468692965961
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "probability",
+    "group": 186,
+    "blind": 0.4767072826996457,
+    "constant": 0.4885704912827051,
+    "direct_cost": 267.1621398925781,
+    "trajectory_continuous": 0.02311357324531371,
+    "trajectory_binary": 0.003732102806771127,
+    "action_continuous": 0.04336779115050209,
+    "action_binary": 0.11534361597603776,
+    "terminal_continuous": 0.02215604882928967,
+    "terminal_binary": 0.03715685396575854,
+    "training_queries": 34
+  },
+  {
+    "q": 2,
+    "episode": 154,
+    "fail": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "error": [
+      [
+        0.8729143392541558,
+        1.2867200224759827
+      ],
+      [
+        1.0969109176879765,
+        1.3348316999093497
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "probability",
+    "group": 154,
+    "blind": 0.5019717995743979,
+    "constant": 0.4885704912827051,
+    "direct_cost": 297.09368896484375,
+    "trajectory_continuous": 0.030455884924422576,
+    "trajectory_binary": 0.046730099210759095,
+    "action_continuous": 0.01970425877330965,
+    "action_binary": 0.05908796175108263,
+    "terminal_continuous": 0.03949340636322341,
+    "terminal_binary": 0.08374625370351953,
+    "training_queries": 34
+  },
+  {
+    "q": 4,
+    "episode": 99,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.27664033526186055,
+        0.47307656641556683
+      ],
+      [
+        0.2902736666342058,
+        0.5279528375262369
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "probability",
+    "group": 99,
+    "blind": 0.5328292583634375,
+    "constant": 0.4885704912827051,
+    "direct_cost": 212.38233947753906,
+    "trajectory_continuous": 0.0449471544245316,
+    "trajectory_binary": 0.06023338081822344,
+    "action_continuous": 0.01283599020776807,
+    "action_binary": 0.026015371897793144,
+    "terminal_continuous": 0.08098718129376745,
+    "terminal_binary": 0.02855765279773902,
+    "training_queries": 34
+  },
+  {
+    "q": 5,
+    "episode": 223,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.29546305961260216,
+        0.1678976571662681
+      ],
+      [
+        0.5042837266598945,
+        0.25264364530815603
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "probability",
+    "group": 223,
+    "blind": 0.47647665077820756,
+    "constant": 0.4885704912827051,
+    "direct_cost": 193.21243286132812,
+    "trajectory_continuous": -0.0056642434123785,
+    "trajectory_binary": -0.009355628624807058,
+    "action_continuous": 0.029310686668098447,
+    "action_binary": 0.06240774368521025,
+    "terminal_continuous": 0.01308808645221252,
+    "terminal_binary": 0.014167635798893434,
+    "training_queries": 34
+  },
+  {
+    "q": 6,
+    "episode": 73,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.4974511848720538,
+        0.276911497431356
+      ],
+      [
+        0.21432860181565497,
+        0.5801523161383522
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "probability",
+    "group": 73,
+    "blind": 0.4651861574974412,
+    "constant": 0.4885704912827051,
+    "direct_cost": 400.6099548339844,
+    "trajectory_continuous": 0.0035435161276926703,
+    "trajectory_binary": 0.024156136343641596,
+    "action_continuous": -0.008755296083230992,
+    "action_binary": -0.010115501105239746,
+    "terminal_continuous": 0.019707494249774034,
+    "terminal_binary": 0.07487709577833111,
+    "training_queries": 34
+  },
+  {
+    "q": 7,
+    "episode": 74,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.48520083225632243,
+        0.38789708045046206
+      ],
+      [
+        0.5529728201405278,
+        0.2688269096967732
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "probability",
+    "group": 74,
+    "blind": 0.47080904898393705,
+    "constant": 0.4885704912827051,
+    "direct_cost": 321.950439453125,
+    "trajectory_continuous": 0.009905527368445775,
+    "trajectory_binary": -0.0038593426293720844,
+    "action_continuous": 0.020411184960361286,
+    "action_binary": 0.03797415196896061,
+    "terminal_continuous": 0.032846957277282436,
+    "terminal_binary": 0.05041335084766204,
+    "training_queries": 34
+  },
+  {
+    "q": 8,
+    "episode": 24,
+    "fail": [
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        1.2694754574064626,
+        0.9410264682220649
+      ],
+      [
+        0.3862989023506526,
+        0.5954035078493164
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "probability",
+    "group": 24,
+    "blind": 0.46531082660384476,
+    "constant": 0.4885704912827051,
+    "direct_cost": 225.04095458984375,
+    "trajectory_continuous": 0.005954964712531444,
+    "trajectory_binary": 0.011440092542597112,
+    "action_continuous": 0.03104356787584278,
+    "action_binary": 0.04386888972813906,
+    "terminal_continuous": 0.005618837534992297,
+    "terminal_binary": 0.06846708774376971,
+    "training_queries": 34
+  },
+  {
+    "q": 10,
+    "episode": 34,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.6609234703992165,
+        0.5046012462807901
+      ],
+      [
+        0.5055182548786173,
+        0.4787428006012507
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "probability",
+    "group": 34,
+    "blind": 0.4789649930001355,
+    "constant": 0.4885704912827051,
+    "direct_cost": 419.21478271484375,
+    "trajectory_continuous": 0.006454625475050511,
+    "trajectory_binary": -0.004017783803703991,
+    "action_continuous": -0.019589401093183103,
+    "action_binary": -0.008518896838820627,
+    "terminal_continuous": 0.014619573050780555,
+    "terminal_binary": 0.03684731632238241,
+    "training_queries": 34
+  },
+  {
+    "q": 11,
+    "episode": 129,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.25934360639001036,
+        0.5353515388008682
+      ],
+      [
+        0.25162497323801536,
+        0.4223239049653024
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "probability",
+    "group": 129,
+    "blind": 0.4523196979412642,
+    "constant": 0.4885704912827051,
+    "direct_cost": 327.4058837890625,
+    "trajectory_continuous": 0.014058891438273715,
+    "trajectory_binary": 0.02621884656227157,
+    "action_continuous": -0.020379261161322628,
+    "action_binary": -0.04628811537760924,
+    "terminal_continuous": 0.011113038813106256,
+    "terminal_binary": 0.028764072414070706,
+    "training_queries": 34
+  },
+  {
+    "q": 12,
+    "episode": 145,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.6296543567936382,
+        0.39139636990233484
+      ],
+      [
+        0.6052578211412606,
+        0.6257691355207877
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "probability",
+    "group": 145,
+    "blind": 0.4818945306354073,
+    "constant": 0.4885704912827051,
+    "direct_cost": 197.1521759033203,
+    "trajectory_continuous": 0.0009981384924276939,
+    "trajectory_binary": -0.010183140239047874,
+    "action_continuous": -0.0011446860409720376,
+    "action_binary": 0.01100794453772468,
+    "terminal_continuous": 0.022114130202615313,
+    "terminal_binary": 0.03966957838105072,
+    "training_queries": 34
+  },
+  {
+    "q": 13,
+    "episode": 201,
+    "fail": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "error": [
+      [
+        0.6812823549496961,
+        1.0751973116322315
+      ],
+      [
+        0.6091681663310127,
+        0.8083595706948707
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "probability",
+    "group": 201,
+    "blind": 0.480310345297726,
+    "constant": 0.4885704912827051,
+    "direct_cost": 364.5417785644531,
+    "trajectory_continuous": -0.003945792531435001,
+    "trajectory_binary": -0.007586710309689379,
+    "action_continuous": -0.001245240456469815,
+    "action_binary": -0.01353243309520773,
+    "terminal_continuous": 0.02110918815881202,
+    "terminal_binary": 0.05004258233536371,
+    "training_queries": 34
+  },
+  {
+    "q": 14,
+    "episode": 227,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.5146274938403509,
+        0.4406964383345374
+      ],
+      [
+        0.5946266999035994,
+        0.5259715519306114
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "probability",
+    "group": 227,
+    "blind": 0.49162701342491016,
+    "constant": 0.4885704912827051,
+    "direct_cost": 396.7945556640625,
+    "trajectory_continuous": -0.0019948763707030703,
+    "trajectory_binary": -0.015934795109642318,
+    "action_continuous": -0.029592905511394246,
+    "action_binary": -0.07865155608818845,
+    "terminal_continuous": -0.010915244255323366,
+    "terminal_binary": -0.08092849018178892,
+    "training_queries": 34
+  },
+  {
+    "q": 15,
+    "episode": 103,
+    "fail": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.7381072156432894,
+        0.5746888459096584
+      ],
+      [
+        0.8089207671711092,
+        0.5513793747621195
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "probability",
+    "group": 103,
+    "blind": 0.48520589786013346,
+    "constant": 0.4885704912827051,
+    "direct_cost": 281.279541015625,
+    "trajectory_continuous": 0.006702119545743705,
+    "trajectory_binary": -0.0170770946222872,
+    "action_continuous": -0.0038518489313430393,
+    "action_binary": 0.013406740879615716,
+    "terminal_continuous": 0.026285752325968356,
+    "terminal_binary": 0.05099489698866669,
+    "training_queries": 34
+  },
+  {
+    "q": 16,
+    "episode": 149,
+    "fail": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.5289683855248422,
+        0.8629194823994344
+      ],
+      [
+        0.6735987133146583,
+        0.6733041238080479
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "probability",
+    "group": 149,
+    "blind": 0.4708448295754115,
+    "constant": 0.4885704912827051,
+    "direct_cost": 123.85462188720703,
+    "trajectory_continuous": 0.040123623193682005,
+    "trajectory_binary": 0.05602718430106474,
+    "action_continuous": 0.013939394313129938,
+    "action_binary": 0.05692475424635831,
+    "terminal_continuous": 0.005253439117191945,
+    "terminal_binary": 0.029448485974338134,
+    "training_queries": 34
+  },
+  {
+    "q": 17,
+    "episode": 182,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.34843323744061566,
+        0.418300574077271
+      ],
+      [
+        0.5393708719925538,
+        0.4875622659365621
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "probability",
+    "group": 182,
+    "blind": 0.47257477545611254,
+    "constant": 0.4885704912827051,
+    "direct_cost": 95.30203247070312,
+    "trajectory_continuous": 0.011942017102999315,
+    "trajectory_binary": 0.016932249923646028,
+    "action_continuous": 0.05787854109645473,
+    "action_binary": 0.04986990548101671,
+    "terminal_continuous": 0.040545554240931786,
+    "terminal_binary": 0.06238382574727852,
+    "training_queries": 34
+  },
+  {
+    "q": 18,
+    "episode": 246,
+    "fail": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.7037113004194622,
+        0.4089744647916602
+      ],
+      [
+        0.6677440517644015,
+        0.5634135574941745
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "probability",
+    "group": 246,
+    "blind": 0.506267302807445,
+    "constant": 0.4885704912827051,
+    "direct_cost": 153.510986328125,
+    "trajectory_continuous": 0.0010849820190067278,
+    "trajectory_binary": -0.006424486833660781,
+    "action_continuous": 0.00559113676285745,
+    "action_binary": 0.01393391643446078,
+    "terminal_continuous": 0.009534180462553717,
+    "terminal_binary": 0.004008712929358698,
+    "training_queries": 34
+  },
+  {
+    "q": 19,
+    "episode": 179,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.4605347909664288,
+        0.42518216284759036
+      ],
+      [
+        0.2145057361157726,
+        0.11039343395605031
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "probability",
+    "group": 179,
+    "blind": 0.4924205679649092,
+    "constant": 0.4885704912827051,
+    "direct_cost": 349.3574523925781,
+    "trajectory_continuous": 0.0074032468441762485,
+    "trajectory_binary": 0.029686546416373454,
+    "action_continuous": 0.01181376975466697,
+    "action_binary": 0.019378838106989933,
+    "terminal_continuous": 0.018190788663287587,
+    "terminal_binary": 0.04292717001714936,
+    "training_queries": 34
+  },
+  {
+    "q": 0,
+    "episode": 119,
+    "fail": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "error": [
+      [
+        0.3495316326030562,
+        1.430274472361384
+      ],
+      [
+        0.47177553509361064,
+        0.7590673659023109
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "support-holdout",
+    "group": 119,
+    "blind": 0.5249953215635043,
+    "constant": 0.5175194997187043,
+    "direct_cost": 398.5724792480469,
+    "trajectory_continuous": 0.0008645369588489673,
+    "trajectory_binary": -0.008433919507014918,
+    "action_continuous": 0.005306143696456273,
+    "action_binary": -0.005787478552287468,
+    "terminal_continuous": -0.03726737660502102,
+    "terminal_binary": -0.0366032669229876,
+    "training_queries": 32
+  },
+  {
+    "q": 1,
+    "episode": 136,
+    "fail": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.8246003630717361,
+        0.853737035728797
+      ],
+      [
+        0.8161214489845703,
+        0.6587740984297242
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "support-holdout",
+    "group": 136,
+    "blind": 0.5332374961088874,
+    "constant": 0.5175194997187043,
+    "direct_cost": 216.77169799804688,
+    "trajectory_continuous": -0.010286601245230573,
+    "trajectory_binary": -0.018723606176687762,
+    "action_continuous": -0.006825816732707356,
+    "action_binary": -0.004276217755921986,
+    "terminal_continuous": 0.03747343361909632,
+    "terminal_binary": -0.0255886092051538,
+    "training_queries": 32
+  },
+  {
+    "q": 2,
+    "episode": 143,
+    "fail": [
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "error": [
+      [
+        0.7388309944861214,
+        0.7848277073851313
+      ],
+      [
+        0.5761223265159975,
+        0.7056628737305877
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "support-holdout",
+    "group": 143,
+    "blind": 0.5273058919882074,
+    "constant": 0.5175194997187043,
+    "direct_cost": 438.75927734375,
+    "trajectory_continuous": 0.0025171740929369234,
+    "trajectory_binary": -0.010967480973429427,
+    "action_continuous": -0.012545687631513116,
+    "action_binary": -0.00446459967304897,
+    "terminal_continuous": -0.015226032981336358,
+    "terminal_binary": -0.02650384828617614,
+    "training_queries": 32
+  },
+  {
+    "q": 3,
+    "episode": 197,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.47137651386565405,
+        0.371184164623826
+      ],
+      [
+        0.5710410580342756,
+        0.4175157515725565
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "support-holdout",
+    "group": 197,
+    "blind": 0.5229855474808102,
+    "constant": 0.5175194997187043,
+    "direct_cost": 529.79248046875,
+    "trajectory_continuous": -0.0010330741782010639,
+    "trajectory_binary": -0.00033921138719480954,
+    "action_continuous": -0.053285720741013086,
+    "action_binary": -0.05158494988121638,
+    "terminal_continuous": -0.016484531145093895,
+    "terminal_binary": -0.013233500378250258,
+    "training_queries": 32
+  },
+  {
+    "q": 4,
+    "episode": 66,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.18836332488881855,
+        0.48574657265392585
+      ],
+      [
+        0.6294244810293919,
+        0.5596220889780188
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "support-holdout",
+    "group": 66,
+    "blind": 0.5187966720281305,
+    "constant": 0.5175194997187043,
+    "direct_cost": 186.89768981933594,
+    "trajectory_continuous": 0.004269313767688185,
+    "trajectory_binary": 0.006732934803453475,
+    "action_continuous": 0.027066619354268816,
+    "action_binary": -0.0698114757739171,
+    "terminal_continuous": 0.007873140734238558,
+    "terminal_binary": -0.025853240036168006,
+    "training_queries": 32
+  },
+  {
+    "q": 5,
+    "episode": 158,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.3708226552703356,
+        0.31266402227671014
+      ],
+      [
+        0.6238894739866514,
+        0.3041433998352838
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "support-holdout",
+    "group": 158,
+    "blind": 0.5054467165506927,
+    "constant": 0.5175194997187043,
+    "direct_cost": 110.90711975097656,
+    "trajectory_continuous": -0.00480731052420582,
+    "trajectory_binary": -0.004569470291422557,
+    "action_continuous": 0.007371748238430011,
+    "action_binary": -0.007950130192471339,
+    "terminal_continuous": -0.0012474564421218863,
+    "terminal_binary": -0.0002984028278265172,
+    "training_queries": 32
+  },
+  {
+    "q": 6,
+    "episode": 194,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.6133350368069264,
+        0.24745659928216088
+      ],
+      [
+        0.31452077036907267,
+        0.3734593358882412
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "support-holdout",
+    "group": 194,
+    "blind": 0.529542963708255,
+    "constant": 0.5175194997187043,
+    "direct_cost": 285.98272705078125,
+    "trajectory_continuous": 0.012353927277952495,
+    "trajectory_binary": 0.0018627237560837184,
+    "action_continuous": -0.0037707081359643338,
+    "action_binary": 0.04324325060161952,
+    "terminal_continuous": -0.019130564774187654,
+    "terminal_binary": 0.03606301941996592,
+    "training_queries": 32
+  },
+  {
+    "q": 7,
+    "episode": 48,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.37675630272493615,
+        0.3611530337151247
+      ],
+      [
+        0.5450219341849184,
+        0.616089944821526
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "support-holdout",
+    "group": 48,
+    "blind": 0.5184901971605606,
+    "constant": 0.5175194997187043,
+    "direct_cost": 307.9173278808594,
+    "trajectory_continuous": -0.013608840447597031,
+    "trajectory_binary": -0.025581386849526374,
+    "action_continuous": 0.015268257148933644,
+    "action_binary": 0.0001180534228047542,
+    "terminal_continuous": -0.02788711868109305,
+    "terminal_binary": -0.006994523315362452,
+    "training_queries": 32
+  },
+  {
+    "q": 8,
+    "episode": 188,
+    "fail": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "error": [
+      [
+        0.3387475483296111,
+        1.137500805116299
+      ],
+      [
+        0.5229200613078111,
+        1.1321309144827196
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "support-holdout",
+    "group": 188,
+    "blind": 0.5149443338494117,
+    "constant": 0.5175194997187043,
+    "direct_cost": 291.5261535644531,
+    "trajectory_continuous": 0.028090863378941015,
+    "trajectory_binary": 0.02480611993282747,
+    "action_continuous": -0.007446720927672666,
+    "action_binary": -0.0052305030272956,
+    "terminal_continuous": 0.02196480233986721,
+    "terminal_binary": -0.014370646809553005,
+    "training_queries": 32
+  },
+  {
+    "q": 9,
+    "episode": 47,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.4783331398034113,
+        0.34558900185167407
+      ],
+      [
+        0.25115499632711746,
+        0.558904809465817
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "support-holdout",
+    "group": 47,
+    "blind": 0.5089605796809058,
+    "constant": 0.5175194997187043,
+    "direct_cost": 12.748170852661133,
+    "trajectory_continuous": -0.002327387087447215,
+    "trajectory_binary": -0.011872923855700301,
+    "action_continuous": -0.032261372046581464,
+    "action_binary": 0.00299030059830656,
+    "terminal_continuous": 0.006293922028995444,
+    "terminal_binary": -0.01998690467837324,
+    "training_queries": 32
+  },
+  {
+    "q": 10,
+    "episode": 250,
+    "fail": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.5236700379790409,
+        0.768206943422083
+      ],
+      [
+        0.5502296823376933,
+        0.5501886993567643
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "support-holdout",
+    "group": 250,
+    "blind": 0.5156749156633127,
+    "constant": 0.5175194997187043,
+    "direct_cost": 9.307031631469727,
+    "trajectory_continuous": 0.007270750041645699,
+    "trajectory_binary": 0.009602221144182285,
+    "action_continuous": -0.0038982255850481787,
+    "action_binary": 0.11231027645594976,
+    "terminal_continuous": 0.003683324140476535,
+    "terminal_binary": 0.004003635267242161,
+    "training_queries": 32
+  },
+  {
+    "q": 11,
+    "episode": 58,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.36685894136798897,
+        0.1172200901763369
+      ],
+      [
+        0.45726441920969946,
+        0.3050233426293033
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "support-holdout",
+    "group": 58,
+    "blind": 0.5198291124038703,
+    "constant": 0.5175194997187043,
+    "direct_cost": 279.36065673828125,
+    "trajectory_continuous": 0.0012961193314899267,
+    "trajectory_binary": 0.0016058698051292278,
+    "action_continuous": 0.020578620897774947,
+    "action_binary": 0.011155559934500394,
+    "terminal_continuous": -0.007698540161934654,
+    "terminal_binary": -0.015454708390684935,
+    "training_queries": 32
+  },
+  {
+    "q": 12,
+    "episode": 139,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "error": [
+      [
+        0.333555922495462,
+        0.5865737101726425
+      ],
+      [
+        0.508822989930904,
+        0.6995441296719311
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "support-holdout",
+    "group": 139,
+    "blind": 0.5443427452539532,
+    "constant": 0.5175194997187043,
+    "direct_cost": 161.2960662841797,
+    "trajectory_continuous": -0.008208952522496715,
+    "trajectory_binary": -0.018063441346852713,
+    "action_continuous": -0.017672690284000273,
+    "action_binary": -0.1030275911885218,
+    "terminal_continuous": -0.004401345894068243,
+    "terminal_binary": -0.03761889296394617,
+    "training_queries": 32
+  },
+  {
+    "q": 13,
+    "episode": 171,
+    "fail": [
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.8660518459700358,
+        0.7575982429580658
+      ],
+      [
+        0.41617965060801115,
+        0.6520390515045303
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "support-holdout",
+    "group": 171,
+    "blind": 0.5382717732392719,
+    "constant": 0.5175194997187043,
+    "direct_cost": 418.58758544921875,
+    "trajectory_continuous": -0.009851104444295388,
+    "trajectory_binary": -0.03382087550814448,
+    "action_continuous": -0.01230949075037355,
+    "action_binary": -0.03248864331601383,
+    "terminal_continuous": -0.03643294672186892,
+    "terminal_binary": 0.026848890697364618,
+    "training_queries": 32
+  },
+  {
+    "q": 14,
+    "episode": 49,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.21155795608422842,
+        0.2795289253300308
+      ],
+      [
+        0.3723430169797795,
+        0.47369402785122505
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "support-holdout",
+    "group": 49,
+    "blind": 0.5154022082602046,
+    "constant": 0.5175194997187043,
+    "direct_cost": 292.3460998535156,
+    "trajectory_continuous": -0.031059742843470944,
+    "trajectory_binary": -0.05630049785869367,
+    "action_continuous": -0.029975898964061432,
+    "action_binary": 0.05490183498599956,
+    "terminal_continuous": -0.09094830963039727,
+    "terminal_binary": -0.08489822165289679,
+    "training_queries": 32
+  },
+  {
+    "q": 15,
+    "episode": 30,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.3559121219026613,
+        0.6177138786579235
+      ],
+      [
+        0.5275994272993828,
+        0.26289763878852657
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "support-holdout",
+    "group": 30,
+    "blind": 0.5138271377351692,
+    "constant": 0.5175194997187043,
+    "direct_cost": 119.61506652832031,
+    "trajectory_continuous": 0.007481550146265282,
+    "trajectory_binary": 0.01913236592660074,
+    "action_continuous": 0.04767262023705368,
+    "action_binary": 0.13540668129110592,
+    "terminal_continuous": 0.02547349728383175,
+    "terminal_binary": 0.04173655653428392,
+    "training_queries": 32
+  },
+  {
+    "q": 16,
+    "episode": 224,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.5014489402344262,
+        0.5086322248079024
+      ],
+      [
+        0.9055838888750452,
+        0.6097818837242224
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "support-holdout",
+    "group": 224,
+    "blind": 0.5259827770228438,
+    "constant": 0.5175194997187043,
+    "direct_cost": 235.91769409179688,
+    "trajectory_continuous": -0.00594297781544639,
+    "trajectory_binary": -0.012644233580094753,
+    "action_continuous": -0.006357230926733044,
+    "action_binary": -0.030693377510172773,
+    "terminal_continuous": 0.0009781193823670139,
+    "terminal_binary": 0.014496734122969087,
+    "training_queries": 32
+  },
+  {
+    "q": 17,
+    "episode": 124,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.5131740289205694,
+        0.5250333817347738
+      ],
+      [
+        0.20603808240233787,
+        0.5491658157270575
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "support-holdout",
+    "group": 124,
+    "blind": 0.5603722172963841,
+    "constant": 0.5175194997187043,
+    "direct_cost": 248.9771270751953,
+    "trajectory_continuous": 0.00471900123824918,
+    "trajectory_binary": 0.002472419519320992,
+    "action_continuous": -0.01565337933391544,
+    "action_binary": 0.008853783978016604,
+    "terminal_continuous": -0.01773130976351435,
+    "terminal_binary": 0.03103229300548023,
+    "training_queries": 32
+  },
+  {
+    "q": 18,
+    "episode": 52,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.17147531734917457,
+        0.24322799173170628
+      ],
+      [
+        0.4023416606014305,
+        0.13179195638940053
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "support-holdout",
+    "group": 52,
+    "blind": 0.47993840939418175,
+    "constant": 0.5175194997187043,
+    "direct_cost": 342.1318054199219,
+    "trajectory_continuous": -0.0065320815448437555,
+    "trajectory_binary": 0.007763687202762715,
+    "action_continuous": -0.014291173819449178,
+    "action_binary": -0.069902044894662,
+    "terminal_continuous": -0.04224041151761534,
+    "terminal_binary": -0.012016480385238495,
+    "training_queries": 32
+  },
+  {
+    "q": 19,
+    "episode": 161,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.3492194207645898,
+        0.13860950173838804
+      ],
+      [
+        0.34863886836995656,
+        0.4210642467541243
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "support-holdout",
+    "group": 161,
+    "blind": 0.5107546945946897,
+    "constant": 0.5175194997187043,
+    "direct_cost": 177.53851318359375,
+    "trajectory_continuous": 0.0007776664704009552,
+    "trajectory_binary": -0.0820475379088399,
+    "action_continuous": 0.020308990966452736,
+    "action_binary": 0.03837390389602169,
+    "terminal_continuous": 0.007902488672886385,
+    "terminal_binary": 0.008484098731820986,
+    "training_queries": 32
+  },
+  {
+    "q": 0,
+    "episode": 699,
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "timing",
+    "group": 699,
+    "blind": 0.5239394937806968,
+    "constant": 0.5135393820316796,
+    "direct_cost": -4.8378753662109375,
+    "trajectory_continuous": -0.013026872275029711,
+    "trajectory_binary": 0.0011099458147228382,
+    "action_continuous": -0.011432256764289798,
+    "action_binary": 0.004482191275613223,
+    "terminal_continuous": 0.0019461220379319182,
+    "terminal_binary": 0.0034960196600412733,
+    "training_queries": 52
+  },
+  {
+    "q": 1,
+    "episode": 533,
+    "fail": [
+      [
+        1,
+        0
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "timing",
+    "group": 533,
+    "blind": 0.5049618196779038,
+    "constant": 0.5135393820316796,
+    "direct_cost": -9.266135215759277,
+    "trajectory_continuous": 0.00366781709021796,
+    "trajectory_binary": 0.0032896703981905645,
+    "action_continuous": 0.02340870795647083,
+    "action_binary": -0.0024591586422241097,
+    "terminal_continuous": 0.0033041594292389396,
+    "terminal_binary": 0.0024637745016590534,
+    "training_queries": 52
+  },
+  {
+    "q": 2,
+    "episode": 697,
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "timing",
+    "group": 697,
+    "blind": 0.514995954100292,
+    "constant": 0.5135393820316796,
+    "direct_cost": 1.99005126953125,
+    "trajectory_continuous": -0.008982796367677157,
+    "trajectory_binary": -0.005233659036633298,
+    "action_continuous": -0.00518624511398137,
+    "action_binary": 0.025607641290816517,
+    "terminal_continuous": -0.001140518433328274,
+    "terminal_binary": 0.000862648006789344,
+    "training_queries": 52
+  },
+  {
+    "q": 3,
+    "episode": 564,
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "timing",
+    "group": 564,
+    "blind": 0.5186336427516256,
+    "constant": 0.5135393820316796,
+    "direct_cost": -0.973780632019043,
+    "trajectory_continuous": -0.007087760115289875,
+    "trajectory_binary": -0.022032343995275396,
+    "action_continuous": 0.00810178954860421,
+    "action_binary": -0.04276233417539775,
+    "terminal_continuous": 0.0015214086948137952,
+    "terminal_binary": 0.0013408730342496732,
+    "training_queries": 52
+  },
+  {
+    "q": 4,
+    "episode": 709,
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "timing",
+    "group": 709,
+    "blind": 0.5319345703865973,
+    "constant": 0.5135393820316796,
+    "direct_cost": -96.07240295410156,
+    "trajectory_continuous": 0.009357130187071195,
+    "trajectory_binary": 0.026669732611368336,
+    "action_continuous": -0.035124216909077875,
+    "action_binary": -0.0973153866981112,
+    "terminal_continuous": 0.0024524790363469697,
+    "terminal_binary": -0.010971066168842851,
+    "training_queries": 52
+  },
+  {
+    "q": 5,
+    "episode": 679,
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "timing",
+    "group": 679,
+    "blind": 0.5289238359332732,
+    "constant": 0.5135393820316796,
+    "direct_cost": -4.600791931152344,
+    "trajectory_continuous": -0.026257500328874417,
+    "trajectory_binary": -0.05666999732629818,
+    "action_continuous": -0.017279936775315287,
+    "action_binary": -0.06508407799176993,
+    "terminal_continuous": -0.000691251657044898,
+    "terminal_binary": 0.0019005938224771924,
+    "training_queries": 52
+  },
+  {
+    "q": 6,
+    "episode": 574,
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "timing",
+    "group": 574,
+    "blind": 0.49000216984202616,
+    "constant": 0.5135393820316796,
+    "direct_cost": 0.7005672454833984,
+    "trajectory_continuous": 0.006120212296511879,
+    "trajectory_binary": -0.000766300200943991,
+    "action_continuous": -0.027235974796667645,
+    "action_binary": -0.005203970251441957,
+    "terminal_continuous": 0.0014650386630032967,
+    "terminal_binary": 0.0014705260707672948,
+    "training_queries": 52
+  },
+  {
+    "q": 7,
+    "episode": 651,
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "timing",
+    "group": 651,
+    "blind": 0.5082933895984456,
+    "constant": 0.5135393820316796,
+    "direct_cost": -2.7027292251586914,
+    "trajectory_continuous": 0.008250848449358937,
+    "trajectory_binary": 0.0007982793336972401,
+    "action_continuous": -0.029951352196264786,
+    "action_binary": -0.13796725291095968,
+    "terminal_continuous": -0.0013024618791458752,
+    "terminal_binary": -0.0005779723550062764,
+    "training_queries": 52
+  },
+  {
+    "q": 8,
+    "episode": 701,
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "timing",
+    "group": 701,
+    "blind": 0.4850975606579369,
+    "constant": 0.5135393820316796,
+    "direct_cost": -0.44568443298339844,
+    "trajectory_continuous": 0.014362204247847676,
+    "trajectory_binary": 0.012531169360872113,
+    "action_continuous": -0.048976072281979754,
+    "action_binary": -0.0014501121165326589,
+    "terminal_continuous": -0.0026002857470943525,
+    "terminal_binary": -0.0025222396924180915,
+    "training_queries": 52
+  },
+  {
+    "q": 9,
+    "episode": 537,
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "timing",
+    "group": 537,
+    "blind": 0.5466530549690759,
+    "constant": 0.5135393820316796,
+    "direct_cost": 0.5621623992919922,
+    "trajectory_continuous": 0.0036333375732784394,
+    "trajectory_binary": 0.0016743909466968804,
+    "action_continuous": 0.03377257881681228,
+    "action_binary": 0.07621981845187632,
+    "terminal_continuous": -3.1132248890529334e-05,
+    "terminal_binary": -0.0013143393732902482,
+    "training_queries": 52
+  },
+  {
+    "q": 10,
+    "episode": 672,
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "timing",
+    "group": 672,
+    "blind": 0.4866122447988949,
+    "constant": 0.5135393820316796,
+    "direct_cost": -1.8043689727783203,
+    "trajectory_continuous": 0.01295595746178819,
+    "trajectory_binary": 0.010504205632541829,
+    "action_continuous": -0.009972161161693088,
+    "action_binary": 0.023125768156936566,
+    "terminal_continuous": -0.000297668345235546,
+    "terminal_binary": 0.00021596684170550347,
+    "training_queries": 52
+  },
+  {
+    "q": 11,
+    "episode": 653,
+    "fail": [
+      [
+        1,
+        0
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "timing",
+    "group": 653,
+    "blind": 0.4836814376143814,
+    "constant": 0.5135393820316796,
+    "direct_cost": -4.3848772048950195,
+    "trajectory_continuous": 0.0006208275804828995,
+    "trajectory_binary": 0.005317570325475657,
+    "action_continuous": -0.045305605790715756,
+    "action_binary": -0.0543535972628678,
+    "terminal_continuous": -0.005403392335689874,
+    "terminal_binary": -0.01277621387582582,
+    "training_queries": 52
+  },
+  {
+    "q": 12,
+    "episode": 633,
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "timing",
+    "group": 633,
+    "blind": 0.5357660632779842,
+    "constant": 0.5135393820316796,
+    "direct_cost": 2.4823760986328125,
+    "trajectory_continuous": -0.008105511041560945,
+    "trajectory_binary": -0.025045561508941182,
+    "action_continuous": -0.04312536586768963,
+    "action_binary": -0.061164188722849865,
+    "terminal_continuous": 0.004150156345073162,
+    "terminal_binary": 0.0027864673930012352,
+    "training_queries": 52
+  },
+  {
+    "q": 13,
+    "episode": 525,
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "timing",
+    "group": 525,
+    "blind": 0.5068665699338231,
+    "constant": 0.5135393820316796,
+    "direct_cost": -21.37420082092285,
+    "trajectory_continuous": 0.0012218855118159935,
+    "trajectory_binary": -0.00628214015615282,
+    "action_continuous": 0.04314402842867215,
+    "action_binary": 0.13452445603978821,
+    "terminal_continuous": 0.011297299553438027,
+    "terminal_binary": 0.01166758547187713,
+    "training_queries": 52
+  },
+  {
+    "q": 14,
+    "episode": 723,
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "timing",
+    "group": 723,
+    "blind": 0.5138551229280424,
+    "constant": 0.5135393820316796,
+    "direct_cost": -3.965555191040039,
+    "trajectory_continuous": -0.007442759147841393,
+    "trajectory_binary": 0.0010283490129884985,
+    "action_continuous": 0.03298899995307361,
+    "action_binary": 0.012364097623322502,
+    "terminal_continuous": -0.0015755189216414317,
+    "terminal_binary": -0.0026704287373126656,
+    "training_queries": 52
+  },
+  {
+    "q": 15,
+    "episode": 656,
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "timing",
+    "group": 656,
+    "blind": 0.5157713708776538,
+    "constant": 0.5135393820316796,
+    "direct_cost": 2.05977725982666,
+    "trajectory_continuous": 0.013370940725156738,
+    "trajectory_binary": 0.0022974563507633427,
+    "action_continuous": 0.024229407428792874,
+    "action_binary": -0.012700409701150094,
+    "terminal_continuous": -0.002025784230860972,
+    "terminal_binary": 0.0012285306080608645,
+    "training_queries": 52
+  },
+  {
+    "q": 0,
+    "episode": 961,
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "replication",
+    "group": 961,
+    "blind": 0.5469135132562635,
+    "constant": 0.5135393820316796,
+    "direct_cost": 4.550241470336914,
+    "trajectory_continuous": 0.008369389031539016,
+    "trajectory_binary": -0.015735631641900182,
+    "action_continuous": 0.01092060249817864,
+    "action_binary": 0.020878438530110892,
+    "terminal_continuous": -0.0041610376905549615,
+    "terminal_binary": -0.006408392672358173,
+    "training_queries": 52
+  },
+  {
+    "q": 1,
+    "episode": 776,
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "replication",
+    "group": 776,
+    "blind": 0.5020073711067734,
+    "constant": 0.5135393820316796,
+    "direct_cost": -1.9469146728515625,
+    "trajectory_continuous": 0.0009724961890563725,
+    "trajectory_binary": 0.009850825036881217,
+    "action_continuous": 0.0395482415347492,
+    "action_binary": -0.015614159071616935,
+    "terminal_continuous": 0.0005313695729290683,
+    "terminal_binary": 1.1799609371161185e-06,
+    "training_queries": 52
+  },
+  {
+    "q": 2,
+    "episode": 929,
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "replication",
+    "group": 929,
+    "blind": 0.5291461617612366,
+    "constant": 0.5135393820316796,
+    "direct_cost": 6.678760528564453,
+    "trajectory_continuous": 0.005277753909757539,
+    "trajectory_binary": 0.03524239276365111,
+    "action_continuous": 0.013367433952950902,
+    "action_binary": -0.03287932963917234,
+    "terminal_continuous": 0.0041081709993593014,
+    "terminal_binary": 0.012498562811580897,
+    "training_queries": 52
+  },
+  {
+    "q": 3,
+    "episode": 810,
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "replication",
+    "group": 810,
+    "blind": 0.524410818097117,
+    "constant": 0.5135393820316796,
+    "direct_cost": -1.3908462524414062,
+    "trajectory_continuous": 0.02338241163283927,
+    "trajectory_binary": 0.04346111533774206,
+    "action_continuous": -0.05071226739514429,
+    "action_binary": 0.0031724489192100557,
+    "terminal_continuous": -0.021250082599057776,
+    "terminal_binary": -0.02311452892849969,
+    "training_queries": 52
+  },
+  {
+    "q": 4,
+    "episode": 975,
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "replication",
+    "group": 975,
+    "blind": 0.510646050856871,
+    "constant": 0.5135393820316796,
+    "direct_cost": 2.879993438720703,
+    "trajectory_continuous": -0.026862563310682257,
+    "trajectory_binary": -0.05415407938160831,
+    "action_continuous": -0.034045924076009516,
+    "action_binary": -0.0731353732946023,
+    "terminal_continuous": 0.0002566047087449681,
+    "terminal_binary": -0.001467647778400276,
+    "training_queries": 52
+  },
+  {
+    "q": 5,
+    "episode": 924,
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "replication",
+    "group": 924,
+    "blind": 0.5361170905547799,
+    "constant": 0.5135393820316796,
+    "direct_cost": -1.2576751708984375,
+    "trajectory_continuous": -0.0009650785977152364,
+    "trajectory_binary": 0.022458708200203757,
+    "action_continuous": 0.04530217363018736,
+    "action_binary": 0.06936419638210842,
+    "terminal_continuous": -0.001051368379812257,
+    "terminal_binary": -0.001314222761912721,
+    "training_queries": 52
+  },
+  {
+    "q": 6,
+    "episode": 950,
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "replication",
+    "group": 950,
+    "blind": 0.5213847978595422,
+    "constant": 0.5135393820316796,
+    "direct_cost": 0.3203153610229492,
+    "trajectory_continuous": 0.002085650819461959,
+    "trajectory_binary": 0.0008578789382540864,
+    "action_continuous": 0.029721163984873854,
+    "action_binary": -0.04347996562039769,
+    "terminal_continuous": -0.0002524081268628517,
+    "terminal_binary": 0.001333925373857252,
+    "training_queries": 52
+  },
+  {
+    "q": 7,
+    "episode": 902,
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "replication",
+    "group": 902,
+    "blind": 0.5516755506992279,
+    "constant": 0.5135393820316796,
+    "direct_cost": 3.6594390869140625,
+    "trajectory_continuous": 0.01409261540466157,
+    "trajectory_binary": 0.02436847906832059,
+    "action_continuous": 0.040522109917525764,
+    "action_binary": -0.04925720682895347,
+    "terminal_continuous": -0.0018465292511060567,
+    "terminal_binary": -0.0034199074263475317,
+    "training_queries": 52
+  },
+  {
+    "q": 8,
+    "episode": 939,
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "replication",
+    "group": 939,
+    "blind": 0.6034305795928275,
+    "constant": 0.5135393820316796,
+    "direct_cost": 3.792573928833008,
+    "trajectory_continuous": 0.0022432201496503414,
+    "trajectory_binary": 0.004862280051605025,
+    "action_continuous": 0.005018855484985025,
+    "action_binary": 0.046910625070840775,
+    "terminal_continuous": 0.0007723140339257636,
+    "terminal_binary": -0.0009271865075928512,
+    "training_queries": 52
+  },
+  {
+    "q": 9,
+    "episode": 817,
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "replication",
+    "group": 817,
+    "blind": 0.5140763045255128,
+    "constant": 0.5135393820316796,
+    "direct_cost": 5.235038757324219,
+    "trajectory_continuous": -0.010481838409409475,
+    "trajectory_binary": -0.021095641310234142,
+    "action_continuous": -0.015939963442578576,
+    "action_binary": -0.038420376322915,
+    "terminal_continuous": 3.9750512499002645e-05,
+    "terminal_binary": -0.002570696150211681,
+    "training_queries": 52
+  },
+  {
+    "q": 10,
+    "episode": 913,
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "replication",
+    "group": 913,
+    "blind": 0.4994209660243516,
+    "constant": 0.5135393820316796,
+    "direct_cost": 0.041174888610839844,
+    "trajectory_continuous": -0.003728804234102621,
+    "trajectory_binary": 0.013226547643698405,
+    "action_continuous": 0.039059856633812444,
+    "action_binary": 0.004123150901445049,
+    "terminal_continuous": -0.0015335652629151777,
+    "terminal_binary": -0.0036107817447594373,
+    "training_queries": 52
+  },
+  {
+    "q": 11,
+    "episode": 957,
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "replication",
+    "group": 957,
+    "blind": 0.4916848892439119,
+    "constant": 0.5135393820316796,
+    "direct_cost": -25.832876205444336,
+    "trajectory_continuous": 0.006423147727596478,
+    "trajectory_binary": 0.006578633267478755,
+    "action_continuous": 0.02184357060381796,
+    "action_binary": 0.04912802497597133,
+    "terminal_continuous": -0.010174324925552907,
+    "terminal_binary": -0.016080168295247218,
+    "training_queries": 52
+  },
+  {
+    "q": 12,
+    "episode": 960,
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "replication",
+    "group": 960,
+    "blind": 0.5343532126170949,
+    "constant": 0.5135393820316796,
+    "direct_cost": 4.8522539138793945,
+    "trajectory_continuous": 0.0011005087161731933,
+    "trajectory_binary": 0.004028277769726809,
+    "action_continuous": -0.018600953813713118,
+    "action_binary": 0.016294554780128978,
+    "terminal_continuous": -0.000882732117875773,
+    "terminal_binary": -0.0074238811926391575,
+    "training_queries": 52
+  },
+  {
+    "q": 13,
+    "episode": 934,
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "replication",
+    "group": 934,
+    "blind": 0.5214544512737086,
+    "constant": 0.5135393820316796,
+    "direct_cost": -3.5201473236083984,
+    "trajectory_continuous": 0.002057836111569421,
+    "trajectory_binary": -0.0046201633056360426,
+    "action_continuous": 0.027644379283207524,
+    "action_binary": 0.056579621337034834,
+    "terminal_continuous": -0.0018996915211242822,
+    "terminal_binary": -0.005410091690683334,
+    "training_queries": 52
+  },
+  {
+    "q": 14,
+    "episode": 845,
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "replication",
+    "group": 845,
+    "blind": 0.5298295477600099,
+    "constant": 0.5135393820316796,
+    "direct_cost": -0.3192138671875,
+    "trajectory_continuous": 0.011768324577820937,
+    "trajectory_binary": 0.007549968872577816,
+    "action_continuous": 0.022035057778833033,
+    "action_binary": 0.08940247850947802,
+    "terminal_continuous": -0.00017809760995080636,
+    "terminal_binary": -0.000532522068541073,
+    "training_queries": 52
+  },
+  {
+    "q": 15,
+    "episode": 985,
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "task": "tworooms",
+    "batch": "replication",
+    "group": 985,
+    "blind": 0.5266585547959824,
+    "constant": 0.5135393820316796,
+    "direct_cost": -6.695713043212891,
+    "trajectory_continuous": 0.004766636666979511,
+    "trajectory_binary": -0.011496887674963034,
+    "action_continuous": 0.009767642170824709,
+    "action_binary": 0.057224302857165926,
+    "terminal_continuous": 0.0011614171286599983,
+    "terminal_binary": -0.0007704504171071028,
+    "training_queries": 52
+  },
+  {
+    "q": 0,
+    "episode": 39,
+    "fail": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "error": [
+      [
+        1.097933624654202,
+        1.078353572092144
+      ],
+      [
+        1.5120295087349407,
+        1.656954912388144
+      ],
+      [
+        1.499228494051518,
+        1.743552030407261
+      ]
+    ],
+    "task": "reacher",
+    "batch": "factual-support",
+    "group": 39,
+    "blind": 1.15672177446956,
+    "constant": 1.160761076632384,
+    "direct_cost": -20.07288360595703,
+    "trajectory_continuous": 0.0021892652498725356,
+    "trajectory_binary": 0.0023548138330699675,
+    "action_continuous": 0.11661198811412882,
+    "action_binary": 0.1378303695936946,
+    "terminal_continuous": -0.007857062727634723,
+    "terminal_binary": -0.0025971339441460944,
+    "training_queries": 11
+  },
+  {
+    "q": 2,
+    "episode": 25,
+    "fail": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "error": [
+      [
+        1.5572126914200737,
+        1.5396677298622197
+      ],
+      [
+        1.698283890453501,
+        1.8759063792204127
+      ],
+      [
+        1.0210046119229241,
+        2.0627683237613805
+      ]
+    ],
+    "task": "reacher",
+    "batch": "factual-support",
+    "group": 25,
+    "blind": 1.1378257568704793,
+    "constant": 1.160761076632384,
+    "direct_cost": -5.5377912521362305,
+    "trajectory_continuous": 0.0006093943906585747,
+    "trajectory_binary": 0.0008344619228410995,
+    "action_continuous": 0.04233255945168585,
+    "action_binary": -0.022718444085191084,
+    "terminal_continuous": 0.01053902169666871,
+    "terminal_binary": -0.001728314567836042,
+    "training_queries": 11
+  },
+  {
+    "q": 4,
+    "episode": 108,
+    "fail": [
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "error": [
+      [
+        0.8782926357629124,
+        1.250308894698543
+      ],
+      [
+        0.6578615702186971,
+        1.168982536977778
+      ],
+      [
+        1.275085905004769,
+        1.2109185929609603
+      ]
+    ],
+    "task": "reacher",
+    "batch": "factual-support",
+    "group": 108,
+    "blind": 1.1316877309192281,
+    "constant": 1.160761076632384,
+    "direct_cost": 6.256832122802734,
+    "trajectory_continuous": 0.010337260030320027,
+    "trajectory_binary": 0.0024248507801770875,
+    "action_continuous": 0.029427293348036055,
+    "action_binary": -0.0026379501829022958,
+    "terminal_continuous": 0.05210125404879955,
+    "terminal_binary": 0.014390497204824274,
+    "training_queries": 11
+  },
+  {
+    "q": 6,
+    "episode": 36,
+    "fail": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "error": [
+      [
+        2.116415818718686,
+        2.3357908859116296
+      ],
+      [
+        1.7351022282331308,
+        2.000618760415513
+      ],
+      [
+        2.1244865550441454,
+        2.050507377173008
+      ]
+    ],
+    "task": "reacher",
+    "batch": "factual-support",
+    "group": 36,
+    "blind": 1.1803897378261918,
+    "constant": 1.160761076632384,
+    "direct_cost": 5.66790771484375,
+    "trajectory_continuous": -0.00818514752454803,
+    "trajectory_binary": -0.0019305228172782107,
+    "action_continuous": 0.0644063633689638,
+    "action_binary": 0.06636111469719753,
+    "terminal_continuous": -0.0026694967019417065,
+    "terminal_binary": -0.0015575040318004736,
+    "training_queries": 11
+  },
+  {
+    "q": 7,
+    "episode": 85,
+    "fail": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "error": [
+      [
+        1.1715458052427308,
+        0.6638004604695192
+      ],
+      [
+        0.6076301467352286,
+        1.1684225742570953
+      ],
+      [
+        1.6859629154645008,
+        1.7532668949079984
+      ]
+    ],
+    "task": "reacher",
+    "batch": "factual-support",
+    "group": 85,
+    "blind": 1.0739517622966552,
+    "constant": 1.160761076632384,
+    "direct_cost": -1.9552001953125,
+    "trajectory_continuous": 0.0059484581248999534,
+    "trajectory_binary": 0.00638965908968716,
+    "action_continuous": 0.050683818012852884,
+    "action_binary": 0.09234117214800215,
+    "terminal_continuous": -0.07766547501733603,
+    "terminal_binary": -0.11372890859970004,
+    "training_queries": 11
+  },
+  {
+    "q": 15,
+    "episode": 61,
+    "fail": [
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "error": [
+      [
+        0.7541219893222807,
+        1.1351421194621367
+      ],
+      [
+        0.5708335143633648,
+        1.0267111951498362
+      ],
+      [
+        1.298926417117147,
+        0.8182822121096562
+      ]
+    ],
+    "task": "reacher",
+    "batch": "factual-support",
+    "group": 61,
+    "blind": 1.1117126496639265,
+    "constant": 1.160761076632384,
+    "direct_cost": 10.803586959838867,
+    "trajectory_continuous": 0.0008747979582116865,
+    "trajectory_binary": 0.002264483835683065,
+    "action_continuous": -0.034099285558244506,
+    "action_binary": -0.024447667066154262,
+    "terminal_continuous": -0.005761526382463118,
+    "terminal_binary": 0.00184749244546296,
+    "training_queries": 11
+  },
+  {
+    "q": 0,
+    "episode": 69,
+    "fail": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "error": [
+      [
+        1.305293425095477,
+        0.9421197149249098
+      ],
+      [
+        0.8637437087543244,
+        0.7897596233095207
+      ]
+    ],
+    "task": "reacher",
+    "batch": "probability",
+    "group": 69,
+    "blind": 1.2291260449242019,
+    "constant": 1.236428149548096,
+    "direct_cost": -2.8113441467285156,
+    "trajectory_continuous": -0.0032966297550755417,
+    "trajectory_binary": -0.006089712888877334,
+    "action_continuous": -0.01936719729422006,
+    "action_binary": -0.00599834036434748,
+    "terminal_continuous": 0.0017574389813697286,
+    "terminal_binary": -0.008894676518124624,
+    "training_queries": 11
+  },
+  {
+    "q": 2,
+    "episode": 154,
+    "fail": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "error": [
+      [
+        1.0976919980779285,
+        0.6500817433958571
+      ],
+      [
+        1.796106271153067,
+        0.3159975747886192
+      ]
+    ],
+    "task": "reacher",
+    "batch": "probability",
+    "group": 154,
+    "blind": 1.2285339623329434,
+    "constant": 1.236428149548096,
+    "direct_cost": -5.633864879608154,
+    "trajectory_continuous": -0.004255435196948931,
+    "trajectory_binary": -0.001362860935217495,
+    "action_continuous": -0.011515229486986262,
+    "action_binary": -0.011428042377040181,
+    "terminal_continuous": 0.0063749863549146,
+    "terminal_binary": 0.003446367832745888,
+    "training_queries": 11
+  },
+  {
+    "q": 4,
+    "episode": 99,
+    "fail": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "error": [
+      [
+        1.5542420386362046,
+        1.1200868119222018
+      ],
+      [
+        1.4269941077148849,
+        1.7575436751446616
+      ]
+    ],
+    "task": "reacher",
+    "batch": "probability",
+    "group": 99,
+    "blind": 1.2336282198827182,
+    "constant": 1.236428149548096,
+    "direct_cost": 2.4193668365478516,
+    "trajectory_continuous": 0.004370341437174799,
+    "trajectory_binary": 0.006218762645798797,
+    "action_continuous": -0.016286286206109515,
+    "action_binary": -0.00825592053571401,
+    "terminal_continuous": -0.0017018313744823921,
+    "terminal_binary": 0.0009114717972089669,
+    "training_queries": 11
+  },
+  {
+    "q": 10,
+    "episode": 34,
+    "fail": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "error": [
+      [
+        1.9648261205813962,
+        1.465326329789231
+      ],
+      [
+        1.3323749290461155,
+        1.312454996557588
+      ]
+    ],
+    "task": "reacher",
+    "batch": "probability",
+    "group": 34,
+    "blind": 1.2485389389875643,
+    "constant": 1.236428149548096,
+    "direct_cost": -7.93928337097168,
+    "trajectory_continuous": 0.020859104447482964,
+    "trajectory_binary": 0.018564738522809696,
+    "action_continuous": -0.007100064410715484,
+    "action_binary": -0.0075163081702920055,
+    "terminal_continuous": -0.004293182525909203,
+    "terminal_binary": -0.02009464590238947,
+    "training_queries": 11
+  },
+  {
+    "q": 14,
+    "episode": 227,
+    "fail": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "error": [
+      [
+        1.7396255105946634,
+        1.3822215362914405
+      ],
+      [
+        1.7423444119099223,
+        1.7191267633142697
+      ]
+    ],
+    "task": "reacher",
+    "batch": "probability",
+    "group": 227,
+    "blind": 1.2390936897833975,
+    "constant": 1.236428149548096,
+    "direct_cost": -9.235557556152344,
+    "trajectory_continuous": 0.004541292213349753,
+    "trajectory_binary": -0.0002799616170869901,
+    "action_continuous": 0.00436249287967145,
+    "action_binary": 0.006123091362822963,
+    "terminal_continuous": 0.004785657129370116,
+    "terminal_binary": -0.0035719770750795984,
+    "training_queries": 11
+  },
+  {
+    "q": 17,
+    "episode": 182,
+    "fail": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "error": [
+      [
+        0.9173365755007346,
+        0.47411194985461774
+      ],
+      [
+        0.8873157760581398,
+        1.315199049086217
+      ]
+    ],
+    "task": "reacher",
+    "batch": "probability",
+    "group": 182,
+    "blind": 1.2115560913415768,
+    "constant": 1.236428149548096,
+    "direct_cost": -0.9290225505828857,
+    "trajectory_continuous": -0.08230908263587236,
+    "trajectory_binary": -0.1023336587313481,
+    "action_continuous": -0.012089744424851395,
+    "action_binary": -0.011724633486489383,
+    "terminal_continuous": 0.0013203675713138613,
+    "terminal_binary": -0.0017554919015191214,
+    "training_queries": 11
+  },
+  {
+    "q": 1,
+    "episode": 136,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "error": [
+      [
+        0.39685105066598375,
+        0.2717427020709985
+      ],
+      [
+        1.2379030397053044,
+        0.6956049050424982
+      ]
+    ],
+    "task": "reacher",
+    "batch": "support-holdout",
+    "group": 136,
+    "blind": 1.2779307014981134,
+    "constant": 1.314025010235319,
+    "direct_cost": 10.661266326904297,
+    "trajectory_continuous": -0.0059950606514660625,
+    "trajectory_binary": -0.012472230095249648,
+    "action_continuous": -0.0070509359578605334,
+    "action_binary": -0.003343597639814198,
+    "terminal_continuous": 0.0003640380071227796,
+    "terminal_binary": 0.031565798701197294,
+    "training_queries": 12
+  },
+  {
+    "q": 8,
+    "episode": 188,
+    "fail": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "error": [
+      [
+        1.2031917329350958,
+        0.9862272741552021
+      ],
+      [
+        0.8371937707303657,
+        1.0908611597365818
+      ]
+    ],
+    "task": "reacher",
+    "batch": "support-holdout",
+    "group": 188,
+    "blind": 1.28175711092145,
+    "constant": 1.314025010235319,
+    "direct_cost": 7.504711151123047,
+    "trajectory_continuous": 0.011937734467895098,
+    "trajectory_binary": 0.009975209131126633,
+    "action_continuous": -0.0012544194491431885,
+    "action_binary": -0.0008417423240976485,
+    "terminal_continuous": 0.06198023040277882,
+    "terminal_binary": 0.01900185896828571,
+    "training_queries": 12
+  },
+  {
+    "q": 14,
+    "episode": 49,
+    "fail": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.9133724055670975,
+        0.3901451285425959
+      ],
+      [
+        1.1654276002288975,
+        0.5504502736009939
+      ]
+    ],
+    "task": "reacher",
+    "batch": "support-holdout",
+    "group": 49,
+    "blind": 1.268271873741467,
+    "constant": 1.314025010235319,
+    "direct_cost": 4.7673234939575195,
+    "trajectory_continuous": 0.0009181689000374604,
+    "trajectory_binary": -0.006665663428574801,
+    "action_continuous": -0.010974481316176189,
+    "action_binary": -0.008733900789531455,
+    "terminal_continuous": 0.03742371604022009,
+    "terminal_binary": 0.023818139041231066,
+    "training_queries": 12
+  },
+  {
+    "q": 15,
+    "episode": 30,
+    "fail": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "error": [
+      [
+        1.6364800689237418,
+        1.6781746659349308
+      ],
+      [
+        1.428040793075515,
+        1.5396669712077429
+      ]
+    ],
+    "task": "reacher",
+    "batch": "support-holdout",
+    "group": 30,
+    "blind": 1.324508375710671,
+    "constant": 1.314025010235319,
+    "direct_cost": -8.435779571533203,
+    "trajectory_continuous": 0.001937231997465114,
+    "trajectory_binary": 0.0032488384444040014,
+    "action_continuous": 0.003940354740013952,
+    "action_binary": 0.004564763423714333,
+    "terminal_continuous": -0.01449148532619704,
+    "terminal_binary": -0.03306864169166637,
+    "training_queries": 12
+  },
+  {
+    "q": 19,
+    "episode": 161,
+    "fail": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "error": [
+      [
+        1.0546519199209037,
+        1.4074115972641588
+      ],
+      [
+        1.774677876590508,
+        0.9434877944237883
+      ]
+    ],
+    "task": "reacher",
+    "batch": "support-holdout",
+    "group": 161,
+    "blind": 1.4168240874782914,
+    "constant": 1.314025010235319,
+    "direct_cost": -3.513859272003174,
+    "trajectory_continuous": 0.003435685740740372,
+    "trajectory_binary": -0.0042496662471835185,
+    "action_continuous": -0.01376620065014773,
+    "action_binary": -0.01057754325806128,
+    "terminal_continuous": -0.013189009927018646,
+    "terminal_binary": -0.024162617134514314,
+    "training_queries": 12
+  },
+  {
+    "q": 1,
+    "episode": 533,
+    "fail": [
+      [
+        1,
+        1
+      ]
+    ],
+    "task": "reacher",
+    "batch": "timing",
+    "group": 533,
+    "blind": 1.2604100632020594,
+    "constant": 1.2393347532590915,
+    "direct_cost": -22.74999237060547,
+    "trajectory_continuous": 0.016152022964833705,
+    "trajectory_binary": 0.027171663456366832,
+    "action_continuous": 0.0232345847643895,
+    "action_binary": 0.07388805028911681,
+    "terminal_continuous": -0.01139999278752625,
+    "terminal_binary": -0.014709274528313004,
+    "training_queries": 17
+  },
+  {
+    "q": 2,
+    "episode": 697,
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ],
+    "task": "reacher",
+    "batch": "timing",
+    "group": 697,
+    "blind": 1.2419853874072246,
+    "constant": 1.2393347532590915,
+    "direct_cost": -0.6230258941650391,
+    "trajectory_continuous": 0.0008490948169243896,
+    "trajectory_binary": 0.028609689819742008,
+    "action_continuous": 0.029617308344414013,
+    "action_binary": 0.006796523701936083,
+    "terminal_continuous": -0.01501317948719574,
+    "terminal_binary": -0.014967731858590098,
+    "training_queries": 17
+  },
+  {
+    "q": 6,
+    "episode": 574,
+    "fail": [
+      [
+        1,
+        1
+      ]
+    ],
+    "task": "reacher",
+    "batch": "timing",
+    "group": 574,
+    "blind": 1.2715113026140235,
+    "constant": 1.2393347532590915,
+    "direct_cost": 7.28775691986084,
+    "trajectory_continuous": -0.017330882473607163,
+    "trajectory_binary": 0.005176770492423719,
+    "action_continuous": 0.01563380581392899,
+    "action_binary": 0.01155525978677725,
+    "terminal_continuous": -0.017745581672807917,
+    "terminal_binary": -0.00024048218097559782,
+    "training_queries": 17
+  },
+  {
+    "q": 7,
+    "episode": 651,
+    "fail": [
+      [
+        1,
+        1
+      ]
+    ],
+    "task": "reacher",
+    "batch": "timing",
+    "group": 651,
+    "blind": 1.3354432681053476,
+    "constant": 1.2393347532590915,
+    "direct_cost": 0.6766467094421387,
+    "trajectory_continuous": 0.000540528150805653,
+    "trajectory_binary": 0.02398297737772389,
+    "action_continuous": 0.027449485316421333,
+    "action_binary": -0.005019243535462786,
+    "terminal_continuous": -0.031165785703655118,
+    "terminal_binary": 0.0044938127454350035,
+    "training_queries": 17
+  },
+  {
+    "q": 3,
+    "episode": 810,
+    "fail": [
+      [
+        1,
+        1
+      ]
+    ],
+    "task": "reacher",
+    "batch": "replication",
+    "group": 810,
+    "blind": 1.275423105550864,
+    "constant": 1.2393347532590915,
+    "direct_cost": -10.840702056884766,
+    "trajectory_continuous": -0.017236300549217085,
+    "trajectory_binary": 0.003513856596255873,
+    "action_continuous": -0.022586012304692697,
+    "action_binary": -0.030636487173404354,
+    "terminal_continuous": -0.030641612326320455,
+    "terminal_binary": -0.07614538215490482,
+    "training_queries": 17
+  },
+  {
+    "q": 4,
+    "episode": 975,
+    "fail": [
+      [
+        1,
+        1
+      ]
+    ],
+    "task": "reacher",
+    "batch": "replication",
+    "group": 975,
+    "blind": 1.2462713286265787,
+    "constant": 1.2393347532590915,
+    "direct_cost": -15.656789779663086,
+    "trajectory_continuous": -0.0021079380885634614,
+    "trajectory_binary": 0.0041654936770987175,
+    "action_continuous": -0.09265660206106813,
+    "action_binary": -0.07924031040006796,
+    "terminal_continuous": -0.01755318177267681,
+    "terminal_binary": -0.03854668840870747,
+    "training_queries": 17
+  },
+  {
+    "q": 9,
+    "episode": 817,
+    "fail": [
+      [
+        1,
+        0
+      ]
+    ],
+    "task": "reacher",
+    "batch": "replication",
+    "group": 817,
+    "blind": 1.1990932422892282,
+    "constant": 1.2393347532590915,
+    "direct_cost": 5.048436641693115,
+    "trajectory_continuous": -0.010781910310580352,
+    "trajectory_binary": 0.056240762291019056,
+    "action_continuous": 0.061639027529772614,
+    "action_binary": 0.12131947988539439,
+    "terminal_continuous": -0.02861363188835739,
+    "terminal_binary": 0.005325394628772458,
+    "training_queries": 17
+  },
+  {
+    "q": 11,
+    "episode": 957,
+    "fail": [
+      [
+        1,
+        0
+      ]
+    ],
+    "task": "reacher",
+    "batch": "replication",
+    "group": 957,
+    "blind": 1.4364026595307078,
+    "constant": 1.2393347532590915,
+    "direct_cost": -2.208981990814209,
+    "trajectory_continuous": -0.030113372140607345,
+    "trajectory_binary": -0.003020307146795845,
+    "action_continuous": -0.05530171517355158,
+    "action_binary": -0.04781602979477988,
+    "terminal_continuous": -0.01631230653585556,
+    "terminal_binary": -0.020315612454331576,
+    "training_queries": 17
+  },
+  {
+    "q": 15,
+    "episode": 985,
+    "fail": [
+      [
+        1,
+        0
+      ]
+    ],
+    "task": "reacher",
+    "batch": "replication",
+    "group": 985,
+    "blind": 1.2541061123219284,
+    "constant": 1.2393347532590915,
+    "direct_cost": -2.388132095336914,
+    "trajectory_continuous": 0.004552413455359251,
+    "trajectory_binary": 0.004040438509839839,
+    "action_continuous": -0.05451282681116351,
+    "action_binary": -0.05416497538119915,
+    "terminal_continuous": 0.008682351073948318,
+    "terminal_binary": 0.026594684811866862,
+    "training_queries": 17
+  },
+  {
+    "q": 0,
+    "episode": 14242,
+    "fail": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "error": [
+      [
+        0.7945538298063299,
+        1.563934706924154
+      ],
+      [
+        1.1980567859203843,
+        1.2918262963097107
+      ],
+      [
+        0.6089947336784345,
+        1.3454328192972298
+      ]
+    ],
+    "task": "pusht",
+    "batch": "factual-support",
+    "group": 141,
+    "blind": 0.5208405570167816,
+    "constant": 0.5122274693616694,
+    "direct_cost": 5.471404075622559,
+    "trajectory_continuous": -0.0009237702654689257,
+    "trajectory_binary": -0.0035127184608023643,
+    "action_continuous": -0.02330141307549151,
+    "action_binary": -0.0359467800655727,
+    "terminal_continuous": -0.010402018999722639,
+    "terminal_binary": -0.024766796488162365,
+    "training_queries": 17
+  },
+  {
+    "q": 1,
+    "episode": 14258,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.6874413396121376,
+        0.6696638195873078
+      ],
+      [
+        0.7950387413367029,
+        1.0659905751472305
+      ],
+      [
+        0.7603509779161618,
+        0.6762147696482923
+      ]
+    ],
+    "task": "pusht",
+    "batch": "factual-support",
+    "group": 141,
+    "blind": 0.5207047439452844,
+    "constant": 0.5122274693616694,
+    "direct_cost": 7.781894683837891,
+    "trajectory_continuous": -0.001532017017315211,
+    "trajectory_binary": 0.0015004168197746144,
+    "action_continuous": 0.00815843888114882,
+    "action_binary": -0.0047477251119690585,
+    "terminal_continuous": -0.01346403890563207,
+    "terminal_binary": -0.018618051294537207,
+    "training_queries": 17
+  },
+  {
+    "q": 2,
+    "episode": 7150,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.27272683940414616,
+        0.2563683252004163
+      ],
+      [
+        0.31542430418078227,
+        0.20389334808262766
+      ],
+      [
+        0.24272735522548028,
+        0.31591920378617366
+      ]
+    ],
+    "task": "pusht",
+    "batch": "factual-support",
+    "group": 70,
+    "blind": 0.5151393036843313,
+    "constant": 0.5122274693616694,
+    "direct_cost": -1.7031192779541016,
+    "trajectory_continuous": -0.0008122062864277627,
+    "trajectory_binary": -0.0026785747296859353,
+    "action_continuous": -0.004975812223802675,
+    "action_binary": -0.01563138875327547,
+    "terminal_continuous": 0.0038082968828587888,
+    "terminal_binary": 0.0021459091849178116,
+    "training_queries": 17
+  },
+  {
+    "q": 3,
+    "episode": 7142,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.6242124079114588,
+        0.6323415879841122
+      ],
+      [
+        0.5380594884043656,
+        0.3272844962138634
+      ],
+      [
+        0.5945028732829929,
+        0.6440630508886832
+      ]
+    ],
+    "task": "pusht",
+    "batch": "factual-support",
+    "group": 70,
+    "blind": 0.5212697461878476,
+    "constant": 0.5122274693616694,
+    "direct_cost": 4.383172988891602,
+    "trajectory_continuous": -0.004885885787747208,
+    "trajectory_binary": -0.008017600947821961,
+    "action_continuous": -0.013631572311528829,
+    "action_binary": -0.026213828284380448,
+    "terminal_continuous": -0.011223300657233311,
+    "terminal_binary": -0.009000143951055414,
+    "training_queries": 17
+  },
+  {
+    "q": 4,
+    "episode": 3232,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.40169667361997186,
+        0.5007021523659934
+      ],
+      [
+        0.5481531796725216,
+        0.4330515441453292
+      ],
+      [
+        0.4183817110614174,
+        0.4516016931959097
+      ]
+    ],
+    "task": "pusht",
+    "batch": "factual-support",
+    "group": 32,
+    "blind": 0.5111738691454217,
+    "constant": 0.5122274693616694,
+    "direct_cost": 1.3817496299743652,
+    "trajectory_continuous": 0.0016894693334579985,
+    "trajectory_binary": 0.0017320812991188032,
+    "action_continuous": -0.007076198660818007,
+    "action_binary": 0.0020490984851072283,
+    "terminal_continuous": -0.0004632484340823724,
+    "terminal_binary": 0.0006012149185737241,
+    "training_queries": 17
+  },
+  {
+    "q": 5,
+    "episode": 1762,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.4783449934499151,
+        0.49919523812186306
+      ],
+      [
+        0.5025789925665273,
+        0.5793729389409952
+      ],
+      [
+        0.4859942385458708,
+        0.5027313848991489
+      ]
+    ],
+    "task": "pusht",
+    "batch": "factual-support",
+    "group": 17,
+    "blind": 0.5236492263339959,
+    "constant": 0.5122274693616694,
+    "direct_cost": -8.221088409423828,
+    "trajectory_continuous": -0.0031512517838669964,
+    "trajectory_binary": -0.003483474046146791,
+    "action_continuous": 0.0097431991413128,
+    "action_binary": -0.018444291237779596,
+    "terminal_continuous": 0.009905733926514481,
+    "terminal_binary": 0.011971266955538969,
+    "training_queries": 17
+  },
+  {
+    "q": 6,
+    "episode": 3509,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.4154291200072399,
+        0.35415491061101395
+      ],
+      [
+        0.3855553195931143,
+        0.4128584356933304
+      ],
+      [
+        0.18749582170323187,
+        0.24559030535591558
+      ]
+    ],
+    "task": "pusht",
+    "batch": "factual-support",
+    "group": 34,
+    "blind": 0.5173296752720254,
+    "constant": 0.5122274693616694,
+    "direct_cost": 1.224289894104004,
+    "trajectory_continuous": -0.001823951899836245,
+    "trajectory_binary": -0.0004983824027497507,
+    "action_continuous": 0.007805236070711925,
+    "action_binary": 0.004397578552222135,
+    "terminal_continuous": -0.003120818764896316,
+    "terminal_binary": 0.00265132452243975,
+    "training_queries": 17
+  },
+  {
+    "q": 7,
+    "episode": 6301,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.3860241515624398,
+        0.5689621366067523
+      ],
+      [
+        0.2701007237538194,
+        0.33588531307722697
+      ],
+      [
+        0.44453832609922894,
+        0.4043251272323041
+      ]
+    ],
+    "task": "pusht",
+    "batch": "factual-support",
+    "group": 62,
+    "blind": 0.5207571860563613,
+    "constant": 0.5122274693616694,
+    "direct_cost": -3.0605478286743164,
+    "trajectory_continuous": 0.0006322504392748375,
+    "trajectory_binary": 0.0008362405834580471,
+    "action_continuous": -0.020843947366933225,
+    "action_binary": -0.014915251214155099,
+    "terminal_continuous": 0.005494827214240103,
+    "terminal_binary": 0.009284709619399817,
+    "training_queries": 17
+  },
+  {
+    "q": 9,
+    "episode": 17545,
+    "fail": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "error": [
+      [
+        1.3362695397898379,
+        1.6376193490135167
+      ],
+      [
+        0.6973373159748991,
+        1.5893054752533744
+      ],
+      [
+        0.8907066709516868,
+        1.5122017027848802
+      ]
+    ],
+    "task": "pusht",
+    "batch": "factual-support",
+    "group": 173,
+    "blind": 0.5143336508568123,
+    "constant": 0.5122274693616694,
+    "direct_cost": 30.415851593017578,
+    "trajectory_continuous": -0.0007985650472195905,
+    "trajectory_binary": 0.002621664704963435,
+    "action_continuous": 0.0036107060184049663,
+    "action_binary": -0.001416546676095409,
+    "terminal_continuous": -0.040442948476474776,
+    "terminal_binary": -0.044251264156811854,
+    "training_queries": 17
+  },
+  {
+    "q": 10,
+    "episode": 6268,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.3053784902358481,
+        0.3429135072100339
+      ],
+      [
+        0.2956938990991538,
+        0.3549084635428831
+      ],
+      [
+        0.4124346990098052,
+        0.43703521613450197
+      ]
+    ],
+    "task": "pusht",
+    "batch": "factual-support",
+    "group": 62,
+    "blind": 0.5139816480398511,
+    "constant": 0.5122274693616694,
+    "direct_cost": -11.708636283874512,
+    "trajectory_continuous": 0.0005951685743810289,
+    "trajectory_binary": -0.0005933866630106762,
+    "action_continuous": 0.021526127373414587,
+    "action_binary": 0.01441839555542468,
+    "terminal_continuous": 0.015528450868046079,
+    "terminal_binary": 0.013041507404134033,
+    "training_queries": 17
+  },
+  {
+    "q": 12,
+    "episode": 3442,
+    "fail": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.6983415300116685,
+        0.5721067445724278
+      ],
+      [
+        0.5091920315330796,
+        0.26645598263074227
+      ],
+      [
+        0.6004582588810091,
+        0.1919612648243061
+      ]
+    ],
+    "task": "pusht",
+    "batch": "factual-support",
+    "group": 34,
+    "blind": 0.5229305757515922,
+    "constant": 0.5122274693616694,
+    "direct_cost": 3.3464713096618652,
+    "trajectory_continuous": -0.007638069765024238,
+    "trajectory_binary": -0.008922583240191701,
+    "action_continuous": -0.03532404915608246,
+    "action_binary": -0.02093532268192177,
+    "terminal_continuous": -0.010932169259857792,
+    "terminal_binary": -0.016990668654091955,
+    "training_queries": 17
+  },
+  {
+    "q": 13,
+    "episode": 2618,
+    "fail": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.7880497202304565,
+        0.5151102067753618
+      ],
+      [
+        0.6517252103626052,
+        0.5671921602771559
+      ],
+      [
+        0.6108731552619517,
+        0.2296740264226218
+      ]
+    ],
+    "task": "pusht",
+    "batch": "factual-support",
+    "group": 25,
+    "blind": 0.5014457126225035,
+    "constant": 0.5122274693616694,
+    "direct_cost": 3.07612943649292,
+    "trajectory_continuous": 0.001353087044474004,
+    "trajectory_binary": 0.0015420874320699093,
+    "action_continuous": -0.006486156830624777,
+    "action_binary": -0.04289076254013693,
+    "terminal_continuous": -0.0024958537280762123,
+    "terminal_binary": -0.0041685294705393105,
+    "training_queries": 17
+  },
+  {
+    "q": 15,
+    "episode": 16920,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.5839661079451761,
+        0.6681225270446096
+      ],
+      [
+        0.3424382974948232,
+        0.5370865431580482
+      ],
+      [
+        0.20477432728798553,
+        0.5964212515364611
+      ]
+    ],
+    "task": "pusht",
+    "batch": "factual-support",
+    "group": 167,
+    "blind": 0.5080361179599973,
+    "constant": 0.5122274693616694,
+    "direct_cost": 3.519056797027588,
+    "trajectory_continuous": 0.0015935979065493972,
+    "trajectory_binary": 0.0017293853993002415,
+    "action_continuous": 0.009036162226311222,
+    "action_binary": -0.056689289866887906,
+    "terminal_continuous": -0.002288262274044855,
+    "terminal_binary": 0.0005361128817131992,
+    "training_queries": 17
+  },
+  {
+    "q": 17,
+    "episode": 3271,
+    "fail": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "error": [
+      [
+        0.7764942008011118,
+        0.7762251922526681
+      ],
+      [
+        0.7198876473510329,
+        0.9128956374513418
+      ],
+      [
+        0.7935969962900572,
+        0.9630426812274883
+      ]
+    ],
+    "task": "pusht",
+    "batch": "factual-support",
+    "group": 32,
+    "blind": 0.5027753729218366,
+    "constant": 0.5122274693616694,
+    "direct_cost": 10.613478660583496,
+    "trajectory_continuous": -0.005981636220663502,
+    "trajectory_binary": -0.0038798641099668163,
+    "action_continuous": -0.002739582457767206,
+    "action_binary": -0.019153184266154734,
+    "terminal_continuous": -0.02718202995398457,
+    "terminal_binary": -0.02071588573497001,
+    "training_queries": 17
+  },
+  {
+    "q": 19,
+    "episode": 17497,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "error": [
+      [
+        0.1482616549255066,
+        0.5423512433540678
+      ],
+      [
+        0.4619579342996629,
+        0.7205306269405416
+      ],
+      [
+        0.5706920288360889,
+        0.8322570371964261
+      ]
+    ],
+    "task": "pusht",
+    "batch": "factual-support",
+    "group": 173,
+    "blind": 0.515671821031832,
+    "constant": 0.5122274693616694,
+    "direct_cost": 47.55752944946289,
+    "trajectory_continuous": 5.631057733256797e-05,
+    "trajectory_binary": 0.002306213132251926,
+    "action_continuous": 0.004153690403568116,
+    "action_binary": 0.03442785541498316,
+    "terminal_continuous": -0.06195302339708966,
+    "terminal_binary": -0.06809590998252943,
+    "training_queries": 17
+  },
+  {
+    "q": 24,
+    "episode": 1768,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.49568773522768017,
+        0.5979958017999287
+      ],
+      [
+        0.4829858956029938,
+        0.7524232836210241
+      ],
+      [
+        0.4026950371285832,
+        0.6683211811441419
+      ]
+    ],
+    "task": "pusht",
+    "batch": "factual-support",
+    "group": 17,
+    "blind": 0.5175539694074238,
+    "constant": 0.5122274693616694,
+    "direct_cost": 1.130863904953003,
+    "trajectory_continuous": 0.0007261300165971399,
+    "trajectory_binary": -0.0011051352626370245,
+    "action_continuous": 0.02379669584151827,
+    "action_binary": 0.02809544912899766,
+    "terminal_continuous": 0.00012063018670996119,
+    "terminal_binary": -0.0005580548025921045,
+    "training_queries": 17
+  },
+  {
+    "q": 2,
+    "episode": 15655,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.3931843097421753,
+        0.34800683494133217
+      ],
+      [
+        0.46756094741669996,
+        0.3756503527481234
+      ]
+    ],
+    "task": "pusht",
+    "batch": "probability",
+    "group": 155,
+    "blind": 0.5507751190169498,
+    "constant": 0.5665670456111481,
+    "direct_cost": 21.716026306152344,
+    "trajectory_continuous": -0.007694543203563748,
+    "trajectory_binary": 0.002327104453262529,
+    "action_continuous": 0.015034093630139798,
+    "action_binary": 0.013054270438939752,
+    "terminal_continuous": -0.007799696972195165,
+    "terminal_binary": -0.025804186398755834,
+    "training_queries": 25
+  },
+  {
+    "q": 3,
+    "episode": 14948,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.6019131525217224,
+        0.596213616753537
+      ],
+      [
+        0.6151764114038392,
+        0.6603021420184862
+      ]
+    ],
+    "task": "pusht",
+    "batch": "probability",
+    "group": 148,
+    "blind": 0.5579094518794666,
+    "constant": 0.5665670456111481,
+    "direct_cost": 2.3725852966308594,
+    "trajectory_continuous": 0.006665191848919332,
+    "trajectory_binary": 0.016727236940437613,
+    "action_continuous": 0.006906394972405093,
+    "action_binary": 0.02565755206360535,
+    "terminal_continuous": 0.002070454130702487,
+    "terminal_binary": -0.002981726842119292,
+    "training_queries": 25
+  },
+  {
+    "q": 5,
+    "episode": 15857,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.6259826889890954,
+        0.47733595237865367
+      ],
+      [
+        0.48403542900213214,
+        0.3642743453855528
+      ]
+    ],
+    "task": "pusht",
+    "batch": "probability",
+    "group": 157,
+    "blind": 0.6166321604679507,
+    "constant": 0.5665670456111481,
+    "direct_cost": 16.50550079345703,
+    "trajectory_continuous": -0.0011264916885461568,
+    "trajectory_binary": -0.0199116325412558,
+    "action_continuous": 0.009868838787126924,
+    "action_binary": 0.00807464411101224,
+    "terminal_continuous": 0.022337103579115784,
+    "terminal_binary": -0.01021390401171143,
+    "training_queries": 25
+  },
+  {
+    "q": 6,
+    "episode": 4646,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.6202428627979859,
+        0.36572102009170127
+      ],
+      [
+        0.42846195233101353,
+        0.2527615745985333
+      ]
+    ],
+    "task": "pusht",
+    "batch": "probability",
+    "group": 46,
+    "blind": 0.5510227424137027,
+    "constant": 0.5665670456111481,
+    "direct_cost": 61.63854217529297,
+    "trajectory_continuous": -0.03020350186056352,
+    "trajectory_binary": -0.060310339401210805,
+    "action_continuous": -0.005441989612047969,
+    "action_binary": 0.003669836617867559,
+    "terminal_continuous": 0.0024288795651504582,
+    "terminal_binary": -0.09178348098055267,
+    "training_queries": 25
+  },
+  {
+    "q": 10,
+    "episode": 2424,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "error": [
+      [
+        0.661485918993563,
+        0.623635543655385
+      ],
+      [
+        0.5846411932749476,
+        0.7912266081838333
+      ]
+    ],
+    "task": "pusht",
+    "batch": "probability",
+    "group": 24,
+    "blind": 0.5568503822630136,
+    "constant": 0.5665670456111481,
+    "direct_cost": 0.4086923599243164,
+    "trajectory_continuous": 0.004714707605135897,
+    "trajectory_binary": 0.0014818133156431768,
+    "action_continuous": -0.028183933324360914,
+    "action_binary": -0.053157029206410945,
+    "terminal_continuous": -0.00019824075184932713,
+    "terminal_binary": -0.0035603845467033443,
+    "training_queries": 25
+  },
+  {
+    "q": 13,
+    "episode": 14443,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.6073880626139605,
+        0.6225064520801238
+      ],
+      [
+        0.6281208906629284,
+        0.4066515665920129
+      ]
+    ],
+    "task": "pusht",
+    "batch": "probability",
+    "group": 143,
+    "blind": 0.5691380761622115,
+    "constant": 0.5665670456111481,
+    "direct_cost": 1.876474380493164,
+    "trajectory_continuous": 0.002872570791940185,
+    "trajectory_binary": 0.0006680805242898526,
+    "action_continuous": -0.014389531353252001,
+    "action_binary": 0.006661247569178236,
+    "terminal_continuous": 0.009303600003332692,
+    "terminal_binary": 0.0084977069958541,
+    "training_queries": 25
+  },
+  {
+    "q": 16,
+    "episode": 9999,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.26449059852604084,
+        0.3362616051414814
+      ],
+      [
+        0.383644381723106,
+        0.3101261297138097
+      ]
+    ],
+    "task": "pusht",
+    "batch": "probability",
+    "group": 99,
+    "blind": 0.5438134653625352,
+    "constant": 0.5665670456111481,
+    "direct_cost": 16.57442855834961,
+    "trajectory_continuous": -0.03194696027725537,
+    "trajectory_binary": -0.022041532397270833,
+    "action_continuous": -0.040888532927715035,
+    "action_binary": -0.03858907055512245,
+    "terminal_continuous": 0.038819515963107905,
+    "terminal_binary": -0.024851505263115716,
+    "training_queries": 25
+  },
+  {
+    "q": 19,
+    "episode": 11716,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.5766036650559406,
+        0.5541683940068917
+      ],
+      [
+        0.6080552426676427,
+        0.6734685750208015
+      ]
+    ],
+    "task": "pusht",
+    "batch": "probability",
+    "group": 116,
+    "blind": 0.5628173548510447,
+    "constant": 0.5665670456111481,
+    "direct_cost": 1.8488140106201172,
+    "trajectory_continuous": 0.0058365999906868134,
+    "trajectory_binary": -0.004687528438337797,
+    "action_continuous": -0.01348409575421875,
+    "action_binary": -0.02567097820637923,
+    "terminal_continuous": -0.0071237981420083085,
+    "terminal_binary": -0.006977098016060971,
+    "training_queries": 25
+  },
+  {
+    "q": 2,
+    "episode": 8848,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.36395691215876513,
+        0.4872963867086755
+      ],
+      [
+        0.39445563318835036,
+        0.3931103200353347
+      ]
+    ],
+    "task": "pusht",
+    "batch": "support-holdout",
+    "group": 87,
+    "blind": 0.5630265244580489,
+    "constant": 0.5671232654852854,
+    "direct_cost": 13.774933815002441,
+    "trajectory_continuous": -0.007522526828226473,
+    "trajectory_binary": 0.00044853734820476455,
+    "action_continuous": -0.003394023564460155,
+    "action_binary": 0.010030029169905657,
+    "terminal_continuous": -0.008688478278844718,
+    "terminal_binary": -0.011112245606550908,
+    "training_queries": 24
+  },
+  {
+    "q": 5,
+    "episode": 13651,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.3855442867033921,
+        0.45348601909847236
+      ],
+      [
+        0.4313001969413233,
+        0.5543372303860593
+      ]
+    ],
+    "task": "pusht",
+    "batch": "support-holdout",
+    "group": 135,
+    "blind": 0.5666910876244947,
+    "constant": 0.5671232654852854,
+    "direct_cost": 35.75389862060547,
+    "trajectory_continuous": -0.02425242439850085,
+    "trajectory_binary": -0.006878748102761643,
+    "action_continuous": -0.001254841174812589,
+    "action_binary": 0.004831104140396655,
+    "terminal_continuous": 0.0241465036899712,
+    "terminal_binary": 0.02587325185292275,
+    "training_queries": 24
+  },
+  {
+    "q": 6,
+    "episode": 7814,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.48879495575469145,
+        0.5905852033846898
+      ],
+      [
+        0.5719134424958459,
+        0.4922253325719782
+      ]
+    ],
+    "task": "pusht",
+    "batch": "support-holdout",
+    "group": 77,
+    "blind": 0.5538820095281397,
+    "constant": 0.5671232654852854,
+    "direct_cost": -18.646976470947266,
+    "trajectory_continuous": -0.009356242572880261,
+    "trajectory_binary": 0.001029926962620156,
+    "action_continuous": -0.0035455458875358397,
+    "action_binary": 0.008531537937343864,
+    "terminal_continuous": -0.029080540794286246,
+    "terminal_binary": -0.019251001562694253,
+    "training_queries": 24
+  },
+  {
+    "q": 7,
+    "episode": 12771,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.5578959452100911,
+        0.654844130273058
+      ],
+      [
+        0.2500591321328666,
+        0.4553002802511747
+      ]
+    ],
+    "task": "pusht",
+    "batch": "support-holdout",
+    "group": 126,
+    "blind": 0.6080484437275883,
+    "constant": 0.5671232654852854,
+    "direct_cost": -3.3179993629455566,
+    "trajectory_continuous": 0.01290204250462588,
+    "trajectory_binary": 0.006938758683932384,
+    "action_continuous": 0.00448571591223204,
+    "action_binary": -0.004794234006543487,
+    "terminal_continuous": 0.008238363135711496,
+    "terminal_binary": -0.012385276669279736,
+    "training_queries": 24
+  },
+  {
+    "q": 8,
+    "episode": 11436,
+    "fail": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.7331627553174918,
+        0.3021174531164584
+      ],
+      [
+        0.9862487427160108,
+        0.651401099110879
+      ]
+    ],
+    "task": "pusht",
+    "batch": "support-holdout",
+    "group": 113,
+    "blind": 0.5827077217605192,
+    "constant": 0.5671232654852854,
+    "direct_cost": 34.329715728759766,
+    "trajectory_continuous": 0.00020884556486726796,
+    "trajectory_binary": 0.00941354561118973,
+    "action_continuous": 0.004168345665980885,
+    "action_binary": -0.008267977996484554,
+    "terminal_continuous": 0.03431941708338622,
+    "terminal_binary": 0.02391716499321226,
+    "training_queries": 24
+  },
+  {
+    "q": 12,
+    "episode": 13761,
+    "fail": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        1.0092984320121783,
+        0.5375009388387987
+      ],
+      [
+        0.6864024197494111,
+        0.07733123965199282
+      ]
+    ],
+    "task": "pusht",
+    "batch": "support-holdout",
+    "group": 136,
+    "blind": 0.5964730879358127,
+    "constant": 0.5671232654852854,
+    "direct_cost": 83.67961120605469,
+    "trajectory_continuous": -0.016277432478736704,
+    "trajectory_binary": -0.019465323008367653,
+    "action_continuous": -0.006137226562455639,
+    "action_binary": 0.010116367555543052,
+    "terminal_continuous": 0.04797007842540701,
+    "terminal_binary": 0.03402046839527258,
+    "training_queries": 24
+  },
+  {
+    "q": 13,
+    "episode": 7612,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "error": [
+      [
+        0.36065648218213947,
+        0.5675449008775685
+      ],
+      [
+        0.45570532538115865,
+        0.7533856806157817
+      ]
+    ],
+    "task": "pusht",
+    "batch": "support-holdout",
+    "group": 75,
+    "blind": 0.5312329229513894,
+    "constant": 0.5671232654852854,
+    "direct_cost": 67.58540344238281,
+    "trajectory_continuous": 0.03378100080934635,
+    "trajectory_binary": 0.025422150214535953,
+    "action_continuous": -0.005308211663248987,
+    "action_binary": -0.021105105401286153,
+    "terminal_continuous": 0.056480423045504824,
+    "terminal_binary": 0.04691618997936462,
+    "training_queries": 24
+  },
+  {
+    "q": 17,
+    "episode": 8219,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.5198367411810612,
+        0.4322557785920205
+      ],
+      [
+        0.45593909101658475,
+        0.33568014392669737
+      ]
+    ],
+    "task": "pusht",
+    "batch": "support-holdout",
+    "group": 81,
+    "blind": 0.5251560308311958,
+    "constant": 0.5671232654852854,
+    "direct_cost": 10.775086402893066,
+    "trajectory_continuous": -0.025277576599330196,
+    "trajectory_binary": 0.008235724231658548,
+    "action_continuous": -0.026187550196337943,
+    "action_binary": -0.018412065079278957,
+    "terminal_continuous": -0.0019130987200706405,
+    "terminal_binary": 0.02308048999947319,
+    "training_queries": 24
+  },
+  {
+    "q": 18,
+    "episode": 17265,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.38748135106411463,
+        0.6465664221040377
+      ],
+      [
+        0.5450585044291157,
+        0.5534905863821965
+      ]
+    ],
+    "task": "pusht",
+    "batch": "support-holdout",
+    "group": 170,
+    "blind": 0.5717991560908848,
+    "constant": 0.5671232654852854,
+    "direct_cost": 0.9782094955444336,
+    "trajectory_continuous": -0.014973484891230697,
+    "trajectory_binary": -0.008685134977563383,
+    "action_continuous": -0.01488711610195846,
+    "action_binary": 0.007081793743590325,
+    "terminal_continuous": 0.00033967857799279013,
+    "terminal_binary": 0.009130635653068295,
+    "training_queries": 24
+  },
+  {
+    "q": 0,
+    "episode": 17776,
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "task": "pusht",
+    "batch": "timing",
+    "group": 176,
+    "blind": 0.538527221311282,
+    "constant": 0.5527727498647564,
+    "direct_cost": -2.278656482696533,
+    "trajectory_continuous": -0.0013354418497776945,
+    "trajectory_binary": 0.003914680261127314,
+    "action_continuous": -0.019819306918751084,
+    "action_binary": -0.026171551469955024,
+    "terminal_continuous": -0.0060160046305403414,
+    "terminal_binary": -0.0020459784957864617,
+    "training_queries": 33
+  },
+  {
+    "q": 1,
+    "episode": 808,
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "task": "pusht",
+    "batch": "timing",
+    "group": 8,
+    "blind": 0.5094648199196645,
+    "constant": 0.5527727498647564,
+    "direct_cost": -0.02025294303894043,
+    "trajectory_continuous": -0.027418596758845618,
+    "trajectory_binary": -0.01257880959388962,
+    "action_continuous": 0.03677549151959451,
+    "action_binary": 0.09162367343145314,
+    "terminal_continuous": 0.004236970395178193,
+    "terminal_binary": -0.0027918525313003653,
+    "training_queries": 33
+  },
+  {
+    "q": 2,
+    "episode": 8484,
+    "fail": [
+      [
+        1,
+        1
+      ]
+    ],
+    "task": "pusht",
+    "batch": "timing",
+    "group": 84,
+    "blind": 0.5644612788872878,
+    "constant": 0.5527727498647564,
+    "direct_cost": -2.3377184867858887,
+    "trajectory_continuous": -0.01778735852608091,
+    "trajectory_binary": -0.019014582203588187,
+    "action_continuous": -0.01389011963029022,
+    "action_binary": 0.02201103128484696,
+    "terminal_continuous": 0.010015168674926432,
+    "terminal_binary": -0.0007815321042017165,
+    "training_queries": 33
+  },
+  {
+    "q": 3,
+    "episode": 1010,
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "task": "pusht",
+    "batch": "timing",
+    "group": 10,
+    "blind": 0.5397186914392913,
+    "constant": 0.5527727498647564,
+    "direct_cost": -2.2354207038879395,
+    "trajectory_continuous": 0.00490018078633946,
+    "trajectory_binary": 0.011654244882380383,
+    "action_continuous": -0.04163946029653838,
+    "action_binary": 0.06185700698276695,
+    "terminal_continuous": 0.0060041089579827515,
+    "terminal_binary": 0.010564448561411003,
+    "training_queries": 33
+  },
+  {
+    "q": 4,
+    "episode": 13837,
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "task": "pusht",
+    "batch": "timing",
+    "group": 137,
+    "blind": 0.5275546922435185,
+    "constant": 0.5527727498647564,
+    "direct_cost": 3.16721773147583,
+    "trajectory_continuous": 0.00811489879708111,
+    "trajectory_binary": 0.009334196126711287,
+    "action_continuous": 0.04507794111650679,
+    "action_binary": 0.09632537271910528,
+    "terminal_continuous": 6.221682683780667e-05,
+    "terminal_binary": 0.0018558322944500559,
+    "training_queries": 33
+  },
+  {
+    "q": 5,
+    "episode": 12120,
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "task": "pusht",
+    "batch": "timing",
+    "group": 120,
+    "blind": 0.5430600729798926,
+    "constant": 0.5527727498647564,
+    "direct_cost": -2.85308837890625,
+    "trajectory_continuous": -0.011475425452585493,
+    "trajectory_binary": 0.0012438754559792725,
+    "action_continuous": 0.015850381646046754,
+    "action_binary": -0.014898092610860897,
+    "terminal_continuous": 0.0012553048952435371,
+    "terminal_binary": 0.007951595496612254,
+    "training_queries": 33
+  },
+  {
+    "q": 6,
+    "episode": 2323,
+    "fail": [
+      [
+        1,
+        1
+      ]
+    ],
+    "task": "pusht",
+    "batch": "timing",
+    "group": 23,
+    "blind": 0.5620126366966413,
+    "constant": 0.5527727498647564,
+    "direct_cost": -1.0711621046066284,
+    "trajectory_continuous": 0.001475191804770899,
+    "trajectory_binary": 0.018846553124726148,
+    "action_continuous": 0.06297130314312603,
+    "action_binary": 0.15017546278368052,
+    "terminal_continuous": 0.009274494845263038,
+    "terminal_binary": 0.011583058129507596,
+    "training_queries": 33
+  },
+  {
+    "q": 7,
+    "episode": 13534,
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "task": "pusht",
+    "batch": "timing",
+    "group": 134,
+    "blind": 0.5645355813407046,
+    "constant": 0.5527727498647564,
+    "direct_cost": -3.654693603515625,
+    "trajectory_continuous": 0.022211448515220892,
+    "trajectory_binary": 0.03173449037849284,
+    "action_continuous": -0.08630765722625391,
+    "action_binary": -0.06426080409486934,
+    "terminal_continuous": 0.012186996481525235,
+    "terminal_binary": 0.02352902682877176,
+    "training_queries": 33
+  },
+  {
+    "q": 8,
+    "episode": 9696,
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "task": "pusht",
+    "batch": "timing",
+    "group": 96,
+    "blind": 0.5415782547321931,
+    "constant": 0.5527727498647564,
+    "direct_cost": 0.9970126152038574,
+    "trajectory_continuous": 0.003515370986934086,
+    "trajectory_binary": -0.012629102640730054,
+    "action_continuous": -0.034685511648190434,
+    "action_binary": -0.014423295873624746,
+    "terminal_continuous": -0.007048274791959143,
+    "terminal_binary": -0.007500228084004603,
+    "training_queries": 33
+  },
+  {
+    "q": 9,
+    "episode": 606,
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ],
+    "task": "pusht",
+    "batch": "timing",
+    "group": 6,
+    "blind": 0.5445146653198074,
+    "constant": 0.5527727498647564,
+    "direct_cost": 5.618581295013428,
+    "trajectory_continuous": -0.011503696261378687,
+    "trajectory_binary": -0.0025654528928471315,
+    "action_continuous": 0.05171137341147237,
+    "action_binary": -0.19717296861388758,
+    "terminal_continuous": -0.0012117949649731437,
+    "terminal_binary": -0.005618055187917335,
+    "training_queries": 33
+  },
+  {
+    "q": 10,
+    "episode": 5555,
+    "fail": [
+      [
+        1,
+        0
+      ]
+    ],
+    "task": "pusht",
+    "batch": "timing",
+    "group": 55,
+    "blind": 0.5665055858878227,
+    "constant": 0.5527727498647564,
+    "direct_cost": 2.4820244312286377,
+    "trajectory_continuous": -0.005287809219558722,
+    "trajectory_binary": -0.011849778175244583,
+    "action_continuous": -0.042435790270690055,
+    "action_binary": -0.09582978201724213,
+    "terminal_continuous": 0.008516267158946027,
+    "terminal_binary": 0.0033650182239402466,
+    "training_queries": 33
+  },
+  {
+    "q": 11,
+    "episode": 7272,
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "task": "pusht",
+    "batch": "timing",
+    "group": 72,
+    "blind": 0.5593831930953355,
+    "constant": 0.5527727498647564,
+    "direct_cost": -0.9706799983978271,
+    "trajectory_continuous": -0.010974611055480237,
+    "trajectory_binary": -0.02165104748600499,
+    "action_continuous": 0.018475142221130926,
+    "action_binary": 0.052591385134868406,
+    "terminal_continuous": -0.0033521290236064203,
+    "terminal_binary": -0.0006623937413735399,
+    "training_queries": 33
+  },
+  {
+    "q": 12,
+    "episode": 3131,
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ],
+    "task": "pusht",
+    "batch": "timing",
+    "group": 31,
+    "blind": 0.5446438011213449,
+    "constant": 0.5527727498647564,
+    "direct_cost": -1.5331401824951172,
+    "trajectory_continuous": 0.026226281272568746,
+    "trajectory_binary": 0.04966962679812206,
+    "action_continuous": 5.2897184099351505e-05,
+    "action_binary": -0.08397832236189141,
+    "terminal_continuous": -0.0023831142211123164,
+    "terminal_binary": 0.003956711448761204,
+    "training_queries": 33
+  },
+  {
+    "q": 13,
+    "episode": 505,
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ],
+    "task": "pusht",
+    "batch": "timing",
+    "group": 5,
+    "blind": 0.5550447526792428,
+    "constant": 0.5527727498647564,
+    "direct_cost": 1.6530935764312744,
+    "trajectory_continuous": 0.00012897104243337511,
+    "trajectory_binary": 0.004130727310047123,
+    "action_continuous": 0.007630020663711184,
+    "action_binary": 0.04930506169597978,
+    "terminal_continuous": -0.0019830965296940934,
+    "terminal_binary": 0.0018728160128115223,
+    "training_queries": 33
+  },
+  {
+    "q": 14,
+    "episode": 17372,
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "task": "pusht",
+    "batch": "timing",
+    "group": 172,
+    "blind": 0.5619632534550681,
+    "constant": 0.5527727498647564,
+    "direct_cost": -3.396580934524536,
+    "trajectory_continuous": -0.00010528869770743524,
+    "trajectory_binary": -0.0030558259396126354,
+    "action_continuous": -0.036155071265620925,
+    "action_binary": 0.10707552245585054,
+    "terminal_continuous": -0.005655154694009056,
+    "terminal_binary": -0.0020898977743693003,
+    "training_queries": 33
+  },
+  {
+    "q": 15,
+    "episode": 3333,
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "task": "pusht",
+    "batch": "timing",
+    "group": 33,
+    "blind": 0.5481996923366051,
+    "constant": 0.5527727498647564,
+    "direct_cost": -0.21903705596923828,
+    "trajectory_continuous": -0.014788913799715713,
+    "trajectory_binary": -0.010712619475235777,
+    "action_continuous": 0.06539413892434004,
+    "action_binary": 0.07845823261398661,
+    "terminal_continuous": -0.0075329970569479356,
+    "terminal_binary": 0.0019686319669002307,
+    "training_queries": 33
+  },
+  {
+    "q": 0,
+    "episode": 4545,
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "task": "pusht",
+    "batch": "replication",
+    "group": 45,
+    "blind": 0.5523657322287677,
+    "constant": 0.5527727498647564,
+    "direct_cost": 6.505156517028809,
+    "trajectory_continuous": 0.012698985433871235,
+    "trajectory_binary": 0.03053383234200788,
+    "action_continuous": 0.00970833958741525,
+    "action_binary": 0.017319411462944984,
+    "terminal_continuous": -0.000640055386158018,
+    "terminal_binary": -0.014714386625467132,
+    "training_queries": 33
+  },
+  {
+    "q": 1,
+    "episode": 1111,
+    "fail": [
+      [
+        1,
+        0
+      ]
+    ],
+    "task": "pusht",
+    "batch": "replication",
+    "group": 11,
+    "blind": 0.5554909057018875,
+    "constant": 0.5527727498647564,
+    "direct_cost": 0.7929883003234863,
+    "trajectory_continuous": -0.0018698901913588595,
+    "trajectory_binary": 0.008392689613534518,
+    "action_continuous": 0.08985721901931581,
+    "action_binary": 0.24288837157949433,
+    "terminal_continuous": 0.0029986338882149917,
+    "terminal_binary": 0.002930467029058078,
+    "training_queries": 33
+  },
+  {
+    "q": 2,
+    "episode": 7676,
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "task": "pusht",
+    "batch": "replication",
+    "group": 76,
+    "blind": 0.5716629380526469,
+    "constant": 0.5527727498647564,
+    "direct_cost": -0.2881762981414795,
+    "trajectory_continuous": 0.0034007442037512466,
+    "trajectory_binary": 0.012700038040012249,
+    "action_continuous": -0.036544615460061075,
+    "action_binary": 0.07453876618707926,
+    "terminal_continuous": 0.008394716031205273,
+    "terminal_binary": -0.0019009796082099931,
+    "training_queries": 33
+  },
+  {
+    "q": 3,
+    "episode": 2727,
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ],
+    "task": "pusht",
+    "batch": "replication",
+    "group": 27,
+    "blind": 0.552042116778049,
+    "constant": 0.5527727498647564,
+    "direct_cost": 4.445755958557129,
+    "trajectory_continuous": 0.020578788692671098,
+    "trajectory_binary": 0.012064451979540158,
+    "action_continuous": 0.03506061607648378,
+    "action_binary": 0.005754410984262663,
+    "terminal_continuous": -0.01294720527142802,
+    "terminal_binary": -0.009633927373452679,
+    "training_queries": 33
+  },
+  {
+    "q": 4,
+    "episode": 7979,
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "task": "pusht",
+    "batch": "replication",
+    "group": 79,
+    "blind": 0.5392228248023629,
+    "constant": 0.5527727498647564,
+    "direct_cost": 1.918863296508789,
+    "trajectory_continuous": -0.014604432781238859,
+    "trajectory_binary": -0.008388631065280884,
+    "action_continuous": -0.09417511903416212,
+    "action_binary": -0.06303385849767576,
+    "terminal_continuous": -0.0005553145240244402,
+    "terminal_binary": 0.007447674772183582,
+    "training_queries": 33
+  },
+  {
+    "q": 5,
+    "episode": 16968,
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "task": "pusht",
+    "batch": "replication",
+    "group": 168,
+    "blind": 0.537024987246504,
+    "constant": 0.5527727498647564,
+    "direct_cost": -1.4879732131958008,
+    "trajectory_continuous": 0.0018088901799583148,
+    "trajectory_binary": 0.006479103053175451,
+    "action_continuous": 0.009623469274291429,
+    "action_binary": 0.024514787712205926,
+    "terminal_continuous": 0.0008438475379702134,
+    "terminal_binary": 0.0019892790783264855,
+    "training_queries": 33
+  },
+  {
+    "q": 6,
+    "episode": 13231,
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "task": "pusht",
+    "batch": "replication",
+    "group": 131,
+    "blind": 0.5556578612041853,
+    "constant": 0.5527727498647564,
+    "direct_cost": -2.4475104808807373,
+    "trajectory_continuous": 0.006685121925550055,
+    "trajectory_binary": 0.023755955333145912,
+    "action_continuous": -0.01817772439954787,
+    "action_binary": 0.017753653632760952,
+    "terminal_continuous": 0.0027519337315010644,
+    "terminal_binary": 0.007653072031868891,
+    "training_queries": 33
+  },
+  {
+    "q": 7,
+    "episode": 9898,
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "task": "pusht",
+    "batch": "replication",
+    "group": 98,
+    "blind": 0.5300260454800716,
+    "constant": 0.5527727498647564,
+    "direct_cost": -5.300905227661133,
+    "trajectory_continuous": -0.03189126250717007,
+    "trajectory_binary": -0.027967425919412505,
+    "action_continuous": -0.1150619651154816,
+    "action_binary": -0.17915385483621912,
+    "terminal_continuous": -0.008955596738191988,
+    "terminal_binary": -0.004937242148871716,
+    "training_queries": 33
+  },
+  {
+    "q": 8,
+    "episode": 10807,
+    "fail": [
+      [
+        1,
+        1
+      ]
+    ],
+    "task": "pusht",
+    "batch": "replication",
+    "group": 107,
+    "blind": 0.5357401188251854,
+    "constant": 0.5527727498647564,
+    "direct_cost": -6.046169281005859,
+    "trajectory_continuous": -0.0056613629152862,
+    "trajectory_binary": -0.00044634196902659155,
+    "action_continuous": -0.04223649154288698,
+    "action_binary": -0.023862709884048074,
+    "terminal_continuous": -0.00024401249079647122,
+    "terminal_binary": 0.012880749818134056,
+    "training_queries": 33
+  },
+  {
+    "q": 9,
+    "episode": 3030,
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "task": "pusht",
+    "batch": "replication",
+    "group": 30,
+    "blind": 0.5512800541294631,
+    "constant": 0.5527727498647564,
+    "direct_cost": 0.0725092887878418,
+    "trajectory_continuous": -0.005579410843164221,
+    "trajectory_binary": -0.013517252620014105,
+    "action_continuous": -0.009980470822180568,
+    "action_binary": -0.02956735912126442,
+    "terminal_continuous": -0.009105379149853158,
+    "terminal_binary": -0.010146862882233244,
+    "training_queries": 33
+  },
+  {
+    "q": 10,
+    "episode": 16463,
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "task": "pusht",
+    "batch": "replication",
+    "group": 163,
+    "blind": 0.5729281299527462,
+    "constant": 0.5527727498647564,
+    "direct_cost": -9.491788864135742,
+    "trajectory_continuous": -0.010437012355006934,
+    "trajectory_binary": -0.027668137494655194,
+    "action_continuous": 0.003246716903704796,
+    "action_binary": 0.00962811085851347,
+    "terminal_continuous": 0.006654266175991269,
+    "terminal_binary": -0.0028145904719912795,
+    "training_queries": 33
+  },
+  {
+    "q": 11,
+    "episode": 4040,
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ],
+    "task": "pusht",
+    "batch": "replication",
+    "group": 40,
+    "blind": 0.5572915942184236,
+    "constant": 0.5527727498647564,
+    "direct_cost": 5.528617858886719,
+    "trajectory_continuous": -0.007124945001315924,
+    "trajectory_binary": -0.017685677868664193,
+    "action_continuous": -0.019427942975182896,
+    "action_binary": -0.10392077290267143,
+    "terminal_continuous": 0.003096201370237882,
+    "terminal_binary": 0.007684097918514483,
+    "training_queries": 33
+  },
+  {
+    "q": 12,
+    "episode": 12625,
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ],
+    "task": "pusht",
+    "batch": "replication",
+    "group": 125,
+    "blind": 0.5568904551242115,
+    "constant": 0.5527727498647564,
+    "direct_cost": -2.6543712615966797,
+    "trajectory_continuous": -0.004055556078456625,
+    "trajectory_binary": -0.023078474481343637,
+    "action_continuous": -0.14674286683301388,
+    "action_binary": -0.2591916905295957,
+    "terminal_continuous": 0.00397266867498916,
+    "terminal_binary": 0.002997991900614797,
+    "training_queries": 33
+  },
+  {
+    "q": 13,
+    "episode": 14140,
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "task": "pusht",
+    "batch": "replication",
+    "group": 140,
+    "blind": 0.5554958329800085,
+    "constant": 0.5527727498647564,
+    "direct_cost": -1.2460989952087402,
+    "trajectory_continuous": 0.030757363869418106,
+    "trajectory_binary": 0.07427291516348629,
+    "action_continuous": 0.02389405420403588,
+    "action_binary": 0.044890832835286325,
+    "terminal_continuous": 0.006846503374237838,
+    "terminal_binary": -0.0008784756764169023,
+    "training_queries": 33
+  },
+  {
+    "q": 14,
+    "episode": 17069,
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ],
+    "task": "pusht",
+    "batch": "replication",
+    "group": 169,
+    "blind": 0.5519079099104323,
+    "constant": 0.5527727498647564,
+    "direct_cost": -16.066003799438477,
+    "trajectory_continuous": 0.009012193824683204,
+    "trajectory_binary": 0.0036045602504019393,
+    "action_continuous": -0.048900375752225105,
+    "action_binary": -0.02350093624477791,
+    "terminal_continuous": -0.00025250804875659677,
+    "terminal_binary": -0.0021909932538573666,
+    "training_queries": 33
+  },
+  {
+    "q": 15,
+    "episode": 8282,
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "task": "pusht",
+    "batch": "replication",
+    "group": 82,
+    "blind": 0.5386467989669819,
+    "constant": 0.5527727498647564,
+    "direct_cost": -0.04657697677612305,
+    "trajectory_continuous": 0.001212544477521243,
+    "trajectory_binary": 0.007335811458729555,
+    "action_continuous": 0.054657774105893175,
+    "action_binary": 0.17756139776699745,
+    "terminal_continuous": 0.002231546929925035,
+    "terminal_binary": 0.0021454648121102507,
+    "training_queries": 33
+  },
+  {
+    "q": 0,
+    "episode": 39,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.36480665217402913,
+        0.14975154622744563
+      ],
+      [
+        0.22505107875711391,
+        0.0582946820632226
+      ],
+      [
+        0.18466164265798057,
+        0.2940881766605316
+      ]
+    ],
+    "task": "cube",
+    "batch": "factual-support",
+    "group": 39,
+    "blind": 0.4177812528861693,
+    "constant": 0.4403888494566351,
+    "direct_cost": -1.5111393928527832,
+    "trajectory_continuous": -5.846980364855633e-05,
+    "trajectory_binary": -0.00015694813357461176,
+    "action_continuous": 0.010410412322666405,
+    "action_binary": 0.018890499581313974,
+    "terminal_continuous": 0.0027622833769796007,
+    "terminal_binary": 0.004063239318107816,
+    "training_queries": 39
+  },
+  {
+    "q": 1,
+    "episode": 251,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.5769553817469453,
+        0.21377616784423478
+      ],
+      [
+        0.22062694722514764,
+        0.1456408122988101
+      ],
+      [
+        0.18784351970026017,
+        0.4341977104072446
+      ]
+    ],
+    "task": "cube",
+    "batch": "factual-support",
+    "group": 251,
+    "blind": 0.4482141100142557,
+    "constant": 0.4403888494566351,
+    "direct_cost": 3.103799343109131,
+    "trajectory_continuous": 0.0020841276862463985,
+    "trajectory_binary": 0.0024452633162615842,
+    "action_continuous": -0.0006399714966665836,
+    "action_binary": 0.0005186652084289287,
+    "terminal_continuous": 0.004424261558888087,
+    "terminal_binary": 0.005102993161595408,
+    "training_queries": 39
+  },
+  {
+    "q": 2,
+    "episode": 25,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.2732416328960191,
+        0.5763466127163556
+      ],
+      [
+        0.5105899278031614,
+        0.5099901568340874
+      ],
+      [
+        0.22208398063980955,
+        0.3201807071805176
+      ]
+    ],
+    "task": "cube",
+    "batch": "factual-support",
+    "group": 25,
+    "blind": 0.4378822021951392,
+    "constant": 0.4403888494566351,
+    "direct_cost": -1.2391860485076904,
+    "trajectory_continuous": 0.003746177722819113,
+    "trajectory_binary": 0.004826128540339292,
+    "action_continuous": -0.002256347551183635,
+    "action_binary": 0.010926194634380923,
+    "terminal_continuous": -0.00034526623948638916,
+    "terminal_binary": 0.0002781376518747062,
+    "training_queries": 39
+  },
+  {
+    "q": 3,
+    "episode": 115,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        1.3877787807814449e-15,
+        0.0
+      ],
+      [
+        0.0,
+        1.3877787807814449e-15
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "task": "cube",
+    "batch": "factual-support",
+    "group": 115,
+    "blind": 0.44237731985442347,
+    "constant": 0.4403888494566351,
+    "direct_cost": 0.12756580114364624,
+    "trajectory_continuous": -0.0007187124212497457,
+    "trajectory_binary": -0.0013192770977492616,
+    "action_continuous": 0.005374547069930805,
+    "action_binary": -0.0033558237642984197,
+    "terminal_continuous": -0.0008808464866777113,
+    "terminal_binary": -0.001833263661267551,
+    "training_queries": 39
+  },
+  {
+    "q": 4,
+    "episode": 108,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.2982978524260755,
+        0.11090994174694746
+      ],
+      [
+        0.2681411726738841,
+        0.14563365141450846
+      ],
+      [
+        0.23890009945507848,
+        0.15790843836557283
+      ]
+    ],
+    "task": "cube",
+    "batch": "factual-support",
+    "group": 108,
+    "blind": 0.4269373039953385,
+    "constant": 0.4403888494566351,
+    "direct_cost": -1.1657145023345947,
+    "trajectory_continuous": 0.0004224810373239322,
+    "trajectory_binary": -0.0004972356993177845,
+    "action_continuous": -0.013289340101086448,
+    "action_binary": -0.018603679297497625,
+    "terminal_continuous": 0.004236007305837654,
+    "terminal_binary": 0.0013866003022667513,
+    "training_queries": 39
+  },
+  {
+    "q": 5,
+    "episode": 190,
+    "fail": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.3567036047990817,
+        1.84901529793875
+      ],
+      [
+        0.4535510569381904,
+        0.43307776944470805
+      ],
+      [
+        0.3241993883303831,
+        0.5663560173714561
+      ]
+    ],
+    "task": "cube",
+    "batch": "factual-support",
+    "group": 190,
+    "blind": 0.43282986235190457,
+    "constant": 0.4403888494566351,
+    "direct_cost": -0.014080166816711426,
+    "trajectory_continuous": 0.002493469759788414,
+    "trajectory_binary": 0.0046900710872513586,
+    "action_continuous": 0.008503662063338732,
+    "action_binary": 0.008443835695676992,
+    "terminal_continuous": -0.0012571732613893094,
+    "terminal_binary": -0.00017968290055766023,
+    "training_queries": 39
+  },
+  {
+    "q": 6,
+    "episode": 36,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.0,
+        0.012378317550625793
+      ],
+      [
+        0.0026991907032939432,
+        0.009223648691975242
+      ],
+      [
+        0.0050890497336909014,
+        0.03945067703127132
+      ]
+    ],
+    "task": "cube",
+    "batch": "factual-support",
+    "group": 36,
+    "blind": 0.4611816049260796,
+    "constant": 0.4403888494566351,
+    "direct_cost": -2.146533966064453,
+    "trajectory_continuous": -0.00033995013252474513,
+    "trajectory_binary": -0.0008764707878809718,
+    "action_continuous": 0.0006315121937521255,
+    "action_binary": -1.237400803650963e-05,
+    "terminal_continuous": -0.0019883395073976174,
+    "terminal_binary": -0.002592154122436934,
+    "training_queries": 39
+  },
+  {
+    "q": 7,
+    "episode": 85,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.3148975762157551,
+        0.2077252953581064
+      ],
+      [
+        0.1435245356426316,
+        0.7213090386883015
+      ],
+      [
+        0.060223858416068685,
+        0.2662530956226946
+      ]
+    ],
+    "task": "cube",
+    "batch": "factual-support",
+    "group": 85,
+    "blind": 0.4024486167315766,
+    "constant": 0.4403888494566351,
+    "direct_cost": -3.228374481201172,
+    "trajectory_continuous": 0.001035843462939805,
+    "trajectory_binary": 0.0006249658469089049,
+    "action_continuous": 0.014003682398825624,
+    "action_binary": 0.017915531211021272,
+    "terminal_continuous": 0.001720030460495484,
+    "terminal_binary": -0.0021958705178763724,
+    "training_queries": 39
+  },
+  {
+    "q": 8,
+    "episode": 146,
+    "fail": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.07976275578963689,
+        0.72488260781766
+      ],
+      [
+        0.3447657606189874,
+        0.14813335041166512
+      ],
+      [
+        0.23848820044443172,
+        0.5406431297832804
+      ]
+    ],
+    "task": "cube",
+    "batch": "factual-support",
+    "group": 146,
+    "blind": 0.40171733768664464,
+    "constant": 0.4403888494566351,
+    "direct_cost": -0.017435073852539062,
+    "trajectory_continuous": -0.00030844923971149905,
+    "trajectory_binary": -0.0001272237805431724,
+    "action_continuous": 0.0007380289784706536,
+    "action_binary": -0.002672852677382062,
+    "terminal_continuous": 0.0003038348885080623,
+    "terminal_binary": 0.0007561221519207001,
+    "training_queries": 39
+  },
+  {
+    "q": 9,
+    "episode": 130,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.17350673527087507,
+        0.1645485427367868
+      ],
+      [
+        0.3579982982912389,
+        0.6167679961681877
+      ],
+      [
+        0.32828177015942517,
+        0.28291745368109483
+      ]
+    ],
+    "task": "cube",
+    "batch": "factual-support",
+    "group": 130,
+    "blind": 0.4484509136757106,
+    "constant": 0.4403888494566351,
+    "direct_cost": -5.635614395141602,
+    "trajectory_continuous": -0.0010594345649863632,
+    "trajectory_binary": 0.004485660755595326,
+    "action_continuous": 0.01492386076272978,
+    "action_binary": 0.015710955292327924,
+    "terminal_continuous": -0.005229316453244253,
+    "terminal_binary": -0.0006115927338661747,
+    "training_queries": 39
+  },
+  {
+    "q": 10,
+    "episode": 165,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.0,
+        8.673617379884035e-17
+      ],
+      [
+        8.673617379884035e-17,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "task": "cube",
+    "batch": "factual-support",
+    "group": 165,
+    "blind": 0.4383324369181516,
+    "constant": 0.4403888494566351,
+    "direct_cost": -0.3757791519165039,
+    "trajectory_continuous": -0.003610754643091008,
+    "trajectory_binary": -0.003372567154796664,
+    "action_continuous": 0.012761614974057566,
+    "action_binary": 0.006952433248868541,
+    "terminal_continuous": -0.0021790875823488568,
+    "terminal_binary": -0.0007056575383422431,
+    "training_queries": 39
+  },
+  {
+    "q": 11,
+    "episode": 18,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "error": [
+      [
+        0.1668618766809757,
+        0.3528657492747212
+      ],
+      [
+        1.2341982255150445,
+        1.2350525208171514
+      ],
+      [
+        1.2755270407077919,
+        1.254783974711627
+      ]
+    ],
+    "task": "cube",
+    "batch": "factual-support",
+    "group": 18,
+    "blind": 0.4143544294563948,
+    "constant": 0.4403888494566351,
+    "direct_cost": 0.1756669282913208,
+    "trajectory_continuous": -0.0011602095542714705,
+    "trajectory_binary": 0.0012685000061429606,
+    "action_continuous": 0.0002508425517356818,
+    "action_binary": -0.000959055837166932,
+    "terminal_continuous": -0.002727628546405416,
+    "terminal_binary": 0.0020724431437456835,
+    "training_queries": 39
+  },
+  {
+    "q": 12,
+    "episode": 1,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.19726434557564873,
+        0.13733153251552813
+      ],
+      [
+        8.673617379884035e-17,
+        8.673617379884035e-17
+      ]
+    ],
+    "task": "cube",
+    "batch": "factual-support",
+    "group": 1,
+    "blind": 0.4290494820526932,
+    "constant": 0.4403888494566351,
+    "direct_cost": 1.2481167316436768,
+    "trajectory_continuous": -6.857187002977661e-05,
+    "trajectory_binary": 0.000996269506435987,
+    "action_continuous": -0.04081338180079191,
+    "action_binary": -0.05055665284632588,
+    "terminal_continuous": -0.002103663387085803,
+    "terminal_binary": 0.001235332306386073,
+    "training_queries": 39
+  },
+  {
+    "q": 13,
+    "episode": 68,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.39893776442034923,
+        0.2627580574229276
+      ],
+      [
+        0.45440988167305724,
+        0.4637033816263568
+      ],
+      [
+        0.2041826878002992,
+        0.36850595042303985
+      ]
+    ],
+    "task": "cube",
+    "batch": "factual-support",
+    "group": 68,
+    "blind": 0.4704919800291235,
+    "constant": 0.4403888494566351,
+    "direct_cost": -4.9648332595825195,
+    "trajectory_continuous": -0.006200729875956833,
+    "trajectory_binary": -0.00688356908334298,
+    "action_continuous": 0.0013665651158919518,
+    "action_binary": 0.018956883221512982,
+    "terminal_continuous": -0.009057962730162317,
+    "terminal_binary": -0.012500065766461876,
+    "training_queries": 39
+  },
+  {
+    "q": 14,
+    "episode": 249,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.0,
+        1.734723475976807e-16
+      ],
+      [
+        1.734723475976807e-16,
+        1.734723475976807e-16
+      ],
+      [
+        3.4694469519536137e-16,
+        1.734723475976807e-16
+      ]
+    ],
+    "task": "cube",
+    "batch": "factual-support",
+    "group": 249,
+    "blind": 0.4257675977606398,
+    "constant": 0.4403888494566351,
+    "direct_cost": -0.2234811782836914,
+    "trajectory_continuous": 0.0001360318082768301,
+    "trajectory_binary": -0.0010168907591339483,
+    "action_continuous": -0.010021696790704651,
+    "action_binary": -0.005869319086070964,
+    "terminal_continuous": -0.0006413192245929223,
+    "terminal_binary": -0.0015308587830208502,
+    "training_queries": 39
+  },
+  {
+    "q": 15,
+    "episode": 61,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.37168361304845926,
+        0.31876780720477016
+      ],
+      [
+        0.38989452351828646,
+        1.7293056748158577
+      ],
+      [
+        1.706257707148685,
+        0.33643618004396375
+      ]
+    ],
+    "task": "cube",
+    "batch": "factual-support",
+    "group": 61,
+    "blind": 0.45569157471423555,
+    "constant": 0.4403888494566351,
+    "direct_cost": -1.0966706275939941,
+    "trajectory_continuous": 0.0003412537021709868,
+    "trajectory_binary": -0.0003385291083126576,
+    "action_continuous": 0.007549412309544679,
+    "action_binary": 0.0010718071832666318,
+    "terminal_continuous": -0.00160699735642239,
+    "terminal_binary": -0.002531552021397467,
+    "training_queries": 39
+  },
+  {
+    "q": 0,
+    "episode": 69,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "error": [
+      [
+        0.28788159740442837,
+        0.2238191113168647
+      ],
+      [
+        0.23797444839910684,
+        0.9396109646809914
+      ]
+    ],
+    "task": "cube",
+    "batch": "probability",
+    "group": 69,
+    "blind": 0.3818352544957293,
+    "constant": 0.33581849528010715,
+    "direct_cost": 90.1583023071289,
+    "trajectory_continuous": 0.02436747432776379,
+    "trajectory_binary": 0.03318451812687619,
+    "action_continuous": -0.007760898477614836,
+    "action_binary": 0.04128232684250822,
+    "terminal_continuous": 0.052625731853644706,
+    "terminal_binary": 0.053709055484398235,
+    "training_queries": 35
+  },
+  {
+    "q": 1,
+    "episode": 186,
+    "fail": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "error": [
+      [
+        0.49353216365905633,
+        0.9249023083082063
+      ],
+      [
+        0.3882213841034002,
+        1.0283939513395919
+      ]
+    ],
+    "task": "cube",
+    "batch": "probability",
+    "group": 186,
+    "blind": 0.3347204498104807,
+    "constant": 0.33581849528010715,
+    "direct_cost": 341.02264404296875,
+    "trajectory_continuous": 0.012130047496388845,
+    "trajectory_binary": 0.0244952159234475,
+    "action_continuous": 0.05283982998196633,
+    "action_binary": 0.04695227673410644,
+    "terminal_continuous": 0.051357570011658756,
+    "terminal_binary": 0.04372785148680103,
+    "training_queries": 35
+  },
+  {
+    "q": 2,
+    "episode": 154,
+    "fail": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "error": [
+      [
+        0.3948367243900701,
+        0.8149682534679012
+      ],
+      [
+        0.43457611320593065,
+        1.2231029030898883
+      ]
+    ],
+    "task": "cube",
+    "batch": "probability",
+    "group": 154,
+    "blind": 0.3702179784178298,
+    "constant": 0.33581849528010715,
+    "direct_cost": 281.0315856933594,
+    "trajectory_continuous": 0.01111065856064923,
+    "trajectory_binary": 0.0065212912580092305,
+    "action_continuous": -0.010366822608209569,
+    "action_binary": 0.012794042523380303,
+    "terminal_continuous": 0.04428977665123741,
+    "terminal_binary": 0.04887252645141293,
+    "training_queries": 35
+  },
+  {
+    "q": 3,
+    "episode": 217,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.22048786613579027,
+        0.5067873828292767
+      ],
+      [
+        0.33838824372813,
+        0.4936095661473653
+      ]
+    ],
+    "task": "cube",
+    "batch": "probability",
+    "group": 217,
+    "blind": 0.3138778792844989,
+    "constant": 0.33581849528010715,
+    "direct_cost": 137.0441436767578,
+    "trajectory_continuous": 0.03988903846897574,
+    "trajectory_binary": 0.03272092951082101,
+    "action_continuous": -0.013429896504054146,
+    "action_binary": 0.06769254302306943,
+    "terminal_continuous": 0.05926214924670209,
+    "terminal_binary": 0.04758281190098215,
+    "training_queries": 35
+  },
+  {
+    "q": 4,
+    "episode": 99,
+    "fail": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "error": [
+      [
+        0.20222697585145466,
+        0.7249902958594586
+      ],
+      [
+        0.31608046238597054,
+        0.8037415049956715
+      ]
+    ],
+    "task": "cube",
+    "batch": "probability",
+    "group": 99,
+    "blind": 0.3531146206840435,
+    "constant": 0.33581849528010715,
+    "direct_cost": 411.4895935058594,
+    "trajectory_continuous": 0.02788316560158394,
+    "trajectory_binary": 0.02736709773550808,
+    "action_continuous": -0.028414854564162526,
+    "action_binary": -0.060178608494207864,
+    "terminal_continuous": 0.04889171305798824,
+    "terminal_binary": 0.044281020805544025,
+    "training_queries": 35
+  },
+  {
+    "q": 5,
+    "episode": 223,
+    "fail": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "error": [
+      [
+        0.7348765041098884,
+        0.5993562517428317
+      ],
+      [
+        0.5463455645027423,
+        0.7953658068052094
+      ]
+    ],
+    "task": "cube",
+    "batch": "probability",
+    "group": 223,
+    "blind": 0.3328024766400762,
+    "constant": 0.33581849528010715,
+    "direct_cost": 310.6070556640625,
+    "trajectory_continuous": 0.00846292723804446,
+    "trajectory_binary": 0.031398588650410945,
+    "action_continuous": -0.04788606611383937,
+    "action_binary": -0.03595247850315201,
+    "terminal_continuous": 0.048267472198022916,
+    "terminal_binary": 0.04850981706437239,
+    "training_queries": 35
+  },
+  {
+    "q": 6,
+    "episode": 73,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.23783901928317525,
+        0.4174844854017481
+      ],
+      [
+        0.27150563545030076,
+        0.2194841831049445
+      ]
+    ],
+    "task": "cube",
+    "batch": "probability",
+    "group": 73,
+    "blind": 0.36281631467710107,
+    "constant": 0.33581849528010715,
+    "direct_cost": 16.871131896972656,
+    "trajectory_continuous": -0.009605312140499051,
+    "trajectory_binary": -0.011981607479125082,
+    "action_continuous": 0.008998735520837532,
+    "action_binary": -0.008907338488196984,
+    "terminal_continuous": 0.015315492935024213,
+    "terminal_binary": 0.013395447396920415,
+    "training_queries": 35
+  },
+  {
+    "q": 7,
+    "episode": 74,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "error": [
+      [
+        0.19590827020346768,
+        0.30217578611560203
+      ],
+      [
+        0.21738900657322147,
+        1.1210732511855914
+      ]
+    ],
+    "task": "cube",
+    "batch": "probability",
+    "group": 74,
+    "blind": 0.35418331840885026,
+    "constant": 0.33581849528010715,
+    "direct_cost": 387.3477478027344,
+    "trajectory_continuous": 0.0008476820694770351,
+    "trajectory_binary": 0.008805893186571502,
+    "action_continuous": -0.027757677380014056,
+    "action_binary": -0.04606861698835243,
+    "terminal_continuous": 0.05613698123110942,
+    "terminal_binary": 0.0530940968374222,
+    "training_queries": 35
+  },
+  {
+    "q": 8,
+    "episode": 24,
+    "fail": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "error": [
+      [
+        1.3858649907898681,
+        1.3284613251721364
+      ],
+      [
+        1.3339409809311984,
+        1.3401088857447683
+      ]
+    ],
+    "task": "cube",
+    "batch": "probability",
+    "group": 24,
+    "blind": 0.347420337865522,
+    "constant": 0.33581849528010715,
+    "direct_cost": 26.813024520874023,
+    "trajectory_continuous": 0.002873311447275051,
+    "trajectory_binary": 0.005897558099819206,
+    "action_continuous": 0.0029975332394728497,
+    "action_binary": -0.0010702307286533726,
+    "terminal_continuous": 0.01949753139532578,
+    "terminal_binary": 0.018192762180001265,
+    "training_queries": 35
+  },
+  {
+    "q": 9,
+    "episode": 72,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.0,
+        8.673617379884035e-17
+      ],
+      [
+        0.018141643637125917,
+        0.0
+      ]
+    ],
+    "task": "cube",
+    "batch": "probability",
+    "group": 72,
+    "blind": 0.3338644787686473,
+    "constant": 0.33581849528010715,
+    "direct_cost": 260.05047607421875,
+    "trajectory_continuous": -0.009933509037707419,
+    "trajectory_binary": -0.006871143882917398,
+    "action_continuous": 0.05229499397837752,
+    "action_binary": 0.019618642260891918,
+    "terminal_continuous": 0.03267739640822058,
+    "terminal_binary": 0.025279494465212528,
+    "training_queries": 35
+  },
+  {
+    "q": 10,
+    "episode": 34,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.31416213774013035,
+        0.19863011853186696
+      ],
+      [
+        0.2871143201632948,
+        0.26821626947282234
+      ]
+    ],
+    "task": "cube",
+    "batch": "probability",
+    "group": 34,
+    "blind": 0.29356726035103986,
+    "constant": 0.33581849528010715,
+    "direct_cost": 101.08643341064453,
+    "trajectory_continuous": -0.125487580483214,
+    "trajectory_binary": -0.11418489774092525,
+    "action_continuous": -0.11115707606093074,
+    "action_binary": -0.07847398894031936,
+    "terminal_continuous": 0.010975865743332845,
+    "terminal_binary": 0.0023837187713287014,
+    "training_queries": 35
+  },
+  {
+    "q": 11,
+    "episode": 129,
+    "fail": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.3170837837646883,
+        1.0587675367044074
+      ],
+      [
+        0.394644272046914,
+        0.6342041279389431
+      ]
+    ],
+    "task": "cube",
+    "batch": "probability",
+    "group": 129,
+    "blind": 0.3213866992553371,
+    "constant": 0.33581849528010715,
+    "direct_cost": 61.111900329589844,
+    "trajectory_continuous": 0.018568866333871396,
+    "trajectory_binary": -0.0035144374122162564,
+    "action_continuous": -0.002560955254446013,
+    "action_binary": -0.044357561574244794,
+    "terminal_continuous": 0.04105775876924418,
+    "terminal_binary": 0.036632893358984966,
+    "training_queries": 35
+  },
+  {
+    "q": 12,
+    "episode": 145,
+    "fail": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.42725635751847596,
+        0.9232759192055967
+      ],
+      [
+        0.5090568941317127,
+        0.6221955583802501
+      ]
+    ],
+    "task": "cube",
+    "batch": "probability",
+    "group": 145,
+    "blind": 0.2832977694064462,
+    "constant": 0.33581849528010715,
+    "direct_cost": 199.97979736328125,
+    "trajectory_continuous": 0.0038592586209239004,
+    "trajectory_binary": 0.005278501797882024,
+    "action_continuous": -0.05631110222762137,
+    "action_binary": -0.013977820134255175,
+    "terminal_continuous": 0.04342117071082236,
+    "terminal_binary": 0.035874204301680125,
+    "training_queries": 35
+  },
+  {
+    "q": 13,
+    "episode": 201,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.016774799297254936,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "task": "cube",
+    "batch": "probability",
+    "group": 201,
+    "blind": 0.38362201285764086,
+    "constant": 0.33581849528010715,
+    "direct_cost": 458.32470703125,
+    "trajectory_continuous": 0.04301766771834946,
+    "trajectory_binary": 0.03378631435149412,
+    "action_continuous": -0.003739267980605279,
+    "action_binary": 0.00012940655331081753,
+    "terminal_continuous": 0.060688052395713364,
+    "terminal_binary": 0.07023110343321128,
+    "training_queries": 35
+  },
+  {
+    "q": 14,
+    "episode": 227,
+    "fail": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.5993190112775095,
+        0.891609252198773
+      ],
+      [
+        0.20428494906058048,
+        0.3394582245084127
+      ]
+    ],
+    "task": "cube",
+    "batch": "probability",
+    "group": 227,
+    "blind": 0.3209695540771425,
+    "constant": 0.33581849528010715,
+    "direct_cost": 145.18771362304688,
+    "trajectory_continuous": 0.027467469501240776,
+    "trajectory_binary": 0.05132097821991093,
+    "action_continuous": 0.021262396811117537,
+    "action_binary": 0.020179707747955883,
+    "terminal_continuous": 0.04782821898331779,
+    "terminal_binary": 0.0494965554127532,
+    "training_queries": 35
+  },
+  {
+    "q": 15,
+    "episode": 103,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.23927991953406924,
+        0.23968393703147864
+      ],
+      [
+        0.559785036811158,
+        0.23968393703147864
+      ]
+    ],
+    "task": "cube",
+    "batch": "probability",
+    "group": 103,
+    "blind": 0.33644843623928206,
+    "constant": 0.33581849528010715,
+    "direct_cost": 172.36070251464844,
+    "trajectory_continuous": 0.01594265091275379,
+    "trajectory_binary": 0.0015612824571442452,
+    "action_continuous": 0.11889406606085041,
+    "action_binary": 0.048524529224018696,
+    "terminal_continuous": 0.05110505306119253,
+    "terminal_binary": 0.046610175180196604,
+    "training_queries": 35
+  },
+  {
+    "q": 16,
+    "episode": 149,
+    "fail": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "error": [
+      [
+        1.2762860056521292,
+        1.2874426058116324
+      ],
+      [
+        1.2743233903630367,
+        1.2735983613689836
+      ]
+    ],
+    "task": "cube",
+    "batch": "probability",
+    "group": 149,
+    "blind": 0.40514998654395246,
+    "constant": 0.33581849528010715,
+    "direct_cost": 21.06243324279785,
+    "trajectory_continuous": 0.007839642234370333,
+    "trajectory_binary": 0.01001201422456974,
+    "action_continuous": 0.006876089161241267,
+    "action_binary": 0.0002831338623678065,
+    "terminal_continuous": 0.0028909778987525826,
+    "terminal_binary": -0.011765535403836295,
+    "training_queries": 35
+  },
+  {
+    "q": 17,
+    "episode": 182,
+    "fail": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        1.5631598100572102,
+        0.15421773786447157
+      ],
+      [
+        0.35941131197411197,
+        0.16420706298389895
+      ]
+    ],
+    "task": "cube",
+    "batch": "probability",
+    "group": 182,
+    "blind": 0.3738273504377586,
+    "constant": 0.33581849528010715,
+    "direct_cost": 54.63164520263672,
+    "trajectory_continuous": -5.959264078216321e-05,
+    "trajectory_binary": -0.00027878851343639526,
+    "action_continuous": 0.004761716003438126,
+    "action_binary": -0.001933141010333441,
+    "terminal_continuous": 0.04538088279724627,
+    "terminal_binary": 0.0457346969777711,
+    "training_queries": 35
+  },
+  {
+    "q": 18,
+    "episode": 246,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.31667969169564575,
+        0.24665548598481668
+      ],
+      [
+        0.30850193559328914,
+        0.16510200436952002
+      ]
+    ],
+    "task": "cube",
+    "batch": "probability",
+    "group": 246,
+    "blind": 0.3579570584366074,
+    "constant": 0.33581849528010715,
+    "direct_cost": 78.80448150634766,
+    "trajectory_continuous": -0.02053673463351379,
+    "trajectory_binary": -0.02605529350432643,
+    "action_continuous": 0.03496758364666562,
+    "action_binary": 0.06629657992196569,
+    "terminal_continuous": 0.012622807909250053,
+    "terminal_binary": 0.021546453739112358,
+    "training_queries": 35
+  },
+  {
+    "q": 19,
+    "episode": 179,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.1058059853132854,
+        0.4325798908057684
+      ],
+      [
+        0.37984784548086387,
+        0.5723258806390659
+      ]
+    ],
+    "task": "cube",
+    "batch": "probability",
+    "group": 179,
+    "blind": 0.32640845013050945,
+    "constant": 0.33581849528010715,
+    "direct_cost": 294.7574462890625,
+    "trajectory_continuous": 0.008587599482337971,
+    "trajectory_binary": 0.00527965016723746,
+    "action_continuous": -0.03223944653813845,
+    "action_binary": 0.04914897196208288,
+    "terminal_continuous": 0.06589334495181949,
+    "terminal_binary": 0.05905036719552217,
+    "training_queries": 35
+  },
+  {
+    "q": 0,
+    "episode": 119,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        1.4331167885963438e-15,
+        1.3877787807814449e-15
+      ],
+      [
+        8.673617379884035e-17,
+        0.0
+      ]
+    ],
+    "task": "cube",
+    "batch": "support-holdout",
+    "group": 119,
+    "blind": 0.40737199193345575,
+    "constant": 0.42201457767152617,
+    "direct_cost": 274.1607666015625,
+    "trajectory_continuous": 0.0586593365655201,
+    "trajectory_binary": 0.11355802838754762,
+    "action_continuous": -0.08102820617480001,
+    "action_binary": -0.10973442626547136,
+    "terminal_continuous": 0.1556574941807925,
+    "terminal_binary": 0.25320759880236887,
+    "training_queries": 36
+  },
+  {
+    "q": 1,
+    "episode": 136,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.056485408385634255,
+        0.2561480185902606
+      ],
+      [
+        0.16199366061675516,
+        0.20451764693406616
+      ]
+    ],
+    "task": "cube",
+    "batch": "support-holdout",
+    "group": 136,
+    "blind": 0.34738061994618175,
+    "constant": 0.42201457767152617,
+    "direct_cost": 422.12701416015625,
+    "trajectory_continuous": 0.03600276602625012,
+    "trajectory_binary": 0.05748827398779857,
+    "action_continuous": 0.01687200629709722,
+    "action_binary": -0.051644991525066464,
+    "terminal_continuous": 0.15619911691328411,
+    "terminal_binary": 0.22834443075693917,
+    "training_queries": 36
+  },
+  {
+    "q": 2,
+    "episode": 143,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.20525531536271657,
+        0.15885391847364655
+      ],
+      [
+        0.10446663926462935,
+        0.12988760264624583
+      ]
+    ],
+    "task": "cube",
+    "batch": "support-holdout",
+    "group": 143,
+    "blind": 0.49111431600173394,
+    "constant": 0.42201457767152617,
+    "direct_cost": 11.860994338989258,
+    "trajectory_continuous": -0.03421292152883507,
+    "trajectory_binary": -0.04262649669272863,
+    "action_continuous": 0.1339790802148414,
+    "action_binary": 0.1888866125222481,
+    "terminal_continuous": 0.0008317059737774905,
+    "terminal_binary": 0.029424672828683777,
+    "training_queries": 36
+  },
+  {
+    "q": 3,
+    "episode": 197,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.3778031676331701,
+        0.35828261942821577
+      ],
+      [
+        0.516304238680587,
+        0.2980550996660571
+      ]
+    ],
+    "task": "cube",
+    "batch": "support-holdout",
+    "group": 197,
+    "blind": 0.4657374326051886,
+    "constant": 0.42201457767152617,
+    "direct_cost": 39.463409423828125,
+    "trajectory_continuous": 0.024513501807986022,
+    "trajectory_binary": 0.014627610132709109,
+    "action_continuous": 0.14422810940174824,
+    "action_binary": 0.13360014756218508,
+    "terminal_continuous": 0.055905726062584225,
+    "terminal_binary": 0.10107670806010381,
+    "training_queries": 36
+  },
+  {
+    "q": 4,
+    "episode": 66,
+    "fail": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.29145501002377505,
+        2.0764294952010394
+      ],
+      [
+        0.16889130175426764,
+        0.11227024614105717
+      ]
+    ],
+    "task": "cube",
+    "batch": "support-holdout",
+    "group": 66,
+    "blind": 0.4042985323166163,
+    "constant": 0.42201457767152617,
+    "direct_cost": 86.7287368774414,
+    "trajectory_continuous": 0.0165721197064316,
+    "trajectory_binary": 0.023001191127553798,
+    "action_continuous": 0.05230926041079042,
+    "action_binary": 0.08472974485207806,
+    "terminal_continuous": 0.11914038995987274,
+    "terminal_binary": 0.19085006884856787,
+    "training_queries": 36
+  },
+  {
+    "q": 5,
+    "episode": 158,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.3182948279405525,
+        0.415017010118691
+      ],
+      [
+        0.5989016553909557,
+        0.5685135065003408
+      ]
+    ],
+    "task": "cube",
+    "batch": "support-holdout",
+    "group": 158,
+    "blind": 0.3756395337991723,
+    "constant": 0.42201457767152617,
+    "direct_cost": 53.86527633666992,
+    "trajectory_continuous": 0.03150864887242476,
+    "trajectory_binary": 0.04998206923723693,
+    "action_continuous": -0.027763335714581266,
+    "action_binary": -0.10648794718198969,
+    "terminal_continuous": 0.0938002026238575,
+    "terminal_binary": 0.1587227599207426,
+    "training_queries": 36
+  },
+  {
+    "q": 6,
+    "episode": 194,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.5181134424965456,
+        0.4029145618634379
+      ],
+      [
+        0.24917248676276194,
+        0.5701493462347271
+      ]
+    ],
+    "task": "cube",
+    "batch": "support-holdout",
+    "group": 194,
+    "blind": 0.4296980750533208,
+    "constant": 0.42201457767152617,
+    "direct_cost": 93.32682037353516,
+    "trajectory_continuous": 0.009294425994768336,
+    "trajectory_binary": 0.014258957304778932,
+    "action_continuous": 0.0711354188325603,
+    "action_binary": 0.10468619177934227,
+    "terminal_continuous": 0.09838218774018676,
+    "terminal_binary": 0.1688875624362179,
+    "training_queries": 36
+  },
+  {
+    "q": 7,
+    "episode": 48,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "task": "cube",
+    "batch": "support-holdout",
+    "group": 48,
+    "blind": 0.4358685649284548,
+    "constant": 0.42201457767152617,
+    "direct_cost": 7.917004585266113,
+    "trajectory_continuous": 0.005877434729410994,
+    "trajectory_binary": 0.0028363256449233576,
+    "action_continuous": -0.009865222619951056,
+    "action_binary": 0.004569149878680856,
+    "terminal_continuous": 0.02384667075419638,
+    "terminal_binary": 0.03396763755580891,
+    "training_queries": 36
+  },
+  {
+    "q": 8,
+    "episode": 188,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.0063241223584763525,
+        0.036957628307933685
+      ],
+      [
+        0.0,
+        0.15892839079213436
+      ]
+    ],
+    "task": "cube",
+    "batch": "support-holdout",
+    "group": 188,
+    "blind": 0.42507929264226224,
+    "constant": 0.42201457767152617,
+    "direct_cost": 211.25552368164062,
+    "trajectory_continuous": 0.06468978510794639,
+    "trajectory_binary": 0.09778909206291335,
+    "action_continuous": 0.08012990096592808,
+    "action_binary": 0.07535674034215299,
+    "terminal_continuous": 0.10942431115946272,
+    "terminal_binary": 0.18267934641749498,
+    "training_queries": 36
+  },
+  {
+    "q": 9,
+    "episode": 47,
+    "fail": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "error": [
+      [
+        2.0215972168394596,
+        0.1416770435446366
+      ],
+      [
+        0.6652357296495255,
+        2.01978627160608
+      ]
+    ],
+    "task": "cube",
+    "batch": "support-holdout",
+    "group": 47,
+    "blind": 0.4338488846650256,
+    "constant": 0.42201457767152617,
+    "direct_cost": 53.72003173828125,
+    "trajectory_continuous": 0.006661268131257779,
+    "trajectory_binary": 0.009119041761018146,
+    "action_continuous": 0.004120964552874857,
+    "action_binary": 0.005238440377014237,
+    "terminal_continuous": 0.09309736786225165,
+    "terminal_binary": 0.15212511491769612,
+    "training_queries": 36
+  },
+  {
+    "q": 10,
+    "episode": 250,
+    "fail": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.8436935683693417,
+        0.23173124540359258
+      ],
+      [
+        0.4316992714101394,
+        0.1427040372413266
+      ]
+    ],
+    "task": "cube",
+    "batch": "support-holdout",
+    "group": 250,
+    "blind": 0.3854069298339426,
+    "constant": 0.42201457767152617,
+    "direct_cost": 56.34727096557617,
+    "trajectory_continuous": -0.018019111267952883,
+    "trajectory_binary": -0.010674448219906502,
+    "action_continuous": 0.022205773502733287,
+    "action_binary": 0.07121440771588491,
+    "terminal_continuous": 0.0796194190310425,
+    "terminal_binary": 0.13601725216595711,
+    "training_queries": 36
+  },
+  {
+    "q": 11,
+    "episode": 58,
+    "fail": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.9410502589207219,
+        0.8922334431497555
+      ],
+      [
+        0.8841021048928781,
+        0.36118160549341616
+      ]
+    ],
+    "task": "cube",
+    "batch": "support-holdout",
+    "group": 58,
+    "blind": 0.5664621908908614,
+    "constant": 0.42201457767152617,
+    "direct_cost": 12.049041748046875,
+    "trajectory_continuous": 0.008626797772649195,
+    "trajectory_binary": 0.011541178897167896,
+    "action_continuous": 0.006494697905157917,
+    "action_binary": 0.00425693096411096,
+    "terminal_continuous": 0.026428326364326318,
+    "terminal_binary": 0.04433220823603033,
+    "training_queries": 36
+  },
+  {
+    "q": 12,
+    "episode": 139,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.07836557271560633,
+        0.09691069742893907
+      ],
+      [
+        0.47508069143499626,
+        0.08214191495132314
+      ]
+    ],
+    "task": "cube",
+    "batch": "support-holdout",
+    "group": 139,
+    "blind": 0.38107610984268453,
+    "constant": 0.42201457767152617,
+    "direct_cost": 281.9609375,
+    "trajectory_continuous": 0.07766723407985553,
+    "trajectory_binary": 0.12950429564532986,
+    "action_continuous": 0.09624191576127845,
+    "action_binary": 0.09067765843842752,
+    "terminal_continuous": 0.14017478247596238,
+    "terminal_binary": 0.2448147533681189,
+    "training_queries": 36
+  },
+  {
+    "q": 13,
+    "episode": 171,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "task": "cube",
+    "batch": "support-holdout",
+    "group": 171,
+    "blind": 0.4346951363608952,
+    "constant": 0.42201457767152617,
+    "direct_cost": 388.05780029296875,
+    "trajectory_continuous": 0.08088511290840426,
+    "trajectory_binary": 0.1316864379460122,
+    "action_continuous": -0.06449850328164254,
+    "action_binary": -0.07545205786176062,
+    "terminal_continuous": 0.13159543880876687,
+    "terminal_binary": 0.2269846359675131,
+    "training_queries": 36
+  },
+  {
+    "q": 14,
+    "episode": 49,
+    "fail": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.6505598423705975,
+        0.8329545199441621
+      ],
+      [
+        0.5071434856744331,
+        0.6784834814110643
+      ]
+    ],
+    "task": "cube",
+    "batch": "support-holdout",
+    "group": 49,
+    "blind": 0.40899242861459945,
+    "constant": 0.42201457767152617,
+    "direct_cost": 149.63674926757812,
+    "trajectory_continuous": 0.01980011367107656,
+    "trajectory_binary": 0.043127373853161816,
+    "action_continuous": 0.1171250831811348,
+    "action_binary": 0.09946625255424141,
+    "terminal_continuous": 0.12114853448550275,
+    "terminal_binary": 0.21136555699920553,
+    "training_queries": 36
+  },
+  {
+    "q": 15,
+    "episode": 30,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.0,
+        0.6328779195242311
+      ],
+      [
+        0.0,
+        0.3557010026109722
+      ]
+    ],
+    "task": "cube",
+    "batch": "support-holdout",
+    "group": 30,
+    "blind": 0.3681371446151744,
+    "constant": 0.42201457767152617,
+    "direct_cost": 63.32988357543945,
+    "trajectory_continuous": 0.012156398566949913,
+    "trajectory_binary": 0.020138110229205516,
+    "action_continuous": -0.13976197595824805,
+    "action_binary": -0.12337803910987603,
+    "terminal_continuous": 0.09008473660205266,
+    "terminal_binary": 0.15378088301366089,
+    "training_queries": 36
+  },
+  {
+    "q": 16,
+    "episode": 224,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.42467820292517183,
+        0.1408876850410592
+      ],
+      [
+        0.12452674978650416,
+        0.27830147515477616
+      ]
+    ],
+    "task": "cube",
+    "batch": "support-holdout",
+    "group": 224,
+    "blind": 0.41526667776387105,
+    "constant": 0.42201457767152617,
+    "direct_cost": 60.73008346557617,
+    "trajectory_continuous": -0.013127831085403972,
+    "trajectory_binary": -0.017638723147561864,
+    "action_continuous": 0.02226090263022212,
+    "action_binary": 0.04259473633415514,
+    "terminal_continuous": 0.08673520146387352,
+    "terminal_binary": 0.15789912344703516,
+    "training_queries": 36
+  },
+  {
+    "q": 18,
+    "episode": 52,
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.6851178263230588,
+        0.20356655949998442
+      ],
+      [
+        0.20248264511475944,
+        0.36534497006381983
+      ]
+    ],
+    "task": "cube",
+    "batch": "support-holdout",
+    "group": 52,
+    "blind": 0.42559009358479727,
+    "constant": 0.42201457767152617,
+    "direct_cost": 36.32354736328125,
+    "trajectory_continuous": 0.00875227929995838,
+    "trajectory_binary": 0.01810072771193989,
+    "action_continuous": -0.005571477324340247,
+    "action_binary": -0.0023816188303779286,
+    "terminal_continuous": 0.060953972464908114,
+    "terminal_binary": 0.10253379378231739,
+    "training_queries": 36
+  },
+  {
+    "q": 19,
+    "episode": 161,
+    "fail": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "error": [
+      [
+        0.2800673413833093,
+        0.9768157088224338
+      ],
+      [
+        0.2757726688003378,
+        0.22771620980405152
+      ]
+    ],
+    "task": "cube",
+    "batch": "support-holdout",
+    "group": 161,
+    "blind": 0.3853601756471754,
+    "constant": 0.42201457767152617,
+    "direct_cost": 370.973388671875,
+    "trajectory_continuous": 0.09195847238276819,
+    "trajectory_binary": 0.15128953605348247,
+    "action_continuous": -0.1243422020772074,
+    "action_binary": -0.15559112573397568,
+    "terminal_continuous": 0.14771806221737394,
+    "terminal_binary": 0.2507252616183093,
+    "training_queries": 36
+  },
+  {
+    "q": 0,
+    "episode": 699,
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "task": "cube",
+    "batch": "timing",
+    "group": 699,
+    "blind": 0.3941572218967064,
+    "constant": 0.4011030659980679,
+    "direct_cost": -15.541114807128906,
+    "trajectory_continuous": 0.015500939346587524,
+    "trajectory_binary": 0.049053526773513115,
+    "action_continuous": -0.07515157052780347,
+    "action_binary": -0.044638570757227346,
+    "terminal_continuous": 0.009573684423467376,
+    "terminal_binary": 0.0008288085963225542,
+    "training_queries": 55
+  },
+  {
+    "q": 1,
+    "episode": 533,
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "task": "cube",
+    "batch": "timing",
+    "group": 533,
+    "blind": 0.44247230554041483,
+    "constant": 0.4011030659980679,
+    "direct_cost": -1.133613109588623,
+    "trajectory_continuous": 0.05003015251990277,
+    "trajectory_binary": 0.08628317259540663,
+    "action_continuous": -0.005973515728499116,
+    "action_binary": 0.027372902622841963,
+    "terminal_continuous": 0.002995773941936794,
+    "terminal_binary": 0.0035187406777631458,
+    "training_queries": 55
+  },
+  {
+    "q": 2,
+    "episode": 697,
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "task": "cube",
+    "batch": "timing",
+    "group": 697,
+    "blind": 0.3856639954282417,
+    "constant": 0.4011030659980679,
+    "direct_cost": -0.39844703674316406,
+    "trajectory_continuous": 0.00858709834429255,
+    "trajectory_binary": 0.004812982533080001,
+    "action_continuous": -0.055738277122214054,
+    "action_binary": -0.07203509081870071,
+    "terminal_continuous": -0.0003883695470197653,
+    "terminal_binary": -0.0022015845470254383,
+    "training_queries": 55
+  },
+  {
+    "q": 3,
+    "episode": 564,
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "task": "cube",
+    "batch": "timing",
+    "group": 564,
+    "blind": 0.426055838311583,
+    "constant": 0.4011030659980679,
+    "direct_cost": -1.9224226474761963,
+    "trajectory_continuous": 0.009922963639095209,
+    "trajectory_binary": 0.010454869264196014,
+    "action_continuous": -0.020095240634482942,
+    "action_binary": 0.04846691799036306,
+    "terminal_continuous": -0.003324888828772234,
+    "terminal_binary": -0.0047835062533760535,
+    "training_queries": 55
+  },
+  {
+    "q": 4,
+    "episode": 709,
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ],
+    "task": "cube",
+    "batch": "timing",
+    "group": 709,
+    "blind": 0.4102791633842928,
+    "constant": 0.4011030659980679,
+    "direct_cost": -10.719022750854492,
+    "trajectory_continuous": -0.0015685415230271514,
+    "trajectory_binary": -0.01776093189100797,
+    "action_continuous": 0.027048948504001104,
+    "action_binary": 0.025204567077813544,
+    "terminal_continuous": 0.002713280063189458,
+    "terminal_binary": 0.00030003734906117565,
+    "training_queries": 55
+  },
+  {
+    "q": 5,
+    "episode": 679,
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ],
+    "task": "cube",
+    "batch": "timing",
+    "group": 679,
+    "blind": 0.39231740533004233,
+    "constant": 0.4011030659980679,
+    "direct_cost": -17.128868103027344,
+    "trajectory_continuous": 0.0015737435359126292,
+    "trajectory_binary": -0.0053283172320148925,
+    "action_continuous": 0.11354799554988602,
+    "action_binary": 0.1252106686732833,
+    "terminal_continuous": -0.014001506655687085,
+    "terminal_binary": -0.02882687132685993,
+    "training_queries": 55
+  },
+  {
+    "q": 6,
+    "episode": 574,
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ],
+    "task": "cube",
+    "batch": "timing",
+    "group": 574,
+    "blind": 0.3880071085517879,
+    "constant": 0.4011030659980679,
+    "direct_cost": -11.238652229309082,
+    "trajectory_continuous": 0.0029551460250373234,
+    "trajectory_binary": 0.03045025053512632,
+    "action_continuous": 0.03976268940230317,
+    "action_binary": 0.046632859845370335,
+    "terminal_continuous": -0.006437187334489219,
+    "terminal_binary": -0.011984952950184818,
+    "training_queries": 55
+  },
+  {
+    "q": 7,
+    "episode": 651,
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ],
+    "task": "cube",
+    "batch": "timing",
+    "group": 651,
+    "blind": 0.3883165680105744,
+    "constant": 0.4011030659980679,
+    "direct_cost": -1.0429325103759766,
+    "trajectory_continuous": 0.01871448410824219,
+    "trajectory_binary": 0.03037603804568911,
+    "action_continuous": 0.007967867617651092,
+    "action_binary": 0.05658522267449394,
+    "terminal_continuous": -0.004794383304001253,
+    "terminal_binary": -0.004855619161171288,
+    "training_queries": 55
+  },
+  {
+    "q": 8,
+    "episode": 701,
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "task": "cube",
+    "batch": "timing",
+    "group": 701,
+    "blind": 0.400965040779574,
+    "constant": 0.4011030659980679,
+    "direct_cost": 0.903489351272583,
+    "trajectory_continuous": 0.004120790334949562,
+    "trajectory_binary": 0.005447343200470968,
+    "action_continuous": -0.0026430976918947763,
+    "action_binary": 0.005180352783586141,
+    "terminal_continuous": 0.0023363118336128135,
+    "terminal_binary": 0.003600611504926987,
+    "training_queries": 55
+  },
+  {
+    "q": 9,
+    "episode": 537,
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ],
+    "task": "cube",
+    "batch": "timing",
+    "group": 537,
+    "blind": 0.380742567827451,
+    "constant": 0.4011030659980679,
+    "direct_cost": -13.710693359375,
+    "trajectory_continuous": 0.0009232652521781303,
+    "trajectory_binary": -0.011647498362440665,
+    "action_continuous": 0.060283817629981,
+    "action_binary": 0.09947022376984671,
+    "terminal_continuous": -0.0005032277714486709,
+    "terminal_binary": -0.015757124496565515,
+    "training_queries": 55
+  },
+  {
+    "q": 10,
+    "episode": 672,
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ],
+    "task": "cube",
+    "batch": "timing",
+    "group": 672,
+    "blind": 0.46106030693183,
+    "constant": 0.4011030659980679,
+    "direct_cost": -12.38090705871582,
+    "trajectory_continuous": 0.04158167205876869,
+    "trajectory_binary": 0.02936188734890659,
+    "action_continuous": 0.010729145248681404,
+    "action_binary": 0.0023102427545629153,
+    "terminal_continuous": -0.0094619427650373,
+    "terminal_binary": -0.01889351311352143,
+    "training_queries": 55
+  },
+  {
+    "q": 11,
+    "episode": 653,
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "task": "cube",
+    "batch": "timing",
+    "group": 653,
+    "blind": 0.4497624468167395,
+    "constant": 0.4011030659980679,
+    "direct_cost": -9.406639099121094,
+    "trajectory_continuous": 0.01988446988700176,
+    "trajectory_binary": 0.018878782737984445,
+    "action_continuous": 0.003679533278409347,
+    "action_binary": 0.006144394168791403,
+    "terminal_continuous": 0.004867810755032604,
+    "terminal_binary": -0.006116012505044589,
+    "training_queries": 55
+  },
+  {
+    "q": 12,
+    "episode": 633,
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ],
+    "task": "cube",
+    "batch": "timing",
+    "group": 633,
+    "blind": 0.44046612584184525,
+    "constant": 0.4011030659980679,
+    "direct_cost": 6.363209247589111,
+    "trajectory_continuous": -0.0031458850504291766,
+    "trajectory_binary": 0.011276860084060243,
+    "action_continuous": -0.01335011653923891,
+    "action_binary": 0.035274643783549796,
+    "terminal_continuous": 0.003496648344733962,
+    "terminal_binary": 0.007096014641818057,
+    "training_queries": 55
+  },
+  {
+    "q": 13,
+    "episode": 525,
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ],
+    "task": "cube",
+    "batch": "timing",
+    "group": 525,
+    "blind": 0.5123375351865651,
+    "constant": 0.4011030659980679,
+    "direct_cost": -18.43372344970703,
+    "trajectory_continuous": 0.014252275711840994,
+    "trajectory_binary": 0.020923737876162796,
+    "action_continuous": -0.002909932139404025,
+    "action_binary": 0.006654647098794606,
+    "terminal_continuous": -0.0010023058033408856,
+    "terminal_binary": -0.013532385074127597,
+    "training_queries": 55
+  },
+  {
+    "q": 14,
+    "episode": 723,
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "task": "cube",
+    "batch": "timing",
+    "group": 723,
+    "blind": 0.41302121954061416,
+    "constant": 0.4011030659980679,
+    "direct_cost": -15.238844871520996,
+    "trajectory_continuous": -0.0003616555181448641,
+    "trajectory_binary": 0.014171424105208753,
+    "action_continuous": 0.006601568190562047,
+    "action_binary": 0.02227173754697862,
+    "terminal_continuous": -0.005275866161678153,
+    "terminal_binary": -0.01946336611701165,
+    "training_queries": 55
+  },
+  {
+    "q": 15,
+    "episode": 656,
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "task": "cube",
+    "batch": "timing",
+    "group": 656,
+    "blind": 0.5035639891788111,
+    "constant": 0.4011030659980679,
+    "direct_cost": 0.2104196548461914,
+    "trajectory_continuous": 0.010657825989608257,
+    "trajectory_binary": 0.023253726733085088,
+    "action_continuous": 0.053049860595889745,
+    "action_binary": 0.11144663187477605,
+    "terminal_continuous": 0.0004723226545905626,
+    "terminal_binary": 0.001594551693750136,
+    "training_queries": 55
+  },
+  {
+    "q": 0,
+    "episode": 961,
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "task": "cube",
+    "batch": "replication",
+    "group": 961,
+    "blind": 0.3965791109898909,
+    "constant": 0.4011030659980679,
+    "direct_cost": -1.7982463836669922,
+    "trajectory_continuous": 0.00261369913858098,
+    "trajectory_binary": 0.0008443337430583113,
+    "action_continuous": -0.013176612012445174,
+    "action_binary": 3.904236103605329e-05,
+    "terminal_continuous": 0.0002290780583902173,
+    "terminal_binary": -0.0016726511560011684,
+    "training_queries": 55
+  },
+  {
+    "q": 1,
+    "episode": 776,
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "task": "cube",
+    "batch": "replication",
+    "group": 776,
+    "blind": 0.3570071725627414,
+    "constant": 0.4011030659980679,
+    "direct_cost": -4.221975803375244,
+    "trajectory_continuous": 0.007298881734199482,
+    "trajectory_binary": 0.014074047296728908,
+    "action_continuous": 0.031458550400339645,
+    "action_binary": 0.029995781800462674,
+    "terminal_continuous": -0.0062914782718054155,
+    "terminal_binary": -0.007039456165194338,
+    "training_queries": 55
+  },
+  {
+    "q": 2,
+    "episode": 929,
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "task": "cube",
+    "batch": "replication",
+    "group": 929,
+    "blind": 0.3887700721859882,
+    "constant": 0.4011030659980679,
+    "direct_cost": 4.4878339767456055,
+    "trajectory_continuous": 0.030198645068329377,
+    "trajectory_binary": 0.02950177567853548,
+    "action_continuous": 0.00731227235040717,
+    "action_binary": 0.013276184071496545,
+    "terminal_continuous": 0.0023360430902099275,
+    "terminal_binary": 0.006666569678860372,
+    "training_queries": 55
+  },
+  {
+    "q": 3,
+    "episode": 810,
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "task": "cube",
+    "batch": "replication",
+    "group": 810,
+    "blind": 0.4626949187806797,
+    "constant": 0.4011030659980679,
+    "direct_cost": -13.556038856506348,
+    "trajectory_continuous": 0.04048987992092473,
+    "trajectory_binary": 0.04118438209216093,
+    "action_continuous": -0.007581521676980751,
+    "action_binary": -0.011412137541614756,
+    "terminal_continuous": -0.011175572860740673,
+    "terminal_binary": -0.022079306008005197,
+    "training_queries": 55
+  },
+  {
+    "q": 4,
+    "episode": 975,
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "task": "cube",
+    "batch": "replication",
+    "group": 975,
+    "blind": 0.30349946680768064,
+    "constant": 0.4011030659980679,
+    "direct_cost": 5.0402984619140625,
+    "trajectory_continuous": 0.015163106856486273,
+    "trajectory_binary": 0.0253121584913714,
+    "action_continuous": -0.07850172891526669,
+    "action_binary": -0.05076411022980746,
+    "terminal_continuous": 0.008503096862843876,
+    "terminal_binary": 0.008707114035566914,
+    "training_queries": 55
+  },
+  {
+    "q": 5,
+    "episode": 924,
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "task": "cube",
+    "batch": "replication",
+    "group": 924,
+    "blind": 0.3737902427295825,
+    "constant": 0.4011030659980679,
+    "direct_cost": 15.112667083740234,
+    "trajectory_continuous": 0.0022840849707638352,
+    "trajectory_binary": 0.009893116482329562,
+    "action_continuous": 0.014038537078054282,
+    "action_binary": 0.026352204827992748,
+    "terminal_continuous": 0.004557747939604851,
+    "terminal_binary": 0.011495604197389597,
+    "training_queries": 55
+  },
+  {
+    "q": 6,
+    "episode": 950,
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "task": "cube",
+    "batch": "replication",
+    "group": 950,
+    "blind": 0.33719385655772277,
+    "constant": 0.4011030659980679,
+    "direct_cost": -5.064540863037109,
+    "trajectory_continuous": -0.008725569627999414,
+    "trajectory_binary": 0.02490153608722688,
+    "action_continuous": -0.007017161739474839,
+    "action_binary": 0.001164003475900228,
+    "terminal_continuous": -0.011141826205734217,
+    "terminal_binary": -0.006713231497813708,
+    "training_queries": 55
+  },
+  {
+    "q": 7,
+    "episode": 902,
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ],
+    "task": "cube",
+    "batch": "replication",
+    "group": 902,
+    "blind": 0.4063443200108463,
+    "constant": 0.4011030659980679,
+    "direct_cost": -1.7297940254211426,
+    "trajectory_continuous": 0.003417739911999619,
+    "trajectory_binary": 0.03084181350467646,
+    "action_continuous": 0.025002738278152956,
+    "action_binary": 0.07924702520406691,
+    "terminal_continuous": -0.006235806076251162,
+    "terminal_binary": -0.008838398952092243,
+    "training_queries": 55
+  },
+  {
+    "q": 8,
+    "episode": 939,
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ],
+    "task": "cube",
+    "batch": "replication",
+    "group": 939,
+    "blind": 0.4091185404801314,
+    "constant": 0.4011030659980679,
+    "direct_cost": -18.200626373291016,
+    "trajectory_continuous": 0.027051958954487067,
+    "trajectory_binary": 0.028321558755536484,
+    "action_continuous": -0.00859331689808903,
+    "action_binary": -0.012564101833248485,
+    "terminal_continuous": -0.03445599585117659,
+    "terminal_binary": -0.0381829392789332,
+    "training_queries": 55
+  },
+  {
+    "q": 9,
+    "episode": 817,
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "task": "cube",
+    "batch": "replication",
+    "group": 817,
+    "blind": 0.40368498626799065,
+    "constant": 0.4011030659980679,
+    "direct_cost": 12.59667682647705,
+    "trajectory_continuous": 0.0063188268437929015,
+    "trajectory_binary": 0.012370051749925214,
+    "action_continuous": 0.012577847493899997,
+    "action_binary": 0.009440708242505312,
+    "terminal_continuous": 0.013367230510018093,
+    "terminal_binary": 0.02283750958855446,
+    "training_queries": 55
+  },
+  {
+    "q": 10,
+    "episode": 913,
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "task": "cube",
+    "batch": "replication",
+    "group": 913,
+    "blind": 0.4762547314163363,
+    "constant": 0.4011030659980679,
+    "direct_cost": -17.147258758544922,
+    "trajectory_continuous": 0.019031712714370135,
+    "trajectory_binary": 0.04125229814378122,
+    "action_continuous": -0.0411865294521815,
+    "action_binary": -0.028088456048677688,
+    "terminal_continuous": -0.01552694420577883,
+    "terminal_binary": -0.02191259573462779,
+    "training_queries": 55
+  },
+  {
+    "q": 11,
+    "episode": 957,
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "task": "cube",
+    "batch": "replication",
+    "group": 957,
+    "blind": 0.3969469753270868,
+    "constant": 0.4011030659980679,
+    "direct_cost": -0.39445316791534424,
+    "trajectory_continuous": 0.0013707484548186888,
+    "trajectory_binary": 0.0031710260472515373,
+    "action_continuous": -0.08426203973455429,
+    "action_binary": -0.1335361067640001,
+    "terminal_continuous": -0.0020614250346365727,
+    "terminal_binary": -0.001750389583396898,
+    "training_queries": 55
+  },
+  {
+    "q": 12,
+    "episode": 960,
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "task": "cube",
+    "batch": "replication",
+    "group": 960,
+    "blind": 0.3568514006686827,
+    "constant": 0.4011030659980679,
+    "direct_cost": 0.9906761646270752,
+    "trajectory_continuous": 0.007088997249802368,
+    "trajectory_binary": 0.014542015971042247,
+    "action_continuous": -0.02952682410819988,
+    "action_binary": -0.024928311506028634,
+    "terminal_continuous": 0.0014766476654258362,
+    "terminal_binary": 0.0008194886078035606,
+    "training_queries": 55
+  },
+  {
+    "q": 13,
+    "episode": 934,
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ],
+    "task": "cube",
+    "batch": "replication",
+    "group": 934,
+    "blind": 0.39343585885818144,
+    "constant": 0.4011030659980679,
+    "direct_cost": -0.041213035583496094,
+    "trajectory_continuous": 0.02295169874357812,
+    "trajectory_binary": 0.033933626633943524,
+    "action_continuous": -0.003541074956159362,
+    "action_binary": 0.018592880327426033,
+    "terminal_continuous": 0.002311300631547205,
+    "terminal_binary": 0.0013425124305878973,
+    "training_queries": 55
+  },
+  {
+    "q": 14,
+    "episode": 845,
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "task": "cube",
+    "batch": "replication",
+    "group": 845,
+    "blind": 0.33315112584047935,
+    "constant": 0.4011030659980679,
+    "direct_cost": 1.577413558959961,
+    "trajectory_continuous": 0.0030041869607439786,
+    "trajectory_binary": 0.0002805896396428066,
+    "action_continuous": 0.02329756315077814,
+    "action_binary": 0.0012470729497455865,
+    "terminal_continuous": 0.0036549664382955122,
+    "terminal_binary": 0.005846212101159627,
+    "training_queries": 55
+  },
+  {
+    "q": 15,
+    "episode": 985,
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "task": "cube",
+    "batch": "replication",
+    "group": 985,
+    "blind": 0.34811225760571696,
+    "constant": 0.4011030659980679,
+    "direct_cost": -1.2009472846984863,
+    "trajectory_continuous": 0.009697119744568371,
+    "trajectory_binary": 0.018097513291279375,
+    "action_continuous": 0.04027426048822985,
+    "action_binary": 0.07826197589996353,
+    "terminal_continuous": -0.002278190390446453,
+    "terminal_binary": -0.00391207819386335,
+    "training_queries": 55
+  }
+]

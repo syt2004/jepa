@@ -1,0 +1,152 @@
+{
+  "discovery": {
+    "tasks": {
+      "tworooms": {
+        "eligible": 16,
+        "discordant": 8,
+        "failures": 8,
+        "action_correct": 5,
+        "action_ties": 0,
+        "endpoint_auc": 0.5729166666666666,
+        "oracle_ceiling": 0.8333333333333334
+      },
+      "reacher": {
+        "eligible": 4,
+        "discordant": 1,
+        "failures": 7,
+        "action_correct": 0,
+        "action_ties": 0,
+        "endpoint_auc": 0.35714285714285715,
+        "oracle_ceiling": 0.9285714285714286
+      },
+      "pusht": {
+        "eligible": 16,
+        "discordant": 4,
+        "failures": 8,
+        "action_correct": 2,
+        "action_ties": 0,
+        "endpoint_auc": 0.7291666666666666,
+        "oracle_ceiling": 0.9583333333333334
+      },
+      "cube": {
+        "eligible": 16,
+        "discordant": 8,
+        "failures": 8,
+        "action_correct": 5,
+        "action_ties": 0,
+        "endpoint_auc": 0.6354166666666666,
+        "oracle_ceiling": 0.8333333333333334
+      }
+    },
+    "total": {
+      "eligible": 52,
+      "discordant": 21,
+      "failures": 31,
+      "action_correct": 12,
+      "action_ties": 0,
+      "pooled_oracle_ceiling": 0.9025629695095007,
+      "endpoint_macro": 0.5736607142857142,
+      "auc_tasks": 4
+    }
+  },
+  "replication": {
+    "tasks": {
+      "tworooms": {
+        "eligible": 16,
+        "discordant": 1,
+        "failures": 1,
+        "action_correct": 0,
+        "action_ties": 0,
+        "endpoint_auc": 0.4032258064516129,
+        "oracle_ceiling": 0.9838709677419355
+      },
+      "reacher": {
+        "eligible": 5,
+        "discordant": 2,
+        "failures": 8,
+        "action_correct": 2,
+        "action_ties": 0,
+        "endpoint_auc": 0.75,
+        "oracle_ceiling": 0.875
+      },
+      "pusht": {
+        "eligible": 16,
+        "discordant": 2,
+        "failures": 4,
+        "action_correct": 1,
+        "action_ties": 0,
+        "endpoint_auc": 0.6607142857142857,
+        "oracle_ceiling": 0.9821428571428571
+      },
+      "cube": {
+        "eligible": 16,
+        "discordant": 1,
+        "failures": 1,
+        "action_correct": 1,
+        "action_ties": 0,
+        "endpoint_auc": 0.9838709677419355,
+        "oracle_ceiling": 0.9838709677419355
+      }
+    },
+    "total": {
+      "eligible": 53,
+      "discordant": 6,
+      "failures": 14,
+      "action_correct": 4,
+      "action_ties": 0,
+      "pooled_oracle_ceiling": 0.9860248447204969,
+      "endpoint_macro": 0.6994527649769585,
+      "auc_tasks": 4
+    }
+  },
+  "original_noise": {
+    "tasks": {
+      "tworooms": {
+        "eligible": 16,
+        "discordant": 2,
+        "failures": 2,
+        "action_correct": 0,
+        "action_ties": 0,
+        "endpoint_auc": 0.4,
+        "oracle_ceiling": 0.9666666666666667
+      },
+      "reacher": {
+        "eligible": 5,
+        "discordant": 3,
+        "failures": 7,
+        "action_correct": 2,
+        "action_ties": 0,
+        "endpoint_auc": 0.5,
+        "oracle_ceiling": 0.7857142857142857
+      },
+      "pusht": {
+        "eligible": 16,
+        "discordant": 5,
+        "failures": 7,
+        "action_correct": 2,
+        "action_ties": 0,
+        "endpoint_auc": 0.4257142857142857,
+        "oracle_ceiling": 0.9285714285714286
+      },
+      "cube": {
+        "eligible": 16,
+        "discordant": 3,
+        "failures": 3,
+        "action_correct": 2,
+        "action_ties": 0,
+        "endpoint_auc": 0.8793103448275862,
+        "oracle_ceiling": 0.9482758620689655
+      }
+    },
+    "total": {
+      "eligible": 53,
+      "discordant": 13,
+      "failures": 19,
+      "action_correct": 6,
+      "action_ties": 0,
+      "pooled_oracle_ceiling": 0.9488808227465215,
+      "endpoint_macro": 0.551256157635468,
+      "auc_tasks": 4
+    }
+  }
+}

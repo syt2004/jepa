@@ -1,0 +1,1044 @@
+{
+  "mean-edit": {
+    "counts": {
+      "tworooms": {
+        "runs": 96,
+        "end_fail": 16,
+        "first_fail": 12,
+        "recovered": 4,
+        "reverse": 0,
+        "different_flags": 0,
+        "outside": 88,
+        "outside_recovered": 3,
+        "outside_end_fail": 15,
+        "outside_first_fail": 12
+      },
+      "reacher": {
+        "runs": 64,
+        "end_fail": 49,
+        "first_fail": 38,
+        "recovered": 11,
+        "reverse": 0,
+        "different_flags": 2,
+        "outside": 64,
+        "outside_recovered": 11,
+        "outside_end_fail": 49,
+        "outside_first_fail": 38
+      },
+      "pusht": {
+        "runs": 64,
+        "end_fail": 19,
+        "first_fail": 17,
+        "recovered": 2,
+        "reverse": 0,
+        "different_flags": 0,
+        "outside": 64,
+        "outside_recovered": 2,
+        "outside_end_fail": 19,
+        "outside_first_fail": 17
+      },
+      "cube": {
+        "runs": 96,
+        "end_fail": 16,
+        "first_fail": 13,
+        "recovered": 3,
+        "reverse": 0,
+        "different_flags": 0,
+        "outside": 52,
+        "outside_recovered": 3,
+        "outside_end_fail": 16,
+        "outside_first_fail": 13
+      }
+    },
+    "first": {
+      "n": 80,
+      "failed": 80,
+      "runs": 320,
+      "discordant": [
+        13,
+        13
+      ],
+      "ever_split": 21,
+      "repeat_same": 4,
+      "repeat_opposite": 1,
+      "random": {
+        "point": 0.75,
+        "ci": [
+          0.68125,
+          0.815625
+        ]
+      },
+      "hindsight": {
+        "point": 0.08125,
+        "ci": [
+          0.053125,
+          0.1125
+        ]
+      },
+      "other_seed": {
+        "point": 0.01875,
+        "ci": [
+          -0.00625,
+          0.05
+        ]
+      },
+      "methods": {
+        "opportunity": {
+          "gain": {
+            "point": -0.0125,
+            "ci": [
+              -0.04375,
+              0.021875
+            ]
+          },
+          "success": {
+            "point": 0.7375,
+            "ci": [
+              0.66875,
+              0.80625
+            ]
+          },
+          "own_over_borrowed": {
+            "point": -0.01092391304347826,
+            "ci": [
+              -0.0487242345516802,
+              0.029272280565544286
+            ]
+          },
+          "chose_a": 37,
+          "tied": 0,
+          "correct": [
+            6.0,
+            5.0
+          ]
+        },
+        "terminal": {
+          "gain": {
+            "point": -0.00625,
+            "ci": [
+              -0.040625,
+              0.028125
+            ]
+          },
+          "success": {
+            "point": 0.74375,
+            "ci": [
+              0.66875,
+              0.8125
+            ]
+          },
+          "own_over_borrowed": {
+            "point": -0.005742753623188407,
+            "ci": [
+              -0.044448750524837474,
+              0.03333979969306056
+            ]
+          },
+          "chose_a": 34,
+          "tied": 0,
+          "correct": [
+            7.0,
+            5.0
+          ]
+        },
+        "margin": {
+          "gain": {
+            "point": -0.0125,
+            "ci": [
+              -0.046875,
+              0.021875
+            ]
+          },
+          "success": {
+            "point": 0.7375,
+            "ci": [
+              0.65625,
+              0.8125
+            ]
+          },
+          "own_over_borrowed": {
+            "point": -0.012019927536231883,
+            "ci": [
+              -0.049998573663655184,
+              0.02608413552027682
+            ]
+          },
+          "chose_a": 40,
+          "tied": 3,
+          "correct": [
+            5.0,
+            6.0
+          ]
+        },
+        "occupancy": {
+          "gain": {
+            "point": -0.00625,
+            "ci": [
+              -0.034375,
+              0.021875
+            ]
+          },
+          "success": {
+            "point": 0.74375,
+            "ci": [
+              0.671875,
+              0.8125
+            ]
+          },
+          "own_over_borrowed": {
+            "point": -0.00259963768115942,
+            "ci": [
+              -0.031506053502656756,
+              0.02725483619641226
+            ]
+          },
+          "chose_a": 28,
+          "tied": 32,
+          "correct": [
+            6.5,
+            5.5
+          ]
+        },
+        "prior": {
+          "gain": {
+            "point": -0.01875,
+            "ci": [
+              -0.05,
+              0.015625
+            ]
+          },
+          "success": {
+            "point": 0.73125,
+            "ci": [
+              0.65,
+              0.80625
+            ]
+          },
+          "own_over_borrowed": {
+            "point": -0.017427536231884054,
+            "ci": [
+              -0.0534114798245233,
+              0.022124605466996742
+            ]
+          },
+          "chose_a": 35,
+          "tied": 0,
+          "correct": [
+            6.0,
+            4.0
+          ]
+        }
+      },
+      "opportunity_minus": {
+        "terminal": {
+          "point": -0.00625,
+          "ci": [
+            -0.025,
+            0.0125
+          ]
+        },
+        "margin": {
+          "point": 0.0,
+          "ci": [
+            -0.03125,
+            0.03125
+          ]
+        },
+        "occupancy": {
+          "point": -0.00625,
+          "ci": [
+            -0.040625,
+            0.028125
+          ]
+        },
+        "prior": {
+          "point": 0.00625,
+          "ci": [
+            -0.03125,
+            0.0375
+          ]
+        }
+      }
+    },
+    "end": {
+      "n": 80,
+      "failed": 100,
+      "runs": 320,
+      "discordant": [
+        8,
+        12
+      ],
+      "ever_split": 17,
+      "repeat_same": 3,
+      "repeat_opposite": 0,
+      "random": {
+        "point": 0.6875,
+        "ci": [
+          0.615625,
+          0.75625
+        ]
+      },
+      "hindsight": {
+        "point": 0.0625,
+        "ci": [
+          0.0375,
+          0.090625
+        ]
+      },
+      "other_seed": {
+        "point": 0.01875,
+        "ci": [
+          0.0,
+          0.04375
+        ]
+      },
+      "methods": {
+        "opportunity": {
+          "gain": {
+            "point": -0.01875,
+            "ci": [
+              -0.05,
+              0.0125
+            ]
+          },
+          "success": {
+            "point": 0.66875,
+            "ci": [
+              0.5875,
+              0.74375
+            ]
+          },
+          "own_over_borrowed": {
+            "point": -0.021793478260869564,
+            "ci": [
+              -0.05232712370105104,
+              0.007802303674586269
+            ]
+          },
+          "chose_a": 37,
+          "tied": 0,
+          "correct": [
+            4.0,
+            3.0
+          ]
+        },
+        "terminal": {
+          "gain": {
+            "point": 0.0,
+            "ci": [
+              -0.03125,
+              0.03125
+            ]
+          },
+          "success": {
+            "point": 0.6875,
+            "ci": [
+              0.60625,
+              0.76875
+            ]
+          },
+          "own_over_borrowed": {
+            "point": -0.00342391304347826,
+            "ci": [
+              -0.03550715136312962,
+              0.030658967391304325
+            ]
+          },
+          "chose_a": 34,
+          "tied": 0,
+          "correct": [
+            5.0,
+            5.0
+          ]
+        },
+        "margin": {
+          "gain": {
+            "point": 0.00625,
+            "ci": [
+              -0.025,
+              0.03445312499999886
+            ]
+          },
+          "success": {
+            "point": 0.69375,
+            "ci": [
+              0.6125,
+              0.76875
+            ]
+          },
+          "own_over_borrowed": {
+            "point": 0.00666666666666667,
+            "ci": [
+              -0.0261699604743083,
+              0.03879686323640128
+            ]
+          },
+          "chose_a": 40,
+          "tied": 3,
+          "correct": [
+            5.0,
+            6.0
+          ]
+        },
+        "occupancy": {
+          "gain": {
+            "point": 0.00625,
+            "ci": [
+              -0.021875,
+              0.034375
+            ]
+          },
+          "success": {
+            "point": 0.69375,
+            "ci": [
+              0.61875,
+              0.765625
+            ]
+          },
+          "own_over_borrowed": {
+            "point": 0.004347826086956522,
+            "ci": [
+              -0.025292994715048485,
+              0.032670022233201534
+            ]
+          },
+          "chose_a": 28,
+          "tied": 32,
+          "correct": [
+            5.0,
+            6.0
+          ]
+        },
+        "prior": {
+          "gain": {
+            "point": -0.01875,
+            "ci": [
+              -0.05,
+              0.0125
+            ]
+          },
+          "success": {
+            "point": 0.66875,
+            "ci": [
+              0.5875,
+              0.74375
+            ]
+          },
+          "own_over_borrowed": {
+            "point": -0.02152173913043478,
+            "ci": [
+              -0.0541260175512893,
+              0.010305759457933364
+            ]
+          },
+          "chose_a": 35,
+          "tied": 0,
+          "correct": [
+            3.0,
+            4.0
+          ]
+        }
+      },
+      "opportunity_minus": {
+        "terminal": {
+          "point": -0.01875,
+          "ci": [
+            -0.05,
+            0.00625
+          ]
+        },
+        "margin": {
+          "point": -0.025,
+          "ci": [
+            -0.0625,
+            0.0125
+          ]
+        },
+        "occupancy": {
+          "point": -0.025,
+          "ci": [
+            -0.053125,
+            0.0
+          ]
+        },
+        "prior": {
+          "point": 0.0,
+          "ci": [
+            -0.03125,
+            0.03125
+          ]
+        }
+      }
+    }
+  },
+  "equal-source": {
+    "counts": {
+      "tworooms": {
+        "runs": 80,
+        "end_fail": 12,
+        "first_fail": 11,
+        "recovered": 1,
+        "reverse": 0,
+        "different_flags": 0,
+        "outside": 68,
+        "outside_recovered": 1,
+        "outside_end_fail": 12,
+        "outside_first_fail": 11
+      },
+      "reacher": {
+        "runs": 64,
+        "end_fail": 57,
+        "first_fail": 40,
+        "recovered": 17,
+        "reverse": 0,
+        "different_flags": 5,
+        "outside": 60,
+        "outside_recovered": 13,
+        "outside_end_fail": 53,
+        "outside_first_fail": 40
+      },
+      "pusht": {
+        "runs": 36,
+        "end_fail": 6,
+        "first_fail": 6,
+        "recovered": 0,
+        "reverse": 0,
+        "different_flags": 0,
+        "outside": 36,
+        "outside_recovered": 0,
+        "outside_end_fail": 6,
+        "outside_first_fail": 6
+      },
+      "cube": {
+        "runs": 80,
+        "end_fail": 3,
+        "first_fail": 2,
+        "recovered": 1,
+        "reverse": 0,
+        "different_flags": 0,
+        "outside": 44,
+        "outside_recovered": 0,
+        "outside_end_fail": 2,
+        "outside_first_fail": 2
+      }
+    },
+    "first": {
+      "n": 65,
+      "failed": 59,
+      "runs": 260,
+      "discordant": [
+        10,
+        9
+      ],
+      "ever_split": 16,
+      "repeat_same": 3,
+      "repeat_opposite": 0,
+      "random": {
+        "point": 0.7730769230769231,
+        "ci": [
+          0.7076923076923077,
+          0.8346153846153846
+        ]
+      },
+      "hindsight": {
+        "point": 0.07307692307692308,
+        "ci": [
+          0.04230769230769231,
+          0.10384615384615385
+        ]
+      },
+      "other_seed": {
+        "point": 0.023076923076923078,
+        "ci": [
+          0.0,
+          0.04634615384615105
+        ]
+      },
+      "methods": {
+        "opportunity": {
+          "gain": {
+            "point": 0.019230769230769232,
+            "ci": [
+              -0.019230769230769232,
+              0.057692307692307696
+            ]
+          },
+          "success": {
+            "point": 0.7923076923076923,
+            "ci": [
+              0.7230769230769231,
+              0.8615384615384616
+            ]
+          },
+          "own_over_borrowed": {
+            "point": 0.008609986504723346,
+            "ci": [
+              -0.026926320325701126,
+              0.04561480798778369
+            ]
+          },
+          "chose_a": 41,
+          "tied": 0,
+          "correct": [
+            6.0,
+            6.0
+          ]
+        },
+        "terminal": {
+          "gain": {
+            "point": 0.0038461538461538464,
+            "ci": [
+              -0.03076923076923077,
+              0.04230769230769231
+            ]
+          },
+          "success": {
+            "point": 0.7769230769230769,
+            "ci": [
+              0.7,
+              0.8461538461538461
+            ]
+          },
+          "own_over_borrowed": {
+            "point": 0.0009176788124156548,
+            "ci": [
+              -0.039710985608818423,
+              0.04130642608958873
+            ]
+          },
+          "chose_a": 35,
+          "tied": 0,
+          "correct": [
+            6.0,
+            4.0
+          ]
+        },
+        "margin": {
+          "gain": {
+            "point": 0.0038461538461538464,
+            "ci": [
+              -0.03461538461538462,
+              0.04230769230769231
+            ]
+          },
+          "success": {
+            "point": 0.7769230769230769,
+            "ci": [
+              0.7076923076923077,
+              0.8461538461538461
+            ]
+          },
+          "own_over_borrowed": {
+            "point": -0.00699055330634278,
+            "ci": [
+              -0.05097911743333273,
+              0.034378166381262336
+            ]
+          },
+          "chose_a": 36,
+          "tied": 4,
+          "correct": [
+            6.0,
+            4.0
+          ]
+        },
+        "occupancy": {
+          "gain": {
+            "point": 0.04230769230769231,
+            "ci": [
+              0.015384615384615385,
+              0.06923076923076923
+            ]
+          },
+          "success": {
+            "point": 0.8153846153846154,
+            "ci": [
+              0.75,
+              0.8807692307692307
+            ]
+          },
+          "own_over_borrowed": {
+            "point": 0.040877192982456144,
+            "ci": [
+              0.011853910795087266,
+              0.07182491366992139
+            ]
+          },
+          "chose_a": 18,
+          "tied": 29,
+          "correct": [
+            8.0,
+            7.0
+          ]
+        },
+        "prior": {
+          "gain": {
+            "point": -0.011538461538461539,
+            "ci": [
+              -0.05,
+              0.023076923076923078
+            ]
+          },
+          "success": {
+            "point": 0.7615384615384615,
+            "ci": [
+              0.6846153846153846,
+              0.8384615384615385
+            ]
+          },
+          "own_over_borrowed": {
+            "point": -0.009554655870445345,
+            "ci": [
+              -0.05210756340322902,
+              0.0316717152551875
+            ]
+          },
+          "chose_a": 36,
+          "tied": 0,
+          "correct": [
+            7.0,
+            1.0
+          ]
+        }
+      },
+      "opportunity_minus": {
+        "terminal": {
+          "point": 0.015384615384615385,
+          "ci": [
+            -0.015384615384615385,
+            0.05384615384615385
+          ]
+        },
+        "margin": {
+          "point": 0.015384615384615385,
+          "ci": [
+            -0.03076923076923077,
+            0.06923076923076923
+          ]
+        },
+        "occupancy": {
+          "point": -0.023076923076923078,
+          "ci": [
+            -0.06923076923076923,
+            0.023076923076923078
+          ]
+        },
+        "prior": {
+          "point": 0.03076923076923077,
+          "ci": [
+            -0.023076923076923078,
+            0.09230769230769231
+          ]
+        }
+      }
+    },
+    "end": {
+      "n": 65,
+      "failed": 78,
+      "runs": 260,
+      "discordant": [
+        8,
+        8
+      ],
+      "ever_split": 15,
+      "repeat_same": 1,
+      "repeat_opposite": 0,
+      "random": {
+        "point": 0.7,
+        "ci": [
+          0.65,
+          0.7461538461538462
+        ]
+      },
+      "hindsight": {
+        "point": 0.06153846153846154,
+        "ci": [
+          0.038461538461538464,
+          0.08846153846153847
+        ]
+      },
+      "other_seed": {
+        "point": 0.007692307692307693,
+        "ci": [
+          0.0,
+          0.023076923076923078
+        ]
+      },
+      "methods": {
+        "opportunity": {
+          "gain": {
+            "point": 0.023076923076923078,
+            "ci": [
+              -0.007692307692307693,
+              0.05384615384615385
+            ]
+          },
+          "success": {
+            "point": 0.7230769230769231,
+            "ci": [
+              0.6692307692307692,
+              0.7769230769230769
+            ]
+          },
+          "own_over_borrowed": {
+            "point": 0.009770580296896087,
+            "ci": [
+              -0.01701680446911454,
+              0.036212533596434525
+            ]
+          },
+          "chose_a": 41,
+          "tied": 0,
+          "correct": [
+            6.0,
+            5.0
+          ]
+        },
+        "terminal": {
+          "gain": {
+            "point": 0.007692307692307693,
+            "ci": [
+              -0.023076923076923078,
+              0.038461538461538464
+            ]
+          },
+          "success": {
+            "point": 0.7076923076923077,
+            "ci": [
+              0.6461538461538462,
+              0.7615384615384615
+            ]
+          },
+          "own_over_borrowed": {
+            "point": 0.004507422402159245,
+            "ci": [
+              -0.03060618599666587,
+              0.03709014109121273
+            ]
+          },
+          "chose_a": 35,
+          "tied": 0,
+          "correct": [
+            6.0,
+            3.0
+          ]
+        },
+        "margin": {
+          "gain": {
+            "point": 0.015384615384615385,
+            "ci": [
+              -0.015384615384615385,
+              0.046153846153846156
+            ]
+          },
+          "success": {
+            "point": 0.7153846153846154,
+            "ci": [
+              0.6615384615384615,
+              0.7615384615384615
+            ]
+          },
+          "own_over_borrowed": {
+            "point": 0.0027800269905533066,
+            "ci": [
+              -0.03495275690941327,
+              0.03611226879415731
+            ]
+          },
+          "chose_a": 36,
+          "tied": 4,
+          "correct": [
+            6.0,
+            4.0
+          ]
+        },
+        "occupancy": {
+          "gain": {
+            "point": 0.03461538461538462,
+            "ci": [
+              0.011538461538461539,
+              0.06153846153846154
+            ]
+          },
+          "success": {
+            "point": 0.7346153846153847,
+            "ci": [
+              0.6846153846153846,
+              0.7846153846153846
+            ]
+          },
+          "own_over_borrowed": {
+            "point": 0.03354925775978408,
+            "ci": [
+              0.008974021592442646,
+              0.06014455310308489
+            ]
+          },
+          "chose_a": 18,
+          "tied": 29,
+          "correct": [
+            6.0,
+            6.5
+          ]
+        },
+        "prior": {
+          "gain": {
+            "point": -0.03076923076923077,
+            "ci": [
+              -0.06153846153846154,
+              0.0
+            ]
+          },
+          "success": {
+            "point": 0.6692307692307692,
+            "ci": [
+              0.6076923076923076,
+              0.7230769230769231
+            ]
+          },
+          "own_over_borrowed": {
+            "point": -0.033846153846153845,
+            "ci": [
+              -0.06809598232005352,
+              -0.0012501124606387815
+            ]
+          },
+          "chose_a": 36,
+          "tied": 0,
+          "correct": [
+            4.0,
+            0.0
+          ]
+        }
+      },
+      "opportunity_minus": {
+        "terminal": {
+          "point": 0.015384615384615385,
+          "ci": [
+            -0.015384615384615385,
+            0.05384615384615385
+          ]
+        },
+        "margin": {
+          "point": 0.007692307692307693,
+          "ci": [
+            -0.03076923076923077,
+            0.05384615384615385
+          ]
+        },
+        "occupancy": {
+          "point": -0.011538461538461539,
+          "ci": [
+            -0.05,
+            0.026923076923076925
+          ]
+        },
+        "prior": {
+          "point": 0.05384615384615385,
+          "ci": [
+            0.007692307692307693,
+            0.1076923076923077
+          ]
+        }
+      }
+    }
+  },
+  "natural": {
+    "tworooms": {
+      "counts": {
+        "runs": 48,
+        "end_fail": 9,
+        "first_fail": 9,
+        "recovered": 0,
+        "reverse": 0,
+        "different_flags": 0,
+        "outside": 46,
+        "outside_recovered": 0,
+        "outside_end_fail": 9,
+        "outside_first_fail": 9
+      },
+      "end": {
+        "two_images": 0.7977207977207977,
+        "margin": 0.5,
+        "occupancy": 0.6923076923076923
+      },
+      "first": {
+        "two_images": 0.7977207977207977,
+        "margin": 0.5,
+        "occupancy": 0.6923076923076923
+      }
+    },
+    "reacher": {
+      "counts": {
+        "runs": 48,
+        "end_fail": 41,
+        "first_fail": 27,
+        "recovered": 14,
+        "reverse": 0,
+        "different_flags": 0,
+        "outside": 48,
+        "outside_recovered": 14,
+        "outside_end_fail": 41,
+        "outside_first_fail": 27
+      },
+      "end": {
+        "two_images": 0.627177700348432,
+        "margin": 0.6202090592334495,
+        "occupancy": 0.5348432055749129
+      },
+      "first": {
+        "two_images": 0.6507936507936508,
+        "margin": 0.6119929453262787,
+        "occupancy": 0.5696649029982364
+      }
+    },
+    "pusht": {
+      "counts": {
+        "runs": 48,
+        "end_fail": 11,
+        "first_fail": 9,
+        "recovered": 2,
+        "reverse": 0,
+        "different_flags": 0,
+        "outside": 48,
+        "outside_recovered": 2,
+        "outside_end_fail": 11,
+        "outside_first_fail": 9
+      },
+      "end": {
+        "two_images": 0.5184275184275184,
+        "margin": 0.6461916461916462,
+        "occupancy": 0.6351351351351351
+      },
+      "first": {
+        "two_images": 0.5071225071225072,
+        "margin": 0.6381766381766382,
+        "occupancy": 0.6623931623931624
+      }
+    },
+    "cube": {
+      "counts": {
+        "runs": 48,
+        "end_fail": 3,
+        "first_fail": 3,
+        "recovered": 0,
+        "reverse": 0,
+        "different_flags": 0,
+        "outside": 27,
+        "outside_recovered": 0,
+        "outside_end_fail": 3,
+        "outside_first_fail": 3
+      },
+      "end": {
+        "two_images": 0.674074074074074,
+        "margin": 0.6444444444444445,
+        "occupancy": 0.9037037037037037
+      },
+      "first": {
+        "two_images": 0.674074074074074,
+        "margin": 0.6444444444444445,
+        "occupancy": 0.9037037037037037
+      }
+    }
+  }
+}

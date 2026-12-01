@@ -1,0 +1,170 @@
+[
+  {
+    "q": 0,
+    "episode": 310,
+    "mean": 17.695709228515625,
+    "fixed_mean": -13.94476318359375,
+    "fixed_length_matched": -14.61572265625
+  },
+  {
+    "q": 1,
+    "episode": 994,
+    "mean": -24.334945678710938,
+    "fixed_mean": 135.94503784179688,
+    "fixed_length_matched": 144.05441284179688
+  },
+  {
+    "q": 2,
+    "episode": 670,
+    "mean": -40.445404052734375,
+    "fixed_mean": 65.76724243164062,
+    "fixed_length_matched": 68.05255126953125
+  },
+  {
+    "q": 3,
+    "episode": 970,
+    "mean": 54.535430908203125,
+    "fixed_mean": -46.609771728515625,
+    "fixed_length_matched": -33.797882080078125
+  },
+  {
+    "q": 4,
+    "episode": 507,
+    "mean": -276.92010498046875,
+    "fixed_mean": -26.663604736328125,
+    "fixed_length_matched": 0.219207763671875
+  },
+  {
+    "q": 5,
+    "episode": 933,
+    "mean": 56.92987060546875,
+    "fixed_mean": 16.481109619140625,
+    "fixed_length_matched": -20.216552734375
+  },
+  {
+    "q": 6,
+    "episode": 827,
+    "mean": 3.169647216796875,
+    "fixed_mean": -21.353363037109375,
+    "fixed_length_matched": -20.44342041015625
+  },
+  {
+    "q": 7,
+    "episode": 237,
+    "mean": -36.53643798828125,
+    "fixed_mean": 46.66656494140625,
+    "fixed_length_matched": 65.52374267578125
+  },
+  {
+    "q": 8,
+    "episode": 367,
+    "mean": 280.1373291015625,
+    "fixed_mean": -12.435760498046875,
+    "fixed_length_matched": -28.615875244140625
+  },
+  {
+    "q": 9,
+    "episode": 798,
+    "mean": 331.9435119628906,
+    "fixed_mean": 31.25848388671875,
+    "fixed_length_matched": 25.281768798828125
+  },
+  {
+    "q": 10,
+    "episode": 712,
+    "mean": 23.553070068359375,
+    "fixed_mean": 29.652542114257812,
+    "fixed_length_matched": 24.097686767578125
+  },
+  {
+    "q": 11,
+    "episode": 766,
+    "mean": -187.5581817626953,
+    "fixed_mean": -90.70364379882812,
+    "fixed_length_matched": -154.17950439453125
+  },
+  {
+    "q": 12,
+    "episode": 329,
+    "mean": 59.830963134765625,
+    "fixed_mean": -55.69805908203125,
+    "fixed_length_matched": -54.549072265625
+  },
+  {
+    "q": 13,
+    "episode": 721,
+    "mean": -5.0718231201171875,
+    "fixed_mean": 179.8734130859375,
+    "fixed_length_matched": 151.3176727294922
+  },
+  {
+    "q": 14,
+    "episode": 301,
+    "mean": -34.9404296875,
+    "fixed_mean": 11.89739990234375,
+    "fixed_length_matched": 39.6768798828125
+  },
+  {
+    "q": 15,
+    "episode": 949,
+    "mean": -4.58282470703125,
+    "fixed_mean": 407.5522155761719,
+    "fixed_length_matched": 417.4507141113281
+  },
+  {
+    "q": 16,
+    "episode": 831,
+    "mean": -345.954345703125,
+    "fixed_mean": 69.77719116210938,
+    "fixed_length_matched": 74.30853271484375
+  },
+  {
+    "q": 17,
+    "episode": 719,
+    "mean": 192.1581573486328,
+    "fixed_mean": 444.52447509765625,
+    "fixed_length_matched": 462.27508544921875
+  },
+  {
+    "q": 18,
+    "episode": 821,
+    "mean": 66.74057006835938,
+    "fixed_mean": 18.53228759765625,
+    "fixed_length_matched": 14.84112548828125
+  },
+  {
+    "q": 19,
+    "episode": 999,
+    "mean": 331.95843505859375,
+    "fixed_mean": -115.25628662109375,
+    "fixed_length_matched": -46.035797119140625
+  },
+  {
+    "q": 20,
+    "episode": 228,
+    "mean": -11.969680786132812,
+    "fixed_mean": -34.543556213378906,
+    "fixed_length_matched": -31.8695068359375
+  },
+  {
+    "q": 21,
+    "episode": 940,
+    "mean": 173.63296508789062,
+    "fixed_mean": -247.01153564453125,
+    "fixed_length_matched": -224.05255126953125
+  },
+  {
+    "q": 22,
+    "episode": 703,
+    "mean": 46.41502380371094,
+    "fixed_mean": 118.73152160644531,
+    "fixed_length_matched": 98.83672332763672
+  },
+  {
+    "q": 23,
+    "episode": 475,
+    "mean": 254.67164611816406,
+    "fixed_mean": 113.32215118408203,
+    "fixed_length_matched": 125.33839416503906
+  }
+]

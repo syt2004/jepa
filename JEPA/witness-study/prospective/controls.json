@@ -1,0 +1,130 @@
+{
+  "tworooms": {
+    "centered": {
+      "n": 16,
+      "natural_fail": 2,
+      "zero_fail": 2,
+      "rescued": 1,
+      "new_fail": 1
+    },
+    "matched": {
+      "n": 48,
+      "physical_difference": [
+        0.49438622834471363,
+        -0.9836378052442645,
+        2.3705903567645383
+      ],
+      "positive": 23,
+      "negative": 25,
+      "high_fail": 3,
+      "low_fail": 1,
+      "finite_median_relative_mismatch": 1.2074128055222295,
+      "close": 3,
+      "close_pair_difference": [
+        -0.6602331201235453,
+        -2.2799864411354065,
+        0.6584992408752441
+      ]
+    },
+    "exploratory_auc": {
+      "diffuse": 0.54375,
+      "both": 0.534375
+    }
+  },
+  "reacher": {
+    "centered": {
+      "n": 16,
+      "natural_fail": 16,
+      "zero_fail": 12,
+      "rescued": 4,
+      "new_fail": 0
+    },
+    "matched": {
+      "n": 48,
+      "physical_difference": [
+        0.002371529179350827,
+        -0.003416604271324081,
+        0.007987681766658648
+      ],
+      "positive": 26,
+      "negative": 22,
+      "high_fail": 20,
+      "low_fail": 17,
+      "finite_median_relative_mismatch": 1.0913801961701952,
+      "close": 1,
+      "close_pair_difference": [
+        0.007801738813138826,
+        0.007801738813138826,
+        0.007801738813138826
+      ]
+    },
+    "exploratory_auc": {
+      "diffuse": 0.3181818181818182,
+      "both": 0.5227272727272727
+    }
+  },
+  "pusht": {
+    "centered": {
+      "n": 16,
+      "natural_fail": 2,
+      "zero_fail": 3,
+      "rescued": 0,
+      "new_fail": 1
+    },
+    "matched": {
+      "n": 48,
+      "physical_difference": [
+        0.5013168777168008,
+        0.008643463991725935,
+        1.0424185508071142
+      ],
+      "positive": 29,
+      "negative": 19,
+      "high_fail": 1,
+      "low_fail": 1,
+      "finite_median_relative_mismatch": 0.64698798326098,
+      "close": 4,
+      "close_pair_difference": [
+        -0.22511713144806,
+        -2.212946491278297,
+        1.3152722961626453
+      ]
+    },
+    "exploratory_auc": {
+      "diffuse": 0.328125,
+      "both": 0.534375
+    }
+  },
+  "cube": {
+    "centered": {
+      "n": 16,
+      "natural_fail": 2,
+      "zero_fail": 1,
+      "rescued": 2,
+      "new_fail": 1
+    },
+    "matched": {
+      "n": 48,
+      "physical_difference": [
+        0.0001432164224657161,
+        -0.00010288791630686234,
+        0.00040197096361567567
+      ],
+      "positive": 19,
+      "negative": 17,
+      "high_fail": 0,
+      "low_fail": 0,
+      "finite_median_relative_mismatch": 1.6911954120001753,
+      "close": 1,
+      "close_pair_difference": [
+        0.0010595470681340775,
+        0.0010595470681340775,
+        0.0010595470681340775
+      ]
+    },
+    "exploratory_auc": {
+      "diffuse": 0.4642857142857143,
+      "both": 0.376984126984127
+    }
+  }
+}

@@ -1,0 +1,258 @@
+[
+  {
+    "original": {
+      "q": 0,
+      "episode": 14242,
+      "seed": 742191,
+      "success": true,
+      "error": 0.838582204701283
+    },
+    "reversed": {
+      "q": 0,
+      "episode": 14242,
+      "seed": 742191,
+      "success": false,
+      "error": 2.839848141361582
+    }
+  },
+  {
+    "original": {
+      "q": 2,
+      "episode": 7150,
+      "seed": 742193,
+      "success": true,
+      "error": 0.27472103070785636
+    },
+    "reversed": {
+      "q": 2,
+      "episode": 7150,
+      "seed": 742193,
+      "success": true,
+      "error": 0.37151943757151845
+    }
+  },
+  {
+    "original": {
+      "q": 4,
+      "episode": 3232,
+      "seed": 742195,
+      "success": true,
+      "error": 0.5195005738950592
+    },
+    "reversed": {
+      "q": 4,
+      "episode": 3232,
+      "seed": 742195,
+      "success": true,
+      "error": 0.5708261532117791
+    }
+  },
+  {
+    "original": {
+      "q": 5,
+      "episode": 1762,
+      "seed": 742196,
+      "success": true,
+      "error": 0.6257906292662238
+    },
+    "reversed": {
+      "q": 5,
+      "episode": 1762,
+      "seed": 742196,
+      "success": true,
+      "error": 0.6532307187974951
+    }
+  },
+  {
+    "original": {
+      "q": 6,
+      "episode": 3509,
+      "seed": 742197,
+      "success": true,
+      "error": 0.2062252094435572
+    },
+    "reversed": {
+      "q": 6,
+      "episode": 3509,
+      "seed": 742197,
+      "success": true,
+      "error": 0.2783757225529359
+    }
+  },
+  {
+    "original": {
+      "q": 7,
+      "episode": 6301,
+      "seed": 742198,
+      "success": true,
+      "error": 0.5597699245148695
+    },
+    "reversed": {
+      "q": 7,
+      "episode": 6301,
+      "seed": 742198,
+      "success": true,
+      "error": 0.4982910029832458
+    }
+  },
+  {
+    "original": {
+      "q": 9,
+      "episode": 17545,
+      "seed": 742200,
+      "success": false,
+      "error": 1.4368510948534745
+    },
+    "reversed": {
+      "q": 9,
+      "episode": 17545,
+      "seed": 742200,
+      "success": false,
+      "error": 3.536708289819829
+    }
+  },
+  {
+    "original": {
+      "q": 13,
+      "episode": 2618,
+      "seed": 742204,
+      "success": true,
+      "error": 0.8420390829185351
+    },
+    "reversed": {
+      "q": 13,
+      "episode": 2618,
+      "seed": 742204,
+      "success": true,
+      "error": 0.25818980644313416
+    }
+  },
+  {
+    "original": {
+      "q": 15,
+      "episode": 16920,
+      "seed": 742206,
+      "success": true,
+      "error": 0.22724807730815488
+    },
+    "reversed": {
+      "q": 15,
+      "episode": 16920,
+      "seed": 742206,
+      "success": true,
+      "error": 0.81560954996544
+    }
+  },
+  {
+    "original": {
+      "q": 1,
+      "episode": 14258,
+      "seed": 742192,
+      "success": false,
+      "error": 1.1390268399465866
+    },
+    "reversed": {
+      "q": 1,
+      "episode": 14258,
+      "seed": 742192,
+      "success": true,
+      "error": 0.9664202733319179
+    }
+  },
+  {
+    "original": {
+      "q": 3,
+      "episode": 7142,
+      "seed": 742194,
+      "success": true,
+      "error": 0.8121298628332134
+    },
+    "reversed": {
+      "q": 3,
+      "episode": 7142,
+      "seed": 742194,
+      "success": true,
+      "error": 0.9042020527653227
+    }
+  },
+  {
+    "original": {
+      "q": 17,
+      "episode": 3271,
+      "seed": 742208,
+      "success": false,
+      "error": 1.2113363063255163
+    },
+    "reversed": {
+      "q": 17,
+      "episode": 3271,
+      "seed": 742208,
+      "success": false,
+      "error": 1.6196551349496648
+    }
+  },
+  {
+    "original": {
+      "q": 24,
+      "episode": 1768,
+      "seed": 742215,
+      "success": true,
+      "error": 0.4958506431903384
+    },
+    "reversed": {
+      "q": 24,
+      "episode": 1768,
+      "seed": 742215,
+      "success": true,
+      "error": 0.9509592625759904
+    }
+  },
+  {
+    "original": {
+      "q": 12,
+      "episode": 3442,
+      "seed": 742203,
+      "success": true,
+      "error": 0.8229539938658395
+    },
+    "reversed": {
+      "q": 12,
+      "episode": 3442,
+      "seed": 742203,
+      "success": true,
+      "error": 0.21162358360353464
+    }
+  },
+  {
+    "original": {
+      "q": 10,
+      "episode": 6268,
+      "seed": 742201,
+      "success": true,
+      "error": 0.5104909025354544
+    },
+    "reversed": {
+      "q": 10,
+      "episode": 6268,
+      "seed": 742201,
+      "success": true,
+      "error": 0.5481105945673087
+    }
+  },
+  {
+    "original": {
+      "q": 19,
+      "episode": 17497,
+      "seed": 742210,
+      "success": true,
+      "error": 0.7694911667359243
+    },
+    "reversed": {
+      "q": 19,
+      "episode": 17497,
+      "seed": 742210,
+      "success": false,
+      "error": 1.2985006916929507
+    }
+  }
+]

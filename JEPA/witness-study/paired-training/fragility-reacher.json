@@ -1,0 +1,746 @@
+[
+  {
+    "task": "reacher",
+    "split": "timing",
+    "family": "wait",
+    "q": 1,
+    "episode": 533,
+    "group": 533,
+    "x": [
+      2.44990122897467,
+      2.342095682500925
+    ],
+    "fail": [
+      [
+        1,
+        1
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.8575013686809929,
+      "physical": 0.9705882352941176,
+      "physical_centered": 0.9705882352941176,
+      "decoded": 0.9705882352941176,
+      "decoded_centered": 0.8529411764705882
+    },
+    "arm_b": {
+      "initial_error": 0.01716699381139497,
+      "physical": 0.9117647058823529,
+      "physical_centered": 0.9117647058823529,
+      "decoded": 0.9705882352941176,
+      "decoded_centered": 0.9705882352941176
+    }
+  },
+  {
+    "task": "reacher",
+    "split": "timing",
+    "family": "wait",
+    "q": 2,
+    "episode": 697,
+    "group": 697,
+    "x": [
+      1.7974562833073657,
+      1.819551170905969
+    ],
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.6157982979488708,
+      "physical": 0.9705882352941176,
+      "physical_centered": 0.9705882352941176,
+      "decoded": 0.9705882352941176,
+      "decoded_centered": 0.9117647058823529
+    },
+    "arm_b": {
+      "initial_error": 0.04599440649716513,
+      "physical": 0.9705882352941176,
+      "physical_centered": 0.9705882352941176,
+      "decoded": 0.9705882352941176,
+      "decoded_centered": 0.9705882352941176
+    }
+  },
+  {
+    "task": "reacher",
+    "split": "timing",
+    "family": "wait",
+    "q": 6,
+    "episode": 574,
+    "group": 574,
+    "x": [
+      0.6001276895585922,
+      1.0906499641393423
+    ],
+    "fail": [
+      [
+        1,
+        1
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.9905086313365352,
+      "physical": 0.9705882352941176,
+      "physical_centered": 0.9117647058823529,
+      "decoded": 0.9705882352941176,
+      "decoded_centered": 0.9705882352941176
+    },
+    "arm_b": {
+      "initial_error": 0.03416768648297097,
+      "physical": 0.9705882352941176,
+      "physical_centered": 0.9705882352941176,
+      "decoded": 0.9705882352941176,
+      "decoded_centered": 0.9705882352941176
+    }
+  },
+  {
+    "task": "reacher",
+    "split": "timing",
+    "family": "wait",
+    "q": 7,
+    "episode": 651,
+    "group": 651,
+    "x": [
+      0.5631614956252603,
+      0.7638498493163847
+    ],
+    "fail": [
+      [
+        1,
+        1
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.36042627080920653,
+      "physical": 0.9117647058823529,
+      "physical_centered": 0.9117647058823529,
+      "decoded": 0.9705882352941176,
+      "decoded_centered": 0.9705882352941176
+    },
+    "arm_b": {
+      "initial_error": 0.007047927010526145,
+      "physical": 0.9705882352941176,
+      "physical_centered": 0.9705882352941176,
+      "decoded": 0.9705882352941176,
+      "decoded_centered": 0.9705882352941176
+    }
+  },
+  {
+    "task": "reacher",
+    "split": "replication",
+    "family": "wait",
+    "q": 3,
+    "episode": 810,
+    "group": 810,
+    "x": [
+      1.1969592168651075,
+      0.9885625972248124
+    ],
+    "fail": [
+      [
+        1,
+        1
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.8006428259282306,
+      "physical": 0.9117647058823529,
+      "physical_centered": 0.8529411764705882,
+      "decoded": 0.8529411764705882,
+      "decoded_centered": 0.7941176470588235
+    },
+    "arm_b": {
+      "initial_error": 0.08039730971097114,
+      "physical": 0.9117647058823529,
+      "physical_centered": 0.8529411764705882,
+      "decoded": 0.9117647058823529,
+      "decoded_centered": 0.7941176470588235
+    }
+  },
+  {
+    "task": "reacher",
+    "split": "replication",
+    "family": "wait",
+    "q": 4,
+    "episode": 975,
+    "group": 975,
+    "x": [
+      1.7501527930892142,
+      1.5228385557509365
+    ],
+    "fail": [
+      [
+        1,
+        1
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.6402333945098126,
+      "physical": 0.9117647058823529,
+      "physical_centered": 0.9117647058823529,
+      "decoded": 0.9117647058823529,
+      "decoded_centered": 0.9705882352941176
+    },
+    "arm_b": {
+      "initial_error": 0.107830287961872,
+      "physical": 0.9117647058823529,
+      "physical_centered": 0.9117647058823529,
+      "decoded": 0.9117647058823529,
+      "decoded_centered": 0.9705882352941176
+    }
+  },
+  {
+    "task": "reacher",
+    "split": "replication",
+    "family": "wait",
+    "q": 9,
+    "episode": 817,
+    "group": 817,
+    "x": [
+      0.23914209907041797,
+      0.6333097689415254
+    ],
+    "fail": [
+      [
+        1,
+        0
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.6975657735767404,
+      "physical": 0.9117647058823529,
+      "physical_centered": 0.8529411764705882,
+      "decoded": 0.9117647058823529,
+      "decoded_centered": 0.8529411764705882
+    },
+    "arm_b": {
+      "initial_error": 0.012148928765292055,
+      "physical": 0.9705882352941176,
+      "physical_centered": 0.9705882352941176,
+      "decoded": 0.8529411764705882,
+      "decoded_centered": 0.6764705882352942
+    }
+  },
+  {
+    "task": "reacher",
+    "split": "replication",
+    "family": "wait",
+    "q": 11,
+    "episode": 957,
+    "group": 957,
+    "x": [
+      0.3959411294661378,
+      0.14179770057402868
+    ],
+    "fail": [
+      [
+        1,
+        0
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.44414063495372247,
+      "physical": 0.8529411764705882,
+      "physical_centered": 0.8529411764705882,
+      "decoded": 0.9117647058823529,
+      "decoded_centered": 0.8529411764705882
+    },
+    "arm_b": {
+      "initial_error": 0.005620053399734426,
+      "physical": 0.9117647058823529,
+      "physical_centered": 0.9117647058823529,
+      "decoded": 0.8529411764705882,
+      "decoded_centered": 0.8529411764705882
+    }
+  },
+  {
+    "task": "reacher",
+    "split": "replication",
+    "family": "wait",
+    "q": 15,
+    "episode": 985,
+    "group": 985,
+    "x": [
+      0.5235487428861239,
+      0.2448041156457089
+    ],
+    "fail": [
+      [
+        1,
+        0
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.8961593360120723,
+      "physical": 0.9705882352941176,
+      "physical_centered": 0.9705882352941176,
+      "decoded": 0.9117647058823529,
+      "decoded_centered": 0.9705882352941176
+    },
+    "arm_b": {
+      "initial_error": 0.0069576679384519835,
+      "physical": 0.9705882352941176,
+      "physical_centered": 0.9705882352941176,
+      "decoded": 0.9705882352941176,
+      "decoded_centered": 0.9705882352941176
+    }
+  },
+  {
+    "task": "reacher",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 0,
+    "episode": 39,
+    "group": 39,
+    "x": [
+      1.625456620550668,
+      1.4525760165970394
+    ],
+    "fail": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 8.881784197001252e-15,
+      "physical": 0.9117647058823529,
+      "physical_centered": 0.9117647058823529,
+      "decoded": 0.9705882352941176,
+      "decoded_centered": 0.9705882352941176
+    },
+    "arm_b": {
+      "initial_error": 0.8120874193417515,
+      "physical": 0.8529411764705882,
+      "physical_centered": 0.9705882352941176,
+      "decoded": 0.9705882352941176,
+      "decoded_centered": 0.9705882352941176
+    }
+  },
+  {
+    "task": "reacher",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 2,
+    "episode": 25,
+    "group": 25,
+    "x": [
+      0.9445698940650085,
+      1.215814564948694
+    ],
+    "fail": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 2.6367796834847468e-15,
+      "physical": 0.9117647058823529,
+      "physical_centered": 0.9117647058823529,
+      "decoded": 0.9117647058823529,
+      "decoded_centered": 0.9705882352941176
+    },
+    "arm_b": {
+      "initial_error": 0.44555408863351076,
+      "physical": 0.9705882352941176,
+      "physical_centered": 0.9705882352941176,
+      "decoded": 0.8529411764705882,
+      "decoded_centered": 0.9705882352941176
+    }
+  },
+  {
+    "task": "reacher",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 4,
+    "episode": 108,
+    "group": 108,
+    "x": [
+      2.1975852761713495,
+      2.4324655467058824
+    ],
+    "fail": [
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 2.220446049250313e-15,
+      "physical": 0.7941176470588235,
+      "physical_centered": 0.7941176470588235,
+      "decoded": 0.9705882352941176,
+      "decoded_centered": 0.9705882352941176
+    },
+    "arm_b": {
+      "initial_error": 0.6586095880878429,
+      "physical": 0.9705882352941176,
+      "physical_centered": 0.9705882352941176,
+      "decoded": 0.9705882352941176,
+      "decoded_centered": 0.9705882352941176
+    }
+  },
+  {
+    "task": "reacher",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 6,
+    "episode": 36,
+    "group": 36,
+    "x": [
+      1.933900780843939,
+      1.9036600463805842
+    ],
+    "fail": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 8.881784197001252e-15,
+      "physical": 0.9117647058823529,
+      "physical_centered": 0.9117647058823529,
+      "decoded": 0.9705882352941176,
+      "decoded_centered": 0.7941176470588235
+    },
+    "arm_b": {
+      "initial_error": 0.627526198453511,
+      "physical": 0.9117647058823529,
+      "physical_centered": 0.8529411764705882,
+      "decoded": 0.9705882352941176,
+      "decoded_centered": 0.7941176470588235
+    }
+  },
+  {
+    "task": "reacher",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 7,
+    "episode": 85,
+    "group": 85,
+    "x": [
+      2.271300787455688,
+      2.323650659890549
+    ],
+    "fail": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 4.440892098500626e-15,
+      "physical": 0.9705882352941176,
+      "physical_centered": 0.9705882352941176,
+      "decoded": 0.8529411764705882,
+      "decoded_centered": 0.9705882352941176
+    },
+    "arm_b": {
+      "initial_error": 0.4300420234392005,
+      "physical": 0.9117647058823529,
+      "physical_centered": 0.8529411764705882,
+      "decoded": 0.8529411764705882,
+      "decoded_centered": 0.9705882352941176
+    }
+  },
+  {
+    "task": "reacher",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 15,
+    "episode": 61,
+    "group": 61,
+    "x": [
+      1.6462550057682355,
+      1.503944648490114
+    ],
+    "fail": [
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 1.6653345369377348e-15,
+      "physical": 0.8529411764705882,
+      "physical_centered": 0.8529411764705882,
+      "decoded": 0.9705882352941176,
+      "decoded_centered": 0.9705882352941176
+    },
+    "arm_b": {
+      "initial_error": 0.5265749581608076,
+      "physical": 0.9117647058823529,
+      "physical_centered": 0.9117647058823529,
+      "decoded": 0.9705882352941176,
+      "decoded_centered": 0.9705882352941176
+    }
+  },
+  {
+    "task": "reacher",
+    "split": "probability",
+    "family": "transfer",
+    "q": 0,
+    "episode": 69,
+    "group": 69,
+    "x": [
+      0.682700505893561,
+      0.257452837119492
+    ],
+    "fail": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 8.881784197001252e-15,
+      "physical": 0.9117647058823529,
+      "physical_centered": 0.9117647058823529,
+      "decoded": 0.8529411764705882,
+      "decoded_centered": 0.8529411764705882
+    },
+    "arm_b": {
+      "initial_error": 0.9253038199585806,
+      "physical": 0.9705882352941176,
+      "physical_centered": 0.9705882352941176,
+      "decoded": 0.9117647058823529,
+      "decoded_centered": 0.8529411764705882
+    }
+  },
+  {
+    "task": "reacher",
+    "split": "probability",
+    "family": "transfer",
+    "q": 2,
+    "episode": 154,
+    "group": 154,
+    "x": [
+      0.663447539880716,
+      0.396269178250927
+    ],
+    "fail": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 2.6645352591003757e-14,
+      "physical": 0.9117647058823529,
+      "physical_centered": 0.9117647058823529,
+      "decoded": 0.9705882352941176,
+      "decoded_centered": 0.9705882352941176
+    },
+    "arm_b": {
+      "initial_error": 0.7965726504934212,
+      "physical": 0.9705882352941176,
+      "physical_centered": 0.9705882352941176,
+      "decoded": 0.9705882352941176,
+      "decoded_centered": 0.9117647058823529
+    }
+  },
+  {
+    "task": "reacher",
+    "split": "probability",
+    "family": "transfer",
+    "q": 4,
+    "episode": 99,
+    "group": 99,
+    "x": [
+      0.4397447507895981,
+      0.28623707354117706
+    ],
+    "fail": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.0,
+      "physical": 0.9705882352941176,
+      "physical_centered": 0.9705882352941176,
+      "decoded": 0.6176470588235294,
+      "decoded_centered": 0.6176470588235294
+    },
+    "arm_b": {
+      "initial_error": 0.88066874180877,
+      "physical": 0.9705882352941176,
+      "physical_centered": 0.9705882352941176,
+      "decoded": 0.7352941176470589,
+      "decoded_centered": 0.6176470588235294
+    }
+  },
+  {
+    "task": "reacher",
+    "split": "probability",
+    "family": "transfer",
+    "q": 10,
+    "episode": 34,
+    "group": 34,
+    "x": [
+      1.878800093748667,
+      1.7358850759712272
+    ],
+    "fail": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.0,
+      "physical": 0.9117647058823529,
+      "physical_centered": 0.9117647058823529,
+      "decoded": 0.8529411764705882,
+      "decoded_centered": 0.9705882352941176
+    },
+    "arm_b": {
+      "initial_error": 0.5513070432923328,
+      "physical": 0.9117647058823529,
+      "physical_centered": 0.9117647058823529,
+      "decoded": 0.9117647058823529,
+      "decoded_centered": 0.9705882352941176
+    }
+  },
+  {
+    "task": "reacher",
+    "split": "probability",
+    "family": "transfer",
+    "q": 14,
+    "episode": 227,
+    "group": 227,
+    "x": [
+      2.9771681875187603,
+      2.498571494584744
+    ],
+    "fail": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 1.3322676295501878e-14,
+      "physical": 0.9705882352941176,
+      "physical_centered": 0.9705882352941176,
+      "decoded": 0.9117647058823529,
+      "decoded_centered": 0.9705882352941176
+    },
+    "arm_b": {
+      "initial_error": 0.9971482199849646,
+      "physical": 0.9705882352941176,
+      "physical_centered": 0.9705882352941176,
+      "decoded": 0.9705882352941176,
+      "decoded_centered": 0.9705882352941176
+    }
+  },
+  {
+    "task": "reacher",
+    "split": "probability",
+    "family": "transfer",
+    "q": 17,
+    "episode": 182,
+    "group": 182,
+    "x": [
+      0.6423214313304823,
+      0.8991977049908271
+    ],
+    "fail": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 4.440892098500626e-15,
+      "physical": 0.8529411764705882,
+      "physical_centered": 0.8529411764705882,
+      "decoded": 0.9705882352941176,
+      "decoded_centered": 0.9705882352941176
+    },
+    "arm_b": {
+      "initial_error": 0.6585001236379551,
+      "physical": 0.9705882352941176,
+      "physical_centered": 0.9705882352941176,
+      "decoded": 0.9705882352941176,
+      "decoded_centered": 0.9705882352941176
+    }
+  }
+]

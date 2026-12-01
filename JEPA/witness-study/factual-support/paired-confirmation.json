@@ -1,0 +1,204 @@
+{
+  "tasks": {
+    "tworooms": {
+      "attempted": 16,
+      "original_eligible": 16,
+      "n": 14,
+      "discordant": 2,
+      "original_failed": 2,
+      "reversed_failed": 0,
+      "only_reversed_failed": 0,
+      "correct": {
+        "score": 1.0,
+        "random": 1.0,
+        "smooth": 0.0,
+        "cost": 1.0,
+        "always_reversed": 0.0,
+        "endpoint": 1.0
+      }
+    },
+    "reacher": {
+      "attempted": 16,
+      "original_eligible": 16,
+      "n": 6,
+      "discordant": 1,
+      "original_failed": 6,
+      "reversed_failed": 5,
+      "only_reversed_failed": 0,
+      "correct": {
+        "score": 0.0,
+        "random": 0.0,
+        "smooth": 1.0,
+        "cost": 1.0,
+        "always_reversed": 0.0,
+        "endpoint": 0.5
+      }
+    },
+    "pusht": {
+      "attempted": 16,
+      "original_eligible": 16,
+      "n": 16,
+      "discordant": 2,
+      "original_failed": 5,
+      "reversed_failed": 3,
+      "only_reversed_failed": 0,
+      "correct": {
+        "score": 1.0,
+        "random": 0.0,
+        "smooth": 0.0,
+        "cost": 0.0,
+        "always_reversed": 0.0,
+        "endpoint": 1.0
+      }
+    },
+    "cube": {
+      "attempted": 16,
+      "original_eligible": 16,
+      "n": 16,
+      "discordant": 2,
+      "original_failed": 0,
+      "reversed_failed": 2,
+      "only_reversed_failed": 2,
+      "correct": {
+        "score": 2.0,
+        "random": 1.0,
+        "smooth": 2.0,
+        "cost": 0.0,
+        "always_reversed": 2.0,
+        "endpoint": 1.0
+      }
+    }
+  },
+  "all": {
+    "n": 52,
+    "discordant": 7,
+    "original_failed": 13,
+    "reversed_failed": 10,
+    "only_reversed_failed": 2,
+    "correct": {
+      "score": 4.0,
+      "random": 2.0,
+      "smooth": 3.0,
+      "cost": 2.0,
+      "always_reversed": 2.0,
+      "endpoint": 3.5
+    },
+    "valid_bootstraps": 9998,
+    "accuracy": {
+      "score": {
+        "value": 0.5714285714285714,
+        "ci": [
+          0.16666666666666666,
+          1.0
+        ]
+      },
+      "random": {
+        "value": 0.2857142857142857,
+        "ci": [
+          0.0,
+          0.6666666666666666
+        ]
+      },
+      "smooth": {
+        "value": 0.42857142857142855,
+        "ci": [
+          0.0,
+          0.8
+        ]
+      },
+      "cost": {
+        "value": 0.2857142857142857,
+        "ci": [
+          0.0,
+          0.6666666666666666
+        ]
+      },
+      "always_reversed": {
+        "value": 0.2857142857142857,
+        "ci": [
+          0.0,
+          0.6666666666666666
+        ]
+      },
+      "endpoint": {
+        "value": 0.5,
+        "ci": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    "two_sided_sign_flip_p": 1.0,
+    "discordant_independent_groups": 7,
+    "primary_minus_always_reversed_ci": [
+      0.0,
+      0.6666666666666667
+    ]
+  },
+  "close": {
+    "n": 33,
+    "discordant": 4,
+    "original_failed": 3,
+    "reversed_failed": 3,
+    "only_reversed_failed": 2,
+    "correct": {
+      "score": 2.0,
+      "random": 1.0,
+      "smooth": 2.0,
+      "cost": 1.0,
+      "always_reversed": 2.0,
+      "endpoint": 2.0
+    },
+    "valid_bootstraps": 9857,
+    "accuracy": {
+      "score": {
+        "value": 0.5,
+        "ci": [
+          0.0,
+          1.0
+        ]
+      },
+      "random": {
+        "value": 0.25,
+        "ci": [
+          0.0,
+          1.0
+        ]
+      },
+      "smooth": {
+        "value": 0.5,
+        "ci": [
+          0.0,
+          1.0
+        ]
+      },
+      "cost": {
+        "value": 0.25,
+        "ci": [
+          0.0,
+          1.0
+        ]
+      },
+      "always_reversed": {
+        "value": 0.5,
+        "ci": [
+          0.0,
+          1.0
+        ]
+      },
+      "endpoint": {
+        "value": 0.5,
+        "ci": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    "two_sided_sign_flip_p": 1.0,
+    "discordant_independent_groups": 4,
+    "primary_minus_always_reversed_ci": [
+      0.0,
+      0.0
+    ]
+  }
+}

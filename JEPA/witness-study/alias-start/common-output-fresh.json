@@ -1,0 +1,480 @@
+{
+  "raw": {
+    "all": {
+      "n": 64,
+      "real": {
+        "point": 0.02734375,
+        "ci": [
+          -0.01171875,
+          0.0625
+        ],
+        "resamples": 8000
+      },
+      "common": {
+        "point": 0.02734375,
+        "ci": [
+          0.0078125,
+          0.05078125
+        ],
+        "resamples": 8000
+      },
+      "real_minus_common": {
+        "point": 0.0,
+        "ci": [
+          -0.03125,
+          0.03515625
+        ],
+        "resamples": 8000
+      },
+      "cases": {
+        "both_tie": {
+          "n": 39,
+          "gain_contribution": {
+            "point": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "resamples": 8000
+          }
+        },
+        "initial_only": {
+          "n": 5,
+          "gain_contribution": {
+            "point": 0.01953125,
+            "ci": [
+              0.00390625,
+              0.03515625
+            ],
+            "resamples": 8000
+          }
+        },
+        "searched_only": {
+          "n": 16,
+          "gain_contribution": {
+            "point": 0.015625,
+            "ci": [
+              -0.015625,
+              0.046875
+            ],
+            "resamples": 8000
+          }
+        },
+        "same_order": {
+          "n": 3,
+          "gain_contribution": {
+            "point": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "resamples": 8000
+          }
+        },
+        "reversed": {
+          "n": 1,
+          "gain_contribution": {
+            "point": -0.0078125,
+            "ci": [
+              -0.0234375,
+              0.0
+            ],
+            "resamples": 8000
+          }
+        }
+      }
+    },
+    "both_successful": {
+      "n": 35,
+      "real": {
+        "point": -0.007142857142857143,
+        "ci": [
+          -0.04285714285714286,
+          0.02857142857142857
+        ],
+        "resamples": 8000
+      },
+      "common": {
+        "point": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "resamples": 8000
+      },
+      "real_minus_common": {
+        "point": -0.007142857142857143,
+        "ci": [
+          -0.04285714285714286,
+          0.02857142857142857
+        ],
+        "resamples": 8000
+      },
+      "cases": {
+        "both_tie": {
+          "n": 28,
+          "gain_contribution": {
+            "point": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "resamples": 8000
+          }
+        },
+        "initial_only": {
+          "n": 0,
+          "gain_contribution": {
+            "point": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "resamples": 8000
+          }
+        },
+        "searched_only": {
+          "n": 7,
+          "gain_contribution": {
+            "point": -0.007142857142857143,
+            "ci": [
+              -0.04285714285714286,
+              0.02857142857142857
+            ],
+            "resamples": 8000
+          }
+        },
+        "same_order": {
+          "n": 0,
+          "gain_contribution": {
+            "point": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "resamples": 8000
+          }
+        },
+        "reversed": {
+          "n": 0,
+          "gain_contribution": {
+            "point": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "resamples": 8000
+          }
+        }
+      }
+    }
+  },
+  "fitted": {
+    "all": {
+      "n": 64,
+      "real": {
+        "point": 0.02734375,
+        "ci": [
+          -0.01171875,
+          0.0625
+        ],
+        "resamples": 8000
+      },
+      "common": {
+        "point": 0.02734375,
+        "ci": [
+          0.0078125,
+          0.05078125
+        ],
+        "resamples": 8000
+      },
+      "real_minus_common": {
+        "point": 0.0,
+        "ci": [
+          -0.03125,
+          0.03515625
+        ],
+        "resamples": 8000
+      },
+      "cases": {
+        "both_tie": {
+          "n": 39,
+          "gain_contribution": {
+            "point": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "resamples": 8000
+          }
+        },
+        "initial_only": {
+          "n": 5,
+          "gain_contribution": {
+            "point": 0.01953125,
+            "ci": [
+              0.00390625,
+              0.03515625
+            ],
+            "resamples": 8000
+          }
+        },
+        "searched_only": {
+          "n": 16,
+          "gain_contribution": {
+            "point": 0.015625,
+            "ci": [
+              -0.015625,
+              0.046875
+            ],
+            "resamples": 8000
+          }
+        },
+        "same_order": {
+          "n": 3,
+          "gain_contribution": {
+            "point": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "resamples": 8000
+          }
+        },
+        "reversed": {
+          "n": 1,
+          "gain_contribution": {
+            "point": -0.0078125,
+            "ci": [
+              -0.0234375,
+              0.0
+            ],
+            "resamples": 8000
+          }
+        }
+      }
+    },
+    "both_successful": {
+      "n": 35,
+      "real": {
+        "point": -0.007142857142857143,
+        "ci": [
+          -0.04285714285714286,
+          0.02857142857142857
+        ],
+        "resamples": 8000
+      },
+      "common": {
+        "point": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "resamples": 8000
+      },
+      "real_minus_common": {
+        "point": -0.007142857142857143,
+        "ci": [
+          -0.04285714285714286,
+          0.02857142857142857
+        ],
+        "resamples": 8000
+      },
+      "cases": {
+        "both_tie": {
+          "n": 28,
+          "gain_contribution": {
+            "point": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "resamples": 8000
+          }
+        },
+        "initial_only": {
+          "n": 0,
+          "gain_contribution": {
+            "point": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "resamples": 8000
+          }
+        },
+        "searched_only": {
+          "n": 7,
+          "gain_contribution": {
+            "point": -0.007142857142857143,
+            "ci": [
+              -0.04285714285714286,
+              0.02857142857142857
+            ],
+            "resamples": 8000
+          }
+        },
+        "same_order": {
+          "n": 0,
+          "gain_contribution": {
+            "point": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "resamples": 8000
+          }
+        },
+        "reversed": {
+          "n": 0,
+          "gain_contribution": {
+            "point": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "resamples": 8000
+          }
+        }
+      }
+    }
+  },
+  "repetitions": {
+    "retention": {
+      "raw": {
+        "questions": 35,
+        "correct": [
+          4,
+          5
+        ],
+        "discordant": [
+          7,
+          10
+        ],
+        "both_agree": 4,
+        "both_reverse": 2,
+        "gain": {
+          "point": 0.007142857142857143,
+          "ci": [
+            -0.05,
+            0.07142857142857142
+          ],
+          "resamples": 8000
+        }
+      },
+      "fitted": {
+        "questions": 35,
+        "correct": [
+          5,
+          5
+        ],
+        "discordant": [
+          7,
+          10
+        ],
+        "both_agree": 4,
+        "both_reverse": 2,
+        "gain": {
+          "point": 0.02142857142857143,
+          "ci": [
+            -0.03571428571428571,
+            0.08571428571428572
+          ],
+          "resamples": 8000
+        }
+      }
+    },
+    "mixed": [
+      {
+        "task": "tworooms",
+        "episode": 514,
+        "advantage_of_original_success": [
+          -1,
+          -1,
+          -1
+        ],
+        "strict_empirical_reversal": false
+      },
+      {
+        "task": "tworooms",
+        "episode": 651,
+        "advantage_of_original_success": [
+          0,
+          0,
+          0
+        ],
+        "strict_empirical_reversal": false
+      },
+      {
+        "task": "tworooms",
+        "episode": 699,
+        "advantage_of_original_success": [
+          1,
+          0,
+          1
+        ],
+        "strict_empirical_reversal": true
+      },
+      {
+        "task": "reacher",
+        "episode": 514,
+        "advantage_of_original_success": [
+          0,
+          1,
+          1
+        ],
+        "strict_empirical_reversal": true
+      },
+      {
+        "task": "reacher",
+        "episode": 702,
+        "advantage_of_original_success": [
+          1,
+          0,
+          1
+        ],
+        "strict_empirical_reversal": true
+      },
+      {
+        "task": "pusht",
+        "episode": 808,
+        "advantage_of_original_success": [
+          0,
+          0,
+          0
+        ],
+        "strict_empirical_reversal": false
+      },
+      {
+        "task": "pusht",
+        "episode": 17170,
+        "advantage_of_original_success": [
+          0,
+          0,
+          0
+        ],
+        "strict_empirical_reversal": false
+      },
+      {
+        "task": "pusht",
+        "episode": 404,
+        "advantage_of_original_success": [
+          0,
+          0,
+          0
+        ],
+        "strict_empirical_reversal": false
+      },
+      {
+        "task": "pusht",
+        "episode": 18382,
+        "advantage_of_original_success": [
+          1,
+          1,
+          1
+        ],
+        "strict_empirical_reversal": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "n": 21,
+  "worlds": 169,
+  "with_alternative": 19,
+  "far_arm_flips": 11,
+  "far_winner_flips": 1,
+  "far_unique_queries": 1,
+  "any_arm_ambiguous": 22,
+  "any_winner_ambiguous": 1,
+  "any_queries": 1,
+  "repeat_same_pair": 0,
+  "repeat_fixed_winners": 0,
+  "seed_query_cases": [
+    0,
+    1
+  ],
+  "example": {
+    "q": 6,
+    "episode": 763,
+    "seed": 869767,
+    "worlds": [
+      {
+        "radius": 0.0,
+        "v": [
+          -0.1716208574141952,
+          -1.4909450429399091
+        ]
+      },
+      {
+        "radius": 2.0,
+        "v": [
+          -0.17162085741419508,
+          0.5090549570600909
+        ]
+      }
+    ],
+    "first": [
+      [
+        24,
+        0
+      ],
+      [
+        0,
+        10
+      ]
+    ],
+    "hash": "d4f3f8f9b58da15674f08b6c07e2cdde9b557dae05d8f8b0fd51dbb012b16b87"
+  }
+}

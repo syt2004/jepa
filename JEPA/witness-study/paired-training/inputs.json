@@ -1,0 +1,4388 @@
+[
+  {
+    "task": "tworooms",
+    "split": "timing",
+    "family": "wait",
+    "q": 0,
+    "episode": 699,
+    "group": 699,
+    "x": [
+      0.2697226365887962,
+      0.22267085892638197
+    ],
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "task": "tworooms",
+    "split": "timing",
+    "family": "wait",
+    "q": 1,
+    "episode": 533,
+    "group": 533,
+    "x": [
+      0.26601928574391814,
+      0.06162938094532311
+    ],
+    "fail": [
+      [
+        1,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "tworooms",
+    "split": "timing",
+    "family": "wait",
+    "q": 2,
+    "episode": 697,
+    "group": 697,
+    "x": [
+      0.35181699817509987,
+      0.3690189607648011
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "tworooms",
+    "split": "timing",
+    "family": "wait",
+    "q": 3,
+    "episode": 564,
+    "group": 564,
+    "x": [
+      0.1953910505821858,
+      0.1793257804175065
+    ],
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "task": "tworooms",
+    "split": "timing",
+    "family": "wait",
+    "q": 4,
+    "episode": 709,
+    "group": 709,
+    "x": [
+      0.33481534359589316,
+      0.2444004375574787
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "tworooms",
+    "split": "timing",
+    "family": "wait",
+    "q": 5,
+    "episode": 679,
+    "group": 679,
+    "x": [
+      0.33818033231167516,
+      0.2673520645954959
+    ],
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "task": "tworooms",
+    "split": "timing",
+    "family": "wait",
+    "q": 6,
+    "episode": 574,
+    "group": 574,
+    "x": [
+      0.19985384532219244,
+      0.23354097802659887
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "tworooms",
+    "split": "timing",
+    "family": "wait",
+    "q": 7,
+    "episode": 651,
+    "group": 651,
+    "x": [
+      0.18366655782085814,
+      0.15505951964604892
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "tworooms",
+    "split": "timing",
+    "family": "wait",
+    "q": 8,
+    "episode": 701,
+    "group": 701,
+    "x": [
+      0.16160731283305602,
+      0.14718034217030965
+    ],
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "task": "tworooms",
+    "split": "timing",
+    "family": "wait",
+    "q": 9,
+    "episode": 537,
+    "group": 537,
+    "x": [
+      0.1143272403466079,
+      0.10799797268175922
+    ],
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "task": "tworooms",
+    "split": "timing",
+    "family": "wait",
+    "q": 10,
+    "episode": 672,
+    "group": 672,
+    "x": [
+      0.3709486088528819,
+      0.3734362506592035
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "tworooms",
+    "split": "timing",
+    "family": "wait",
+    "q": 11,
+    "episode": 653,
+    "group": 653,
+    "x": [
+      0.27350245979408394,
+      0.2520476076823655
+    ],
+    "fail": [
+      [
+        1,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "tworooms",
+    "split": "timing",
+    "family": "wait",
+    "q": 12,
+    "episode": 633,
+    "group": 633,
+    "x": [
+      0.25081850453089655,
+      0.21325650759087536
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "tworooms",
+    "split": "timing",
+    "family": "wait",
+    "q": 13,
+    "episode": 525,
+    "group": 525,
+    "x": [
+      0.22905334383942286,
+      0.12535307592061537
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "tworooms",
+    "split": "timing",
+    "family": "wait",
+    "q": 14,
+    "episode": 723,
+    "group": 723,
+    "x": [
+      0.3090499032779711,
+      0.3265359991696873
+    ],
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "task": "tworooms",
+    "split": "timing",
+    "family": "wait",
+    "q": 15,
+    "episode": 656,
+    "group": 656,
+    "x": [
+      0.19548475057006273,
+      0.18875958105703802
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "tworooms",
+    "split": "replication",
+    "family": "wait",
+    "q": 0,
+    "episode": 961,
+    "group": 961,
+    "x": [
+      0.13211247641835133,
+      0.12317292976846925
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "tworooms",
+    "split": "replication",
+    "family": "wait",
+    "q": 1,
+    "episode": 776,
+    "group": 776,
+    "x": [
+      0.08146854976559802,
+      0.07596331877052515
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "tworooms",
+    "split": "replication",
+    "family": "wait",
+    "q": 2,
+    "episode": 929,
+    "group": 929,
+    "x": [
+      0.17096159107480582,
+      0.1763435231797222
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "tworooms",
+    "split": "replication",
+    "family": "wait",
+    "q": 3,
+    "episode": 810,
+    "group": 810,
+    "x": [
+      0.22444936053106507,
+      0.12461224163560988
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "tworooms",
+    "split": "replication",
+    "family": "wait",
+    "q": 4,
+    "episode": 975,
+    "group": 975,
+    "x": [
+      0.23786563366215727,
+      0.23844943218908396
+    ],
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "task": "tworooms",
+    "split": "replication",
+    "family": "wait",
+    "q": 5,
+    "episode": 924,
+    "group": 924,
+    "x": [
+      0.2802865381905546,
+      0.3076516554725977
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "tworooms",
+    "split": "replication",
+    "family": "wait",
+    "q": 6,
+    "episode": 950,
+    "group": 950,
+    "x": [
+      0.09709495305411943,
+      0.13660202633501267
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "tworooms",
+    "split": "replication",
+    "family": "wait",
+    "q": 7,
+    "episode": 902,
+    "group": 902,
+    "x": [
+      0.4852530814684088,
+      0.4274951491186984
+    ],
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "task": "tworooms",
+    "split": "replication",
+    "family": "wait",
+    "q": 8,
+    "episode": 939,
+    "group": 939,
+    "x": [
+      0.16745695502131727,
+      0.1355904594371351
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "tworooms",
+    "split": "replication",
+    "family": "wait",
+    "q": 9,
+    "episode": 817,
+    "group": 817,
+    "x": [
+      0.38638734745940334,
+      0.3800965940901227
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "tworooms",
+    "split": "replication",
+    "family": "wait",
+    "q": 10,
+    "episode": 913,
+    "group": 913,
+    "x": [
+      0.29409670539599064,
+      0.26838422202819456
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "tworooms",
+    "split": "replication",
+    "family": "wait",
+    "q": 11,
+    "episode": 957,
+    "group": 957,
+    "x": [
+      0.36418782200420735,
+      0.2768953407447686
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "tworooms",
+    "split": "replication",
+    "family": "wait",
+    "q": 12,
+    "episode": 960,
+    "group": 960,
+    "x": [
+      0.07278324961590518,
+      0.22348627971804771
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "tworooms",
+    "split": "replication",
+    "family": "wait",
+    "q": 13,
+    "episode": 934,
+    "group": 934,
+    "x": [
+      0.11562388399699328,
+      0.05263588459997114
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "tworooms",
+    "split": "replication",
+    "family": "wait",
+    "q": 14,
+    "episode": 845,
+    "group": 845,
+    "x": [
+      0.41176605212335055,
+      0.39000945120898145
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "tworooms",
+    "split": "replication",
+    "family": "wait",
+    "q": 15,
+    "episode": 985,
+    "group": 985,
+    "x": [
+      0.13995695967563873,
+      0.21354730303209946
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "tworooms",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 0,
+    "episode": 39,
+    "group": 39,
+    "x": [
+      0.37096577658243046,
+      0.13898119473325277
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "tworooms",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 2,
+    "episode": 25,
+    "group": 25,
+    "x": [
+      0.3772059978421854,
+      0.3071342123511101
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "task": "tworooms",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 3,
+    "episode": 115,
+    "group": 115,
+    "x": [
+      0.07601650835413033,
+      0.36448807784799075
+    ],
+    "fail": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "tworooms",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 4,
+    "episode": 108,
+    "group": 108,
+    "x": [
+      0.48101716205014505,
+      1.32382724803941
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "tworooms",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 5,
+    "episode": 190,
+    "group": 190,
+    "x": [
+      0.2613958156020177,
+      0.5884552023519124
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "tworooms",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 6,
+    "episode": 36,
+    "group": 36,
+    "x": [
+      0.1756531160629721,
+      1.1113631417592198
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "tworooms",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 7,
+    "episode": 85,
+    "group": 85,
+    "x": [
+      0.1769873936851727,
+      0.08309252695012549
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "tworooms",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 8,
+    "episode": 146,
+    "group": 146,
+    "x": [
+      0.22452882229843205,
+      0.20417262483657916
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "tworooms",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 9,
+    "episode": 130,
+    "group": 130,
+    "x": [
+      0.30661712380365475,
+      0.8640190844405435
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "tworooms",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 11,
+    "episode": 18,
+    "group": 18,
+    "x": [
+      0.29060556991958153,
+      0.4749439278030111
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "task": "tworooms",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 12,
+    "episode": 1,
+    "group": 1,
+    "x": [
+      0.2661688634530812,
+      0.3203005670382396
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "tworooms",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 13,
+    "episode": 68,
+    "group": 68,
+    "x": [
+      0.20606130402750597,
+      0.38733820153750503
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "tworooms",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 14,
+    "episode": 249,
+    "group": 249,
+    "x": [
+      0.43626976671169865,
+      0.2946910235580534
+    ],
+    "fail": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "task": "tworooms",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 15,
+    "episode": 61,
+    "group": 61,
+    "x": [
+      0.12040050892154479,
+      0.10647407242953195
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "tworooms",
+    "split": "probability",
+    "family": "transfer",
+    "q": 0,
+    "episode": 69,
+    "group": 69,
+    "x": [
+      0.18328448050194437,
+      0.42498804431638343
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "tworooms",
+    "split": "probability",
+    "family": "transfer",
+    "q": 1,
+    "episode": 186,
+    "group": 186,
+    "x": [
+      0.2769599876317293,
+      0.9577805654624683
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "tworooms",
+    "split": "probability",
+    "family": "transfer",
+    "q": 2,
+    "episode": 154,
+    "group": 154,
+    "x": [
+      0.16447727836369383,
+      0.3742063664837668
+    ],
+    "fail": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "task": "tworooms",
+    "split": "probability",
+    "family": "transfer",
+    "q": 4,
+    "episode": 99,
+    "group": 99,
+    "x": [
+      0.2527210945258274,
+      1.0661693536054024
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "tworooms",
+    "split": "probability",
+    "family": "transfer",
+    "q": 5,
+    "episode": 223,
+    "group": 223,
+    "x": [
+      0.23940319628742004,
+      0.2806002951070232
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "tworooms",
+    "split": "probability",
+    "family": "transfer",
+    "q": 6,
+    "episode": 73,
+    "group": 73,
+    "x": [
+      0.2558468610642329,
+      0.9025618992403476
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "tworooms",
+    "split": "probability",
+    "family": "transfer",
+    "q": 7,
+    "episode": 74,
+    "group": 74,
+    "x": [
+      0.539405838831658,
+      1.0422885845685723
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "tworooms",
+    "split": "probability",
+    "family": "transfer",
+    "q": 8,
+    "episode": 24,
+    "group": 24,
+    "x": [
+      0.44232097028844,
+      1.2252374890960187
+    ],
+    "fail": [
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "tworooms",
+    "split": "probability",
+    "family": "transfer",
+    "q": 10,
+    "episode": 34,
+    "group": 34,
+    "x": [
+      0.2793791699345344,
+      0.8016506807946905
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "tworooms",
+    "split": "probability",
+    "family": "transfer",
+    "q": 11,
+    "episode": 129,
+    "group": 129,
+    "x": [
+      0.1183965381931965,
+      0.554984356379441
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "tworooms",
+    "split": "probability",
+    "family": "transfer",
+    "q": 12,
+    "episode": 145,
+    "group": 145,
+    "x": [
+      0.11586234600175233,
+      0.7045549713495896
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "tworooms",
+    "split": "probability",
+    "family": "transfer",
+    "q": 13,
+    "episode": 201,
+    "group": 201,
+    "x": [
+      0.147974289047078,
+      0.6284918226174911
+    ],
+    "fail": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "task": "tworooms",
+    "split": "probability",
+    "family": "transfer",
+    "q": 14,
+    "episode": 227,
+    "group": 227,
+    "x": [
+      0.2918720946099988,
+      0.9877183880786886
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "tworooms",
+    "split": "probability",
+    "family": "transfer",
+    "q": 15,
+    "episode": 103,
+    "group": 103,
+    "x": [
+      0.21721256017554103,
+      0.41032661106138657
+    ],
+    "fail": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "tworooms",
+    "split": "probability",
+    "family": "transfer",
+    "q": 16,
+    "episode": 149,
+    "group": 149,
+    "x": [
+      0.1655850661038282,
+      0.3539382553755795
+    ],
+    "fail": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "tworooms",
+    "split": "probability",
+    "family": "transfer",
+    "q": 17,
+    "episode": 182,
+    "group": 182,
+    "x": [
+      0.31278201995824,
+      0.7136994392854633
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "tworooms",
+    "split": "probability",
+    "family": "transfer",
+    "q": 18,
+    "episode": 246,
+    "group": 246,
+    "x": [
+      0.41589411521997266,
+      1.2269016390914318
+    ],
+    "fail": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "tworooms",
+    "split": "probability",
+    "family": "transfer",
+    "q": 19,
+    "episode": 179,
+    "group": 179,
+    "x": [
+      0.2661776824902536,
+      0.7298874268618215
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "reacher",
+    "split": "timing",
+    "family": "wait",
+    "q": 1,
+    "episode": 533,
+    "group": 533,
+    "x": [
+      2.44990122897467,
+      2.342095682500925
+    ],
+    "fail": [
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "task": "reacher",
+    "split": "timing",
+    "family": "wait",
+    "q": 2,
+    "episode": 697,
+    "group": 697,
+    "x": [
+      1.7974562833073657,
+      1.819551170905969
+    ],
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "task": "reacher",
+    "split": "timing",
+    "family": "wait",
+    "q": 6,
+    "episode": 574,
+    "group": 574,
+    "x": [
+      0.6001276895585922,
+      1.0906499641393423
+    ],
+    "fail": [
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "task": "reacher",
+    "split": "timing",
+    "family": "wait",
+    "q": 7,
+    "episode": 651,
+    "group": 651,
+    "x": [
+      0.5631614956252603,
+      0.7638498493163847
+    ],
+    "fail": [
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "task": "reacher",
+    "split": "replication",
+    "family": "wait",
+    "q": 3,
+    "episode": 810,
+    "group": 810,
+    "x": [
+      1.1969592168651075,
+      0.9885625972248124
+    ],
+    "fail": [
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "task": "reacher",
+    "split": "replication",
+    "family": "wait",
+    "q": 4,
+    "episode": 975,
+    "group": 975,
+    "x": [
+      1.7501527930892142,
+      1.5228385557509365
+    ],
+    "fail": [
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "task": "reacher",
+    "split": "replication",
+    "family": "wait",
+    "q": 9,
+    "episode": 817,
+    "group": 817,
+    "x": [
+      0.23914209907041797,
+      0.6333097689415254
+    ],
+    "fail": [
+      [
+        1,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "reacher",
+    "split": "replication",
+    "family": "wait",
+    "q": 11,
+    "episode": 957,
+    "group": 957,
+    "x": [
+      0.3959411294661378,
+      0.14179770057402868
+    ],
+    "fail": [
+      [
+        1,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "reacher",
+    "split": "replication",
+    "family": "wait",
+    "q": 15,
+    "episode": 985,
+    "group": 985,
+    "x": [
+      0.5235487428861239,
+      0.2448041156457089
+    ],
+    "fail": [
+      [
+        1,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "reacher",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 0,
+    "episode": 39,
+    "group": 39,
+    "x": [
+      1.625456620550668,
+      1.4525760165970394
+    ],
+    "fail": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "task": "reacher",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 2,
+    "episode": 25,
+    "group": 25,
+    "x": [
+      0.9445698940650085,
+      1.215814564948694
+    ],
+    "fail": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "task": "reacher",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 4,
+    "episode": 108,
+    "group": 108,
+    "x": [
+      2.1975852761713495,
+      2.4324655467058824
+    ],
+    "fail": [
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "task": "reacher",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 6,
+    "episode": 36,
+    "group": 36,
+    "x": [
+      1.933900780843939,
+      1.9036600463805842
+    ],
+    "fail": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "task": "reacher",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 7,
+    "episode": 85,
+    "group": 85,
+    "x": [
+      2.271300787455688,
+      2.323650659890549
+    ],
+    "fail": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "task": "reacher",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 15,
+    "episode": 61,
+    "group": 61,
+    "x": [
+      1.6462550057682355,
+      1.503944648490114
+    ],
+    "fail": [
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "task": "reacher",
+    "split": "probability",
+    "family": "transfer",
+    "q": 0,
+    "episode": 69,
+    "group": 69,
+    "x": [
+      0.682700505893561,
+      0.257452837119492
+    ],
+    "fail": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "task": "reacher",
+    "split": "probability",
+    "family": "transfer",
+    "q": 2,
+    "episode": 154,
+    "group": 154,
+    "x": [
+      0.663447539880716,
+      0.396269178250927
+    ],
+    "fail": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "reacher",
+    "split": "probability",
+    "family": "transfer",
+    "q": 4,
+    "episode": 99,
+    "group": 99,
+    "x": [
+      0.4397447507895981,
+      0.28623707354117706
+    ],
+    "fail": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "task": "reacher",
+    "split": "probability",
+    "family": "transfer",
+    "q": 10,
+    "episode": 34,
+    "group": 34,
+    "x": [
+      1.878800093748667,
+      1.7358850759712272
+    ],
+    "fail": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "task": "reacher",
+    "split": "probability",
+    "family": "transfer",
+    "q": 14,
+    "episode": 227,
+    "group": 227,
+    "x": [
+      2.9771681875187603,
+      2.498571494584744
+    ],
+    "fail": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "task": "reacher",
+    "split": "probability",
+    "family": "transfer",
+    "q": 17,
+    "episode": 182,
+    "group": 182,
+    "x": [
+      0.6423214313304823,
+      0.8991977049908271
+    ],
+    "fail": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "task": "pusht",
+    "split": "timing",
+    "family": "wait",
+    "q": 0,
+    "episode": 17776,
+    "group": 176,
+    "x": [
+      0.39886253027051466,
+      0.43675732569869
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "pusht",
+    "split": "timing",
+    "family": "wait",
+    "q": 1,
+    "episode": 808,
+    "group": 8,
+    "x": [
+      0.27667008840289475,
+      0.18294134368486942
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "pusht",
+    "split": "timing",
+    "family": "wait",
+    "q": 2,
+    "episode": 8484,
+    "group": 84,
+    "x": [
+      0.358850375353276,
+      0.35851119009096927
+    ],
+    "fail": [
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "task": "pusht",
+    "split": "timing",
+    "family": "wait",
+    "q": 3,
+    "episode": 1010,
+    "group": 10,
+    "x": [
+      0.39210325107660554,
+      0.312667325126146
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "pusht",
+    "split": "timing",
+    "family": "wait",
+    "q": 4,
+    "episode": 13837,
+    "group": 137,
+    "x": [
+      0.3190985202076052,
+      0.39779319950929876
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "pusht",
+    "split": "timing",
+    "family": "wait",
+    "q": 5,
+    "episode": 12120,
+    "group": 120,
+    "x": [
+      0.5149898919315564,
+      0.3583574822311983
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "pusht",
+    "split": "timing",
+    "family": "wait",
+    "q": 6,
+    "episode": 2323,
+    "group": 23,
+    "x": [
+      0.44690593637057696,
+      0.2706403989644233
+    ],
+    "fail": [
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "task": "pusht",
+    "split": "timing",
+    "family": "wait",
+    "q": 7,
+    "episode": 13534,
+    "group": 134,
+    "x": [
+      0.2641006793416221,
+      0.1869865999704828
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "pusht",
+    "split": "timing",
+    "family": "wait",
+    "q": 8,
+    "episode": 9696,
+    "group": 96,
+    "x": [
+      0.20173786293943485,
+      0.34605361413718283
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "pusht",
+    "split": "timing",
+    "family": "wait",
+    "q": 9,
+    "episode": 606,
+    "group": 6,
+    "x": [
+      0.14680997988858557,
+      0.342428367389857
+    ],
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "task": "pusht",
+    "split": "timing",
+    "family": "wait",
+    "q": 10,
+    "episode": 5555,
+    "group": 55,
+    "x": [
+      0.2909242374448211,
+      0.49889018340117464
+    ],
+    "fail": [
+      [
+        1,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "pusht",
+    "split": "timing",
+    "family": "wait",
+    "q": 11,
+    "episode": 7272,
+    "group": 72,
+    "x": [
+      0.6364335595613445,
+      0.36748785614488955
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "pusht",
+    "split": "timing",
+    "family": "wait",
+    "q": 12,
+    "episode": 3131,
+    "group": 31,
+    "x": [
+      0.3718594722706983,
+      0.41850360544526766
+    ],
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "task": "pusht",
+    "split": "timing",
+    "family": "wait",
+    "q": 13,
+    "episode": 505,
+    "group": 5,
+    "x": [
+      0.16524466498030552,
+      0.16488341698039563
+    ],
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "task": "pusht",
+    "split": "timing",
+    "family": "wait",
+    "q": 14,
+    "episode": 17372,
+    "group": 172,
+    "x": [
+      0.48431560214084923,
+      0.34368723944634216
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "pusht",
+    "split": "timing",
+    "family": "wait",
+    "q": 15,
+    "episode": 3333,
+    "group": 33,
+    "x": [
+      0.17214759343374336,
+      0.3943262169682583
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "pusht",
+    "split": "replication",
+    "family": "wait",
+    "q": 0,
+    "episode": 4545,
+    "group": 45,
+    "x": [
+      0.23903987996700318,
+      0.4007467250408826
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "pusht",
+    "split": "replication",
+    "family": "wait",
+    "q": 1,
+    "episode": 1111,
+    "group": 11,
+    "x": [
+      0.3336464508095837,
+      0.36669192935299516
+    ],
+    "fail": [
+      [
+        1,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "pusht",
+    "split": "replication",
+    "family": "wait",
+    "q": 2,
+    "episode": 7676,
+    "group": 76,
+    "x": [
+      0.3233539927863786,
+      0.3183359043349995
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "pusht",
+    "split": "replication",
+    "family": "wait",
+    "q": 3,
+    "episode": 2727,
+    "group": 27,
+    "x": [
+      0.3644704850553268,
+      0.42182230015401007
+    ],
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "task": "pusht",
+    "split": "replication",
+    "family": "wait",
+    "q": 4,
+    "episode": 7979,
+    "group": 79,
+    "x": [
+      0.0870947058985813,
+      0.1004234206066604
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "pusht",
+    "split": "replication",
+    "family": "wait",
+    "q": 5,
+    "episode": 16968,
+    "group": 168,
+    "x": [
+      0.28144303316769753,
+      0.3153749272569055
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "pusht",
+    "split": "replication",
+    "family": "wait",
+    "q": 6,
+    "episode": 13231,
+    "group": 131,
+    "x": [
+      0.3669688595805759,
+      0.256562918230314
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "pusht",
+    "split": "replication",
+    "family": "wait",
+    "q": 7,
+    "episode": 9898,
+    "group": 98,
+    "x": [
+      0.6576644721476512,
+      0.3827810943343766
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "pusht",
+    "split": "replication",
+    "family": "wait",
+    "q": 8,
+    "episode": 10807,
+    "group": 107,
+    "x": [
+      0.3890013320317306,
+      0.3448219908308124
+    ],
+    "fail": [
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "task": "pusht",
+    "split": "replication",
+    "family": "wait",
+    "q": 9,
+    "episode": 3030,
+    "group": 30,
+    "x": [
+      0.4261048585201255,
+      0.5259335764522124
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "pusht",
+    "split": "replication",
+    "family": "wait",
+    "q": 10,
+    "episode": 16463,
+    "group": 163,
+    "x": [
+      0.24846281663744454,
+      0.20239748106617736
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "pusht",
+    "split": "replication",
+    "family": "wait",
+    "q": 11,
+    "episode": 4040,
+    "group": 40,
+    "x": [
+      0.30499596280143837,
+      0.5694461070114205
+    ],
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "task": "pusht",
+    "split": "replication",
+    "family": "wait",
+    "q": 12,
+    "episode": 12625,
+    "group": 125,
+    "x": [
+      0.14066958003671934,
+      0.2556258961195935
+    ],
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "task": "pusht",
+    "split": "replication",
+    "family": "wait",
+    "q": 13,
+    "episode": 14140,
+    "group": 140,
+    "x": [
+      0.16561366834581104,
+      0.1293867689006846
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "pusht",
+    "split": "replication",
+    "family": "wait",
+    "q": 14,
+    "episode": 17069,
+    "group": 169,
+    "x": [
+      0.6597613501762152,
+      0.6523084147113921
+    ],
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "task": "pusht",
+    "split": "replication",
+    "family": "wait",
+    "q": 15,
+    "episode": 8282,
+    "group": 82,
+    "x": [
+      0.19904559364695076,
+      0.22994371295363628
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "pusht",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 0,
+    "episode": 14242,
+    "group": 141,
+    "x": [
+      0.2554894620665423,
+      0.31481163134940726
+    ],
+    "fail": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "task": "pusht",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 1,
+    "episode": 14258,
+    "group": 141,
+    "x": [
+      0.5565718055876109,
+      0.7291339267427143
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "pusht",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 2,
+    "episode": 7150,
+    "group": 70,
+    "x": [
+      0.336352019747536,
+      0.23299840174546604
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "pusht",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 3,
+    "episode": 7142,
+    "group": 70,
+    "x": [
+      0.24438909088466457,
+      0.4271403094012845
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "pusht",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 4,
+    "episode": 3232,
+    "group": 32,
+    "x": [
+      0.4903212199931694,
+      0.521880674687011
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "pusht",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 5,
+    "episode": 1762,
+    "group": 17,
+    "x": [
+      0.40117818617806783,
+      0.35150456482668113
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "pusht",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 6,
+    "episode": 3509,
+    "group": 34,
+    "x": [
+      0.3098673197617649,
+      0.4953117184947115
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "pusht",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 7,
+    "episode": 6301,
+    "group": 62,
+    "x": [
+      0.6291139312119015,
+      0.4670789228212668
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "pusht",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 9,
+    "episode": 17545,
+    "group": 173,
+    "x": [
+      0.4665477597070776,
+      0.6643255834800598
+    ],
+    "fail": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "task": "pusht",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 10,
+    "episode": 6268,
+    "group": 62,
+    "x": [
+      0.6042054376812855,
+      0.18685606904980354
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "pusht",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 12,
+    "episode": 3442,
+    "group": 34,
+    "x": [
+      0.28676839547797667,
+      0.2765273758387445
+    ],
+    "fail": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "pusht",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 13,
+    "episode": 2618,
+    "group": 25,
+    "x": [
+      0.29132203424689945,
+      0.21464793708699756
+    ],
+    "fail": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "pusht",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 15,
+    "episode": 16920,
+    "group": 167,
+    "x": [
+      0.1847389857342214,
+      0.376179799960934
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "pusht",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 17,
+    "episode": 3271,
+    "group": 32,
+    "x": [
+      0.29285200233417574,
+      0.523564964410134
+    ],
+    "fail": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "task": "pusht",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 19,
+    "episode": 17497,
+    "group": 173,
+    "x": [
+      0.08138373192992872,
+      0.9449218533967593
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "task": "pusht",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 24,
+    "episode": 1768,
+    "group": 17,
+    "x": [
+      0.15198475459920446,
+      0.3126193972565536
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "pusht",
+    "split": "probability",
+    "family": "transfer",
+    "q": 2,
+    "episode": 15655,
+    "group": 155,
+    "x": [
+      0.2899252968146443,
+      0.3493178681178704
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "pusht",
+    "split": "probability",
+    "family": "transfer",
+    "q": 3,
+    "episode": 14948,
+    "group": 148,
+    "x": [
+      0.5288390663570961,
+      0.3731667901209532
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "pusht",
+    "split": "probability",
+    "family": "transfer",
+    "q": 5,
+    "episode": 15857,
+    "group": 157,
+    "x": [
+      0.12385942124386425,
+      0.3664938367168513
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "pusht",
+    "split": "probability",
+    "family": "transfer",
+    "q": 6,
+    "episode": 4646,
+    "group": 46,
+    "x": [
+      0.1802761736911249,
+      0.633317949098501
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "pusht",
+    "split": "probability",
+    "family": "transfer",
+    "q": 10,
+    "episode": 2424,
+    "group": 24,
+    "x": [
+      0.3177598459140004,
+      0.3209378996888076
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "task": "pusht",
+    "split": "probability",
+    "family": "transfer",
+    "q": 13,
+    "episode": 14443,
+    "group": 143,
+    "x": [
+      0.4322957177377164,
+      0.39339788479388066
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "pusht",
+    "split": "probability",
+    "family": "transfer",
+    "q": 16,
+    "episode": 9999,
+    "group": 99,
+    "x": [
+      0.21873427910227858,
+      0.8490696147529265
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "pusht",
+    "split": "probability",
+    "family": "transfer",
+    "q": 19,
+    "episode": 11716,
+    "group": 116,
+    "x": [
+      0.2743297318744942,
+      0.5451652644416638
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "cube",
+    "split": "timing",
+    "family": "wait",
+    "q": 0,
+    "episode": 699,
+    "group": 699,
+    "x": [
+      0.5587939241174356,
+      0.3284570636934278
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "cube",
+    "split": "timing",
+    "family": "wait",
+    "q": 1,
+    "episode": 533,
+    "group": 533,
+    "x": [
+      0.21737724422624569,
+      0.14648042220690854
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "cube",
+    "split": "timing",
+    "family": "wait",
+    "q": 2,
+    "episode": 697,
+    "group": 697,
+    "x": [
+      0.18683712414435558,
+      0.19281670018398703
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "cube",
+    "split": "timing",
+    "family": "wait",
+    "q": 3,
+    "episode": 564,
+    "group": 564,
+    "x": [
+      0.1538207875233299,
+      0.0646877343548114
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "cube",
+    "split": "timing",
+    "family": "wait",
+    "q": 4,
+    "episode": 709,
+    "group": 709,
+    "x": [
+      0.850389049510811,
+      0.46559250811972736
+    ],
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "task": "cube",
+    "split": "timing",
+    "family": "wait",
+    "q": 5,
+    "episode": 679,
+    "group": 679,
+    "x": [
+      0.42168744144113784,
+      0.23426588267323437
+    ],
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "task": "cube",
+    "split": "timing",
+    "family": "wait",
+    "q": 6,
+    "episode": 574,
+    "group": 574,
+    "x": [
+      0.5923938535350441,
+      0.09189096316754528
+    ],
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "task": "cube",
+    "split": "timing",
+    "family": "wait",
+    "q": 7,
+    "episode": 651,
+    "group": 651,
+    "x": [
+      0.5662987742601544,
+      0.502044275259977
+    ],
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "task": "cube",
+    "split": "timing",
+    "family": "wait",
+    "q": 8,
+    "episode": 701,
+    "group": 701,
+    "x": [
+      0.11369642002212219,
+      0.13697324685561654
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "cube",
+    "split": "timing",
+    "family": "wait",
+    "q": 9,
+    "episode": 537,
+    "group": 537,
+    "x": [
+      0.6147410629609035,
+      0.249473404215287
+    ],
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "task": "cube",
+    "split": "timing",
+    "family": "wait",
+    "q": 10,
+    "episode": 672,
+    "group": 672,
+    "x": [
+      0.6838650505536812,
+      0.32323565235455604
+    ],
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "task": "cube",
+    "split": "timing",
+    "family": "wait",
+    "q": 11,
+    "episode": 653,
+    "group": 653,
+    "x": [
+      1.0370182077380061,
+      0.5348685664645256
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "cube",
+    "split": "timing",
+    "family": "wait",
+    "q": 12,
+    "episode": 633,
+    "group": 633,
+    "x": [
+      0.25287568757831597,
+      0.465528560373462
+    ],
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "task": "cube",
+    "split": "timing",
+    "family": "wait",
+    "q": 13,
+    "episode": 525,
+    "group": 525,
+    "x": [
+      0.8040273312315257,
+      0.22372056835086876
+    ],
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "task": "cube",
+    "split": "timing",
+    "family": "wait",
+    "q": 14,
+    "episode": 723,
+    "group": 723,
+    "x": [
+      0.3493359330948895,
+      0.11794248722196259
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "cube",
+    "split": "timing",
+    "family": "wait",
+    "q": 15,
+    "episode": 656,
+    "group": 656,
+    "x": [
+      0.2000748232359706,
+      0.22885325708877582
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "cube",
+    "split": "replication",
+    "family": "wait",
+    "q": 0,
+    "episode": 961,
+    "group": 961,
+    "x": [
+      0.16231486061596762,
+      0.12109011984720203
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "cube",
+    "split": "replication",
+    "family": "wait",
+    "q": 1,
+    "episode": 776,
+    "group": 776,
+    "x": [
+      0.5033133002101847,
+      0.2131079233113994
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "cube",
+    "split": "replication",
+    "family": "wait",
+    "q": 2,
+    "episode": 929,
+    "group": 929,
+    "x": [
+      0.09787497360243963,
+      0.12599707077445851
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "cube",
+    "split": "replication",
+    "family": "wait",
+    "q": 3,
+    "episode": 810,
+    "group": 810,
+    "x": [
+      0.5233668793951036,
+      0.11506540394333009
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "cube",
+    "split": "replication",
+    "family": "wait",
+    "q": 4,
+    "episode": 975,
+    "group": 975,
+    "x": [
+      0.5695895011492209,
+      0.6621965053221773
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "cube",
+    "split": "replication",
+    "family": "wait",
+    "q": 5,
+    "episode": 924,
+    "group": 924,
+    "x": [
+      0.2210707262429113,
+      0.3246910705603038
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "cube",
+    "split": "replication",
+    "family": "wait",
+    "q": 6,
+    "episode": 950,
+    "group": 950,
+    "x": [
+      0.29282434393461293,
+      0.25218699308455506
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "cube",
+    "split": "replication",
+    "family": "wait",
+    "q": 7,
+    "episode": 902,
+    "group": 902,
+    "x": [
+      0.10464329340622795,
+      0.07326103459810294
+    ],
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "task": "cube",
+    "split": "replication",
+    "family": "wait",
+    "q": 8,
+    "episode": 939,
+    "group": 939,
+    "x": [
+      0.5292926314734349,
+      0.27622520062059625
+    ],
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "task": "cube",
+    "split": "replication",
+    "family": "wait",
+    "q": 9,
+    "episode": 817,
+    "group": 817,
+    "x": [
+      0.2370141442278413,
+      0.37432305487369383
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "cube",
+    "split": "replication",
+    "family": "wait",
+    "q": 10,
+    "episode": 913,
+    "group": 913,
+    "x": [
+      0.7513577242453111,
+      0.24389595595470717
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "cube",
+    "split": "replication",
+    "family": "wait",
+    "q": 11,
+    "episode": 957,
+    "group": 957,
+    "x": [
+      0.11979709559556424,
+      0.12040206741891207
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "cube",
+    "split": "replication",
+    "family": "wait",
+    "q": 12,
+    "episode": 960,
+    "group": 960,
+    "x": [
+      0.14829407955322102,
+      0.22682423264713233
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "cube",
+    "split": "replication",
+    "family": "wait",
+    "q": 13,
+    "episode": 934,
+    "group": 934,
+    "x": [
+      0.07720273566611352,
+      0.1318503494689831
+    ],
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "task": "cube",
+    "split": "replication",
+    "family": "wait",
+    "q": 14,
+    "episode": 845,
+    "group": 845,
+    "x": [
+      0.10246551641438895,
+      0.07176577572077429
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "cube",
+    "split": "replication",
+    "family": "wait",
+    "q": 15,
+    "episode": 985,
+    "group": 985,
+    "x": [
+      0.16346158401189423,
+      0.16492568289570156
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "cube",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 0,
+    "episode": 39,
+    "group": 39,
+    "x": [
+      0.2633333881487147,
+      0.13980909792091062
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "cube",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 1,
+    "episode": 251,
+    "group": 251,
+    "x": [
+      0.2261115709731876,
+      0.45937475177216996
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "cube",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 2,
+    "episode": 25,
+    "group": 25,
+    "x": [
+      0.36901380939529665,
+      0.17447259037738666
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "cube",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 3,
+    "episode": 115,
+    "group": 115,
+    "x": [
+      0.10851752825055566,
+      0.12436253532424082
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "cube",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 4,
+    "episode": 108,
+    "group": 108,
+    "x": [
+      0.18772705956747582,
+      0.20733178874490096
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "cube",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 5,
+    "episode": 190,
+    "group": 190,
+    "x": [
+      0.08871894342694804,
+      0.14328460711210028
+    ],
+    "fail": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "cube",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 6,
+    "episode": 36,
+    "group": 36,
+    "x": [
+      0.20785529786151716,
+      0.17503646934771785
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "cube",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 7,
+    "episode": 85,
+    "group": 85,
+    "x": [
+      0.09495315479236897,
+      0.12882879061030061
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "cube",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 8,
+    "episode": 146,
+    "group": 146,
+    "x": [
+      0.3680149696002892,
+      0.360312429074028
+    ],
+    "fail": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "cube",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 9,
+    "episode": 130,
+    "group": 130,
+    "x": [
+      0.19890475136706093,
+      0.20169679582754083
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "cube",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 10,
+    "episode": 165,
+    "group": 165,
+    "x": [
+      0.026918166304038513,
+      0.18239282884601768
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "cube",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 11,
+    "episode": 18,
+    "group": 18,
+    "x": [
+      0.2606110673034384,
+      0.2281354017874383
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "task": "cube",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 12,
+    "episode": 1,
+    "group": 1,
+    "x": [
+      0.07834676616312632,
+      0.10329514731290895
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "cube",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 13,
+    "episode": 68,
+    "group": 68,
+    "x": [
+      0.0689331498047592,
+      0.08790049742190804
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "cube",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 14,
+    "episode": 249,
+    "group": 249,
+    "x": [
+      0.13731267111911602,
+      0.11829177991143057
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "cube",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 15,
+    "episode": 61,
+    "group": 61,
+    "x": [
+      0.20672418433947323,
+      0.18947782342601185
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "cube",
+    "split": "probability",
+    "family": "transfer",
+    "q": 0,
+    "episode": 69,
+    "group": 69,
+    "x": [
+      0.22682250018692024,
+      0.36649612615710286
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "task": "cube",
+    "split": "probability",
+    "family": "transfer",
+    "q": 1,
+    "episode": 186,
+    "group": 186,
+    "x": [
+      0.32858428608730544,
+      1.4027765123901716
+    ],
+    "fail": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "task": "cube",
+    "split": "probability",
+    "family": "transfer",
+    "q": 2,
+    "episode": 154,
+    "group": 154,
+    "x": [
+      0.03381096829492625,
+      0.38989210717406103
+    ],
+    "fail": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "task": "cube",
+    "split": "probability",
+    "family": "transfer",
+    "q": 3,
+    "episode": 217,
+    "group": 217,
+    "x": [
+      0.24104902189687835,
+      0.5921193519968584
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "cube",
+    "split": "probability",
+    "family": "transfer",
+    "q": 4,
+    "episode": 99,
+    "group": 99,
+    "x": [
+      0.05999560706113287,
+      0.9618904782026035
+    ],
+    "fail": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "task": "cube",
+    "split": "probability",
+    "family": "transfer",
+    "q": 5,
+    "episode": 223,
+    "group": 223,
+    "x": [
+      0.11497413285490592,
+      1.2139454336394588
+    ],
+    "fail": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "task": "cube",
+    "split": "probability",
+    "family": "transfer",
+    "q": 6,
+    "episode": 73,
+    "group": 73,
+    "x": [
+      0.35120218581504614,
+      0.4015486300556611
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "cube",
+    "split": "probability",
+    "family": "transfer",
+    "q": 7,
+    "episode": 74,
+    "group": 74,
+    "x": [
+      0.08649227596376306,
+      1.483068814815463
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "task": "cube",
+    "split": "probability",
+    "family": "transfer",
+    "q": 8,
+    "episode": 24,
+    "group": 24,
+    "x": [
+      0.11499446315024105,
+      0.4334136931161428
+    ],
+    "fail": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "task": "cube",
+    "split": "probability",
+    "family": "transfer",
+    "q": 9,
+    "episode": 72,
+    "group": 72,
+    "x": [
+      0.12654233976283188,
+      1.4621842560832212
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "cube",
+    "split": "probability",
+    "family": "transfer",
+    "q": 10,
+    "episode": 34,
+    "group": 34,
+    "x": [
+      0.09299102469980625,
+      0.952274952234153
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "cube",
+    "split": "probability",
+    "family": "transfer",
+    "q": 11,
+    "episode": 129,
+    "group": 129,
+    "x": [
+      0.4595473976222552,
+      0.4509880575381998
+    ],
+    "fail": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "cube",
+    "split": "probability",
+    "family": "transfer",
+    "q": 12,
+    "episode": 145,
+    "group": 145,
+    "x": [
+      0.14850883748052415,
+      0.8349851951471002
+    ],
+    "fail": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "cube",
+    "split": "probability",
+    "family": "transfer",
+    "q": 13,
+    "episode": 201,
+    "group": 201,
+    "x": [
+      0.3505779871093485,
+      1.634798800596237
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "cube",
+    "split": "probability",
+    "family": "transfer",
+    "q": 14,
+    "episode": 227,
+    "group": 227,
+    "x": [
+      0.030775231664311006,
+      0.9919054946990375
+    ],
+    "fail": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "cube",
+    "split": "probability",
+    "family": "transfer",
+    "q": 15,
+    "episode": 103,
+    "group": 103,
+    "x": [
+      0.1676824291578422,
+      0.6006095623268709
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "cube",
+    "split": "probability",
+    "family": "transfer",
+    "q": 16,
+    "episode": 149,
+    "group": 149,
+    "x": [
+      0.0659956941206124,
+      0.21253257357706365
+    ],
+    "fail": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "task": "cube",
+    "split": "probability",
+    "family": "transfer",
+    "q": 17,
+    "episode": 182,
+    "group": 182,
+    "x": [
+      0.09485530634843092,
+      0.55454742126886
+    ],
+    "fail": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "cube",
+    "split": "probability",
+    "family": "transfer",
+    "q": 18,
+    "episode": 246,
+    "group": 246,
+    "x": [
+      0.20017925707854145,
+      0.4815147542158341
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "task": "cube",
+    "split": "probability",
+    "family": "transfer",
+    "q": 19,
+    "episode": 179,
+    "group": 179,
+    "x": [
+      0.07122596685509848,
+      0.6855731539818637
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  }
+]

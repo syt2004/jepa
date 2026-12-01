@@ -1,0 +1,1 @@
+{"n": 40, "changed": 24, "own": {"point": 0.1, "ci": [0.037500000000000006, 0.1625], "resamples": 8000}, "marginal": {"point": 0.05, "ci": [-0.025, 0.125], "resamples": 8000}, "own_minus_marginal": {"point": 0.05, "ci": [0.0, 0.125], "resamples": 8000}}

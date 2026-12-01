@@ -1,0 +1,470 @@
+{
+  "all": {
+    "n": 341,
+    "groups": 264,
+    "seeds": 566,
+    "discordant": 94,
+    "correct": 59,
+    "use_everywhere": {
+      "point": 0.02785923753665689,
+      "ci": [
+        0.008358029381965552,
+        0.04765480650246638
+      ],
+      "resamples": 8000
+    },
+    "use_on_high_half": {
+      "point": 0.015395894428152493,
+      "ci": [
+        0.004296476615997281,
+        0.032100776866637884
+      ],
+      "resamples": 8000
+    },
+    "targeted_over_random_coverage": {
+      "point": 0.0014662756598240474,
+      "ci": [
+        -0.005117334207953902,
+        0.013140140386234117
+      ],
+      "resamples": 8000
+    },
+    "high_minus_low_gain": {
+      "point": 0.005865102639296189,
+      "ci": [
+        -0.020469336831815607,
+        0.05256056154493647
+      ],
+      "resamples": 8000
+    }
+  },
+  "exclude_discovery_groups": {
+    "n": 261,
+    "groups": 224,
+    "seeds": 446,
+    "discordant": 70,
+    "correct": 44,
+    "use_everywhere": {
+      "point": 0.022988505747126436,
+      "ci": [
+        0.00196078431372549,
+        0.044573643410852716
+      ],
+      "resamples": 8000
+    },
+    "use_on_high_half": {
+      "point": 0.014367816091954023,
+      "ci": [
+        -0.00047709923664122136,
+        0.03160933516704683
+      ],
+      "resamples": 8000
+    },
+    "targeted_over_random_coverage": {
+      "point": 0.0028735632183908046,
+      "ci": [
+        -0.006655267106624127,
+        0.014367816091954023
+      ],
+      "resamples": 8000
+    },
+    "high_minus_low_gain": {
+      "point": 0.011494252873563218,
+      "ci": [
+        -0.02662106842649651,
+        0.05747126436781609
+      ],
+      "resamples": 8000
+    }
+  },
+  "equal-source": {
+    "n": 65,
+    "groups": 65,
+    "seeds": 130,
+    "discordant": 19,
+    "correct": 10,
+    "use_everywhere": {
+      "point": 0.0038461538461538464,
+      "ci": [
+        -0.03076923076923077,
+        0.04230769230769231
+      ],
+      "resamples": 8000
+    },
+    "use_on_high_half": {
+      "point": 0.0,
+      "ci": [
+        -0.026923076923076925,
+        0.026923076923076925
+      ],
+      "resamples": 8000
+    },
+    "targeted_over_random_coverage": {
+      "point": -0.0019230769230769232,
+      "ci": [
+        -0.021153846153846155,
+        0.01730769230769231
+      ],
+      "resamples": 8000
+    },
+    "high_minus_low_gain": {
+      "point": -0.007692307692307693,
+      "ci": [
+        -0.08461538461538462,
+        0.06923076923076923
+      ],
+      "resamples": 8000
+    }
+  },
+  "mean-edit": {
+    "n": 80,
+    "groups": 80,
+    "seeds": 160,
+    "discordant": 26,
+    "correct": 12,
+    "use_everywhere": {
+      "point": -0.00625,
+      "ci": [
+        -0.040625,
+        0.028125
+      ],
+      "resamples": 8000
+    },
+    "use_on_high_half": {
+      "point": -0.00625,
+      "ci": [
+        -0.025,
+        0.01875
+      ],
+      "resamples": 8000
+    },
+    "targeted_over_random_coverage": {
+      "point": -0.003125,
+      "ci": [
+        -0.0171875,
+        0.01875
+      ],
+      "resamples": 8000
+    },
+    "high_minus_low_gain": {
+      "point": -0.0125,
+      "ci": [
+        -0.06875,
+        0.075
+      ],
+      "resamples": 8000
+    }
+  },
+  "original-vs-rotated": {
+    "n": 76,
+    "groups": 76,
+    "seeds": 76,
+    "discordant": 10,
+    "correct": 8,
+    "use_everywhere": {
+      "point": 0.039473684210526314,
+      "ci": [
+        0.0,
+        0.07894736842105263
+      ],
+      "resamples": 8000
+    },
+    "use_on_high_half": {
+      "point": 0.01644736842105263,
+      "ci": [
+        -0.013157894736842105,
+        0.049342105263157895
+      ],
+      "resamples": 8000
+    },
+    "targeted_over_random_coverage": {
+      "point": -0.003289473684210526,
+      "ci": [
+        -0.023026315789473683,
+        0.016447368421052634
+      ],
+      "resamples": 8000
+    },
+    "high_minus_low_gain": {
+      "point": -0.013157894736842105,
+      "ci": [
+        -0.09210526315789473,
+        0.06578947368421054
+      ],
+      "resamples": 8000
+    }
+  },
+  "saturation": {
+    "n": 32,
+    "groups": 32,
+    "seeds": 64,
+    "discordant": 14,
+    "correct": 10,
+    "use_everywhere": {
+      "point": 0.046875,
+      "ci": [
+        -0.015625,
+        0.109375
+      ],
+      "resamples": 8000
+    },
+    "use_on_high_half": {
+      "point": 0.0546875,
+      "ci": [
+        -0.0078125,
+        0.0859375
+      ],
+      "resamples": 8000
+    },
+    "targeted_over_random_coverage": {
+      "point": 0.03125,
+      "ci": [
+        -0.015625,
+        0.05078125
+      ],
+      "resamples": 8000
+    },
+    "high_minus_low_gain": {
+      "point": 0.125,
+      "ci": [
+        -0.0625,
+        0.203125
+      ],
+      "resamples": 8000
+    }
+  },
+  "suffix-discovery": {
+    "n": 40,
+    "groups": 40,
+    "seeds": 40,
+    "discordant": 10,
+    "correct": 9,
+    "use_everywhere": {
+      "point": 0.1,
+      "ci": [
+        0.0375,
+        0.1625
+      ],
+      "resamples": 8000
+    },
+    "use_on_high_half": {
+      "point": 0.0375,
+      "ci": [
+        0.0,
+        0.1125
+      ],
+      "resamples": 8000
+    },
+    "targeted_over_random_coverage": {
+      "point": -0.012500000000000004,
+      "ci": [
+        -0.03125,
+        0.04375
+      ],
+      "resamples": 8000
+    },
+    "high_minus_low_gain": {
+      "point": -0.05000000000000002,
+      "ci": [
+        -0.125,
+        0.175
+      ],
+      "resamples": 8000
+    }
+  },
+  "suffix-repeat": {
+    "n": 48,
+    "groups": 48,
+    "seeds": 96,
+    "discordant": 15,
+    "correct": 10,
+    "use_everywhere": {
+      "point": 0.026041666666666668,
+      "ci": [
+        -0.015625,
+        0.06770833333333333
+      ],
+      "resamples": 8000
+    },
+    "use_on_high_half": {
+      "point": 0.026041666666666668,
+      "ci": [
+        -0.005208333333333333,
+        0.06770833333333333
+      ],
+      "resamples": 8000
+    },
+    "targeted_over_random_coverage": {
+      "point": 0.013020833333333334,
+      "ci": [
+        -0.002604166666666668,
+        0.0390625
+      ],
+      "resamples": 8000
+    },
+    "high_minus_low_gain": {
+      "point": 0.052083333333333336,
+      "ci": [
+        -0.010416666666666671,
+        0.15625
+      ],
+      "resamples": 8000
+    }
+  },
+  "tworooms": {
+    "n": 104,
+    "groups": 84,
+    "seeds": 176,
+    "discordant": 36,
+    "correct": 23,
+    "use_everywhere": {
+      "point": 0.040865384615384616,
+      "ci": [
+        0.0024027122641509446,
+        0.08177676295666948
+      ],
+      "resamples": 8000
+    },
+    "use_on_high_half": {
+      "point": 0.040865384615384616,
+      "ci": [
+        0.01146528356964137,
+        0.0691747572815534
+      ],
+      "resamples": 8000
+    },
+    "targeted_over_random_coverage": {
+      "point": 0.020432692307692308,
+      "ci": [
+        0.001157141946992863,
+        0.037259615384615384
+      ],
+      "resamples": 8000
+    },
+    "high_minus_low_gain": {
+      "point": 0.08173076923076923,
+      "ci": [
+        0.004628567787971452,
+        0.14903846153846154
+      ],
+      "resamples": 8000
+    }
+  },
+  "reacher": {
+    "n": 83,
+    "groups": 66,
+    "seeds": 143,
+    "discordant": 41,
+    "correct": 26,
+    "use_everywhere": {
+      "point": 0.04819277108433735,
+      "ci": [
+        -0.003048780487804878,
+        0.09944602272727252
+      ],
+      "resamples": 8000
+    },
+    "use_on_high_half": {
+      "point": 0.018072289156626505,
+      "ci": [
+        -0.007911392405063292,
+        0.06097560975609756
+      ],
+      "resamples": 8000
+    },
+    "targeted_over_random_coverage": {
+      "point": -0.006024096385542171,
+      "ci": [
+        -0.022865853658536585,
+        0.025569037513691117
+      ],
+      "resamples": 8000
+    },
+    "high_minus_low_gain": {
+      "point": -0.024096385542168683,
+      "ci": [
+        -0.09146341463414634,
+        0.10227615005476447
+      ],
+      "resamples": 8000
+    }
+  },
+  "pusht": {
+    "n": 63,
+    "groups": 44,
+    "seeds": 100,
+    "discordant": 6,
+    "correct": 5,
+    "use_everywhere": {
+      "point": 0.01984126984126984,
+      "ci": [
+        -0.008771929824561403,
+        0.04924242424242424
+      ],
+      "resamples": 8000
+    },
+    "use_on_high_half": {
+      "point": 0.0,
+      "ci": [
+        -0.020833333333333332,
+        0.0234375
+      ],
+      "resamples": 8000
+    },
+    "targeted_over_random_coverage": {
+      "point": -0.00992063492063492,
+      "ci": [
+        -0.024193548387096774,
+        0.0061475409836065555
+      ],
+      "resamples": 8000
+    },
+    "high_minus_low_gain": {
+      "point": -0.03968253968253968,
+      "ci": [
+        -0.0967741935483871,
+        0.024590163934426222
+      ],
+      "resamples": 8000
+    }
+  },
+  "cube": {
+    "n": 91,
+    "groups": 70,
+    "seeds": 147,
+    "discordant": 11,
+    "correct": 5,
+    "use_everywhere": {
+      "point": 0.0,
+      "ci": [
+        -0.023255813953488372,
+        0.023255813953488372
+      ],
+      "resamples": 8000
+    },
+    "use_on_high_half": {
+      "point": -0.005494505494505495,
+      "ci": [
+        -0.02134556123787044,
+        0.016666666666666666
+      ],
+      "resamples": 8000
+    },
+    "targeted_over_random_coverage": {
+      "point": -0.005494505494505495,
+      "ci": [
+        -0.014627659574468085,
+        0.008928571428571428
+      ],
+      "resamples": 8000
+    },
+    "high_minus_low_gain": {
+      "point": -0.02197802197802198,
+      "ci": [
+        -0.05851063829787234,
+        0.03571428571428571
+      ],
+      "resamples": 8000
+    }
+  }
+}

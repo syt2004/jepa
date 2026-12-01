@@ -1,0 +1,98 @@
+[
+  {
+    "original": {
+      "q": 0,
+      "episode": 39,
+      "seed": 742191,
+      "success": false,
+      "error": 3.4782327540167923
+    },
+    "reversed": {
+      "q": 0,
+      "episode": 39,
+      "seed": 742191,
+      "success": false,
+      "error": 4.717616543805931
+    }
+  },
+  {
+    "original": {
+      "q": 2,
+      "episode": 25,
+      "seed": 742193,
+      "success": false,
+      "error": 1.7759821483741436
+    },
+    "reversed": {
+      "q": 2,
+      "episode": 25,
+      "seed": 742193,
+      "success": false,
+      "error": 6.867720086988811
+    }
+  },
+  {
+    "original": {
+      "q": 4,
+      "episode": 108,
+      "seed": 742195,
+      "success": false,
+      "error": 2.579008851668476
+    },
+    "reversed": {
+      "q": 4,
+      "episode": 108,
+      "seed": 742195,
+      "success": false,
+      "error": 2.3565665552358883
+    }
+  },
+  {
+    "original": {
+      "q": 6,
+      "episode": 36,
+      "seed": 742197,
+      "success": false,
+      "error": 7.368599569612808
+    },
+    "reversed": {
+      "q": 6,
+      "episode": 36,
+      "seed": 742197,
+      "success": false,
+      "error": 6.771843362031005
+    }
+  },
+  {
+    "original": {
+      "q": 7,
+      "episode": 85,
+      "seed": 742198,
+      "success": false,
+      "error": 4.397645907503384
+    },
+    "reversed": {
+      "q": 7,
+      "episode": 85,
+      "seed": 742198,
+      "success": false,
+      "error": 4.7734330999461045
+    }
+  },
+  {
+    "original": {
+      "q": 15,
+      "episode": 61,
+      "seed": 742206,
+      "success": false,
+      "error": 2.6653594873476116
+    },
+    "reversed": {
+      "q": 15,
+      "episode": 61,
+      "seed": 742206,
+      "success": false,
+      "error": 1.2666029483792074
+    }
+  }
+]

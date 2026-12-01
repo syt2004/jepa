@@ -1,0 +1,3478 @@
+{
+  "probability": {
+    "n": 52,
+    "runs": 208,
+    "actual_only": 72,
+    "reflected_only": 13,
+    "old_flag_disagreement": 0,
+    "old_step_disagreement": 0,
+    "discordant": 23,
+    "ties": 8,
+    "correct": 13.5,
+    "metrics": {
+      "actual": {
+        "point": 0.8028846153846154,
+        "ci": [
+          0.7259615384615385,
+          0.8701923076923077
+        ],
+        "resamples": 8000
+      },
+      "reflected": {
+        "point": 0.5192307692307693,
+        "ci": [
+          0.4423076923076924,
+          0.5961538461538461
+        ],
+        "resamples": 8000
+      },
+      "actual_minus_reflected": {
+        "point": 0.28365384615384615,
+        "ci": [
+          0.19230769230769232,
+          0.3701923076923077
+        ],
+        "resamples": 8000
+      },
+      "sign_gain": {
+        "point": 0.024038461538461543,
+        "ci": [
+          -0.026442307692307692,
+          0.07692307692307693
+        ],
+        "resamples": 8000
+      },
+      "sign_over_actual": {
+        "point": -0.11778846153846155,
+        "ci": [
+          -0.1778846153846154,
+          -0.060096153846153855
+        ],
+        "resamples": 8000
+      },
+      "gain_track": {
+        "point": 0.019230769230769232,
+        "ci": [
+          -0.02884615384615385,
+          0.07211538461538461
+        ],
+        "resamples": 8000
+      },
+      "track_over_track": {
+        "point": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "resamples": 8000
+      },
+      "gain_opposite": {
+        "point": 0.004807692307692308,
+        "ci": [
+          -0.04326923076923077,
+          0.057692307692307696
+        ],
+        "resamples": 8000
+      },
+      "track_over_opposite": {
+        "point": 0.014423076923076924,
+        "ci": [
+          -0.038461538461538464,
+          0.0625
+        ],
+        "resamples": 8000
+      },
+      "gain_margin": {
+        "point": 0.004807692307692308,
+        "ci": [
+          -0.04326923076923077,
+          0.057692307692307696
+        ],
+        "resamples": 8000
+      },
+      "track_over_margin": {
+        "point": 0.014423076923076924,
+        "ci": [
+          -0.009615384615384616,
+          0.038461538461538464
+        ],
+        "resamples": 8000
+      },
+      "gain_image": {
+        "point": 0.019230769230769232,
+        "ci": [
+          -0.019230769230769232,
+          0.057692307692307696
+        ],
+        "resamples": 8000
+      },
+      "track_over_image": {
+        "point": 0.0,
+        "ci": [
+          -0.0625,
+          0.057692307692307696
+        ],
+        "resamples": 8000
+      },
+      "gain_line": {
+        "point": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "resamples": 8000
+      },
+      "track_over_line": {
+        "point": 0.019230769230769232,
+        "ci": [
+          -0.02884615384615385,
+          0.07211538461538461
+        ],
+        "resamples": 8000
+      },
+      "track_over_borrowed": {
+        "point": -0.001175875208382947,
+        "ci": [
+          -0.04858389832400572,
+          0.043329085050011894
+        ],
+        "resamples": 7998
+      }
+    },
+    "bounded": {
+      "runs": 208,
+      "changed_centers": 0,
+      "actual_only": 49,
+      "reverse_only": 13,
+      "actual_minus_reverse": {
+        "point": 0.17307692307692307,
+        "ci": [
+          0.10576923076923075,
+          0.2403846153846154
+        ],
+        "resamples": 8000
+      },
+      "energy_fraction": {
+        "point": 0.5351441786109413,
+        "ci": [
+          0.5099285588415747,
+          0.5610854538485793
+        ],
+        "resamples": 8000
+      }
+    },
+    "half": {
+      "rescued": 27,
+      "lost": 3,
+      "full_failed": 41,
+      "full_success": 167,
+      "metrics": {
+        "full": {
+          "point": 0.8028846153846154,
+          "ci": [
+            0.7259615384615385,
+            0.8701923076923077
+          ],
+          "resamples": 8000
+        },
+        "all_half": {
+          "point": 0.9182692307692307,
+          "ci": [
+            0.8798076923076923,
+            0.951923076923077
+          ],
+          "resamples": 8000
+        },
+        "random_half": {
+          "point": 0.8605769230769231,
+          "ci": [
+            0.8052884615384617,
+            0.9086538461538461
+          ],
+          "resamples": 8000
+        },
+        "track_over_random": {
+          "point": -0.002403846153846154,
+          "ci": [
+            -0.03125,
+            0.024038461538461543
+          ],
+          "resamples": 8000
+        },
+        "track_over_borrowed": {
+          "point": -0.012182960228625863,
+          "ci": [
+            -0.04143322970002779,
+            0.007227505923084479
+          ],
+          "resamples": 7998
+        },
+        "image_over_random": {
+          "point": 0.014423076923076924,
+          "ci": [
+            -0.007211538461538462,
+            0.038461538461538464
+          ],
+          "resamples": 8000
+        },
+        "margin_over_random": {
+          "point": -0.004807692307692308,
+          "ci": [
+            -0.03125,
+            0.021634615384615384
+          ],
+          "resamples": 8000
+        }
+      }
+    },
+    "tasks": {
+      "cube": {
+        "n": 20,
+        "runs": 80,
+        "actual_only": 18,
+        "reflected_only": 2,
+        "old_flag_disagreement": 0,
+        "old_step_disagreement": 0,
+        "discordant": 7,
+        "ties": 6,
+        "correct": 6.0,
+        "metrics": {
+          "actual": {
+            "point": 0.8125,
+            "ci": [
+              0.6625000000000001,
+              0.9375
+            ],
+            "resamples": 8000
+          },
+          "reflected": {
+            "point": 0.6125,
+            "ci": [
+              0.5,
+              0.725
+            ],
+            "resamples": 8000
+          },
+          "actual_minus_reflected": {
+            "point": 0.2,
+            "ci": [
+              0.1,
+              0.2878124999999955
+            ],
+            "resamples": 8000
+          },
+          "sign_gain": {
+            "point": 0.05625000000000001,
+            "ci": [
+              -0.006249999999999999,
+              0.11875000000000001
+            ],
+            "resamples": 8000
+          },
+          "sign_over_actual": {
+            "point": -0.04375000000000001,
+            "ci": [
+              -0.11875000000000001,
+              0.024999999999999998
+            ],
+            "resamples": 8000
+          },
+          "gain_track": {
+            "point": 0.06250000000000001,
+            "ci": [
+              0.0,
+              0.13781249999999545
+            ],
+            "resamples": 8000
+          },
+          "track_over_track": {
+            "point": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "resamples": 8000
+          },
+          "gain_opposite": {
+            "point": 0.037500000000000006,
+            "ci": [
+              -0.0375,
+              0.125
+            ],
+            "resamples": 8000
+          },
+          "track_over_opposite": {
+            "point": 0.025,
+            "ci": [
+              0.0,
+              0.075
+            ],
+            "resamples": 8000
+          },
+          "gain_margin": {
+            "point": 0.06250000000000001,
+            "ci": [
+              0.0,
+              0.13781249999999545
+            ],
+            "resamples": 8000
+          },
+          "track_over_margin": {
+            "point": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "resamples": 8000
+          },
+          "gain_image": {
+            "point": 0.025,
+            "ci": [
+              -0.025,
+              0.0875
+            ],
+            "resamples": 8000
+          },
+          "track_over_image": {
+            "point": 0.037500000000000006,
+            "ci": [
+              -0.049999999999999996,
+              0.125
+            ],
+            "resamples": 8000
+          },
+          "gain_line": {
+            "point": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "resamples": 8000
+          },
+          "track_over_line": {
+            "point": 0.06250000000000001,
+            "ci": [
+              0.0,
+              0.13781249999999545
+            ],
+            "resamples": 8000
+          },
+          "track_over_borrowed": {
+            "point": 0.019736842105263157,
+            "ci": [
+              -0.002467105263157892,
+              0.051470588235294115
+            ],
+            "resamples": 8000
+          }
+        },
+        "bounded": {
+          "runs": 80,
+          "changed_centers": 0,
+          "actual_only": 21,
+          "reverse_only": 6,
+          "actual_minus_reverse": {
+            "point": 0.1875,
+            "ci": [
+              0.0625,
+              0.30000000000000004
+            ],
+            "resamples": 8000
+          },
+          "energy_fraction": {
+            "point": 0.6409438194159012,
+            "ci": [
+              0.5840986803686959,
+              0.700896980967933
+            ],
+            "resamples": 8000
+          }
+        },
+        "half": {
+          "rescued": 13,
+          "lost": 0,
+          "full_failed": 15,
+          "full_success": 65,
+          "metrics": {
+            "full": {
+              "point": 0.8125,
+              "ci": [
+                0.6625000000000001,
+                0.9375
+              ],
+              "resamples": 8000
+            },
+            "all_half": {
+              "point": 0.975,
+              "ci": [
+                0.9375,
+                1.0
+              ],
+              "resamples": 8000
+            },
+            "random_half": {
+              "point": 0.89375,
+              "ci": [
+                0.8,
+                0.96875
+              ],
+              "resamples": 8000
+            },
+            "track_over_random": {
+              "point": 0.03125000000000001,
+              "ci": [
+                -0.00625,
+                0.07500000000000001
+              ],
+              "resamples": 8000
+            },
+            "track_over_borrowed": {
+              "point": 0.009868421052631578,
+              "ci": [
+                -0.003289473684210526,
+                0.0268640350877193
+              ],
+              "resamples": 8000
+            },
+            "image_over_random": {
+              "point": 0.018750000000000003,
+              "ci": [
+                -0.006250000000000002,
+                0.05
+              ],
+              "resamples": 8000
+            },
+            "margin_over_random": {
+              "point": 0.03125000000000001,
+              "ci": [
+                -0.00625,
+                0.07500000000000001
+              ],
+              "resamples": 8000
+            }
+          }
+        }
+      },
+      "pusht": {
+        "n": 8,
+        "runs": 32,
+        "actual_only": 12,
+        "reflected_only": 0,
+        "old_flag_disagreement": 0,
+        "old_step_disagreement": 0,
+        "discordant": 1,
+        "ties": 1,
+        "correct": 0.5,
+        "metrics": {
+          "actual": {
+            "point": 0.96875,
+            "ci": [
+              0.90625,
+              1.0
+            ],
+            "resamples": 8000
+          },
+          "reflected": {
+            "point": 0.59375,
+            "ci": [
+              0.4375,
+              0.75
+            ],
+            "resamples": 8000
+          },
+          "actual_minus_reflected": {
+            "point": 0.375,
+            "ci": [
+              0.21875,
+              0.53125
+            ],
+            "resamples": 8000
+          },
+          "sign_gain": {
+            "point": 0.046875,
+            "ci": [
+              -0.0625,
+              0.15625
+            ],
+            "resamples": 8000
+          },
+          "sign_over_actual": {
+            "point": -0.140625,
+            "ci": [
+              -0.3125,
+              0.0
+            ],
+            "resamples": 8000
+          },
+          "gain_track": {
+            "point": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "resamples": 8000
+          },
+          "track_over_track": {
+            "point": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "resamples": 8000
+          },
+          "gain_opposite": {
+            "point": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "resamples": 8000
+          },
+          "track_over_opposite": {
+            "point": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "resamples": 8000
+          },
+          "gain_margin": {
+            "point": 0.03125,
+            "ci": [
+              0.0,
+              0.09375
+            ],
+            "resamples": 8000
+          },
+          "track_over_margin": {
+            "point": -0.03125,
+            "ci": [
+              -0.09375,
+              0.0
+            ],
+            "resamples": 8000
+          },
+          "gain_image": {
+            "point": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "resamples": 8000
+          },
+          "track_over_image": {
+            "point": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "resamples": 8000
+          },
+          "gain_line": {
+            "point": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "resamples": 8000
+          },
+          "track_over_line": {
+            "point": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "resamples": 8000
+          },
+          "track_over_borrowed": {
+            "point": -0.03125,
+            "ci": [
+              -0.09375,
+              0.0
+            ],
+            "resamples": 8000
+          }
+        },
+        "bounded": {
+          "runs": 32,
+          "changed_centers": 0,
+          "actual_only": 12,
+          "reverse_only": 0,
+          "actual_minus_reverse": {
+            "point": 0.375,
+            "ci": [
+              0.21875,
+              0.53125
+            ],
+            "resamples": 8000
+          },
+          "energy_fraction": {
+            "point": 1.0,
+            "ci": [
+              1.0,
+              1.0
+            ],
+            "resamples": 8000
+          }
+        },
+        "half": {
+          "rescued": 1,
+          "lost": 0,
+          "full_failed": 1,
+          "full_success": 31,
+          "metrics": {
+            "full": {
+              "point": 0.96875,
+              "ci": [
+                0.90625,
+                1.0
+              ],
+              "resamples": 8000
+            },
+            "all_half": {
+              "point": 1.0,
+              "ci": [
+                1.0,
+                1.0
+              ],
+              "resamples": 8000
+            },
+            "random_half": {
+              "point": 0.984375,
+              "ci": [
+                0.953125,
+                1.0
+              ],
+              "resamples": 8000
+            },
+            "track_over_random": {
+              "point": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ],
+              "resamples": 8000
+            },
+            "track_over_borrowed": {
+              "point": -0.015625,
+              "ci": [
+                -0.046875,
+                0.0
+              ],
+              "resamples": 8000
+            },
+            "image_over_random": {
+              "point": 0.0,
+              "ci": [
+                0.0,
+                0.0
+              ],
+              "resamples": 8000
+            },
+            "margin_over_random": {
+              "point": 0.015625,
+              "ci": [
+                0.0,
+                0.046875
+              ],
+              "resamples": 8000
+            }
+          }
+        }
+      },
+      "reacher": {
+        "n": 6,
+        "runs": 24,
+        "actual_only": 3,
+        "reflected_only": 5,
+        "old_flag_disagreement": 0,
+        "old_step_disagreement": 0,
+        "discordant": 7,
+        "ties": 0,
+        "correct": 4.0,
+        "metrics": {
+          "actual": {
+            "point": 0.4583333333333333,
+            "ci": [
+              0.25,
+              0.6666666666666666
+            ],
+            "resamples": 8000
+          },
+          "reflected": {
+            "point": 0.5416666666666666,
+            "ci": [
+              0.25,
+              0.8333333333333333
+            ],
+            "resamples": 8000
+          },
+          "actual_minus_reflected": {
+            "point": -0.08333333333333334,
+            "ci": [
+              -0.3333333333333333,
+              0.20833333333333334
+            ],
+            "resamples": 8000
+          },
+          "sign_gain": {
+            "point": -0.0625,
+            "ci": [
+              -0.16666666666666666,
+              0.041666666666666664
+            ],
+            "resamples": 8000
+          },
+          "sign_over_actual": {
+            "point": -0.020833333333333336,
+            "ci": [
+              -0.25,
+              0.1875
+            ],
+            "resamples": 8000
+          },
+          "gain_track": {
+            "point": 0.041666666666666664,
+            "ci": [
+              -0.20833333333333334,
+              0.20833333333333331
+            ],
+            "resamples": 8000
+          },
+          "track_over_track": {
+            "point": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "resamples": 8000
+          },
+          "gain_opposite": {
+            "point": 0.041666666666666664,
+            "ci": [
+              -0.16666666666666666,
+              0.25
+            ],
+            "resamples": 8000
+          },
+          "track_over_opposite": {
+            "point": 0.0,
+            "ci": [
+              -0.4166666666666667,
+              0.3333333333333333
+            ],
+            "resamples": 8000
+          },
+          "gain_margin": {
+            "point": -0.125,
+            "ci": [
+              -0.2916666666666667,
+              0.08333333333333333
+            ],
+            "resamples": 8000
+          },
+          "track_over_margin": {
+            "point": 0.16666666666666666,
+            "ci": [
+              0.0,
+              0.3333333333333333
+            ],
+            "resamples": 8000
+          },
+          "gain_image": {
+            "point": 0.125,
+            "ci": [
+              -0.08333333333333333,
+              0.2916666666666667
+            ],
+            "resamples": 8000
+          },
+          "track_over_image": {
+            "point": -0.08333333333333333,
+            "ci": [
+              -0.5,
+              0.25
+            ],
+            "resamples": 8000
+          },
+          "gain_line": {
+            "point": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "resamples": 8000
+          },
+          "track_over_line": {
+            "point": 0.041666666666666664,
+            "ci": [
+              -0.20833333333333334,
+              0.20833333333333331
+            ],
+            "resamples": 8000
+          },
+          "track_over_borrowed": {
+            "point": 0.0,
+            "ci": [
+              -0.4,
+              0.3333333333333333
+            ],
+            "resamples": 8000
+          }
+        },
+        "bounded": {
+          "runs": 24,
+          "changed_centers": 0,
+          "actual_only": 1,
+          "reverse_only": 4,
+          "actual_minus_reverse": {
+            "point": -0.125,
+            "ci": [
+              -0.3333333333333333,
+              0.08333333333333333
+            ],
+            "resamples": 8000
+          },
+          "energy_fraction": {
+            "point": 0.6163705809440224,
+            "ci": [
+              0.5355560321504709,
+              0.6879128659129401
+            ],
+            "resamples": 8000
+          }
+        },
+        "half": {
+          "rescued": 5,
+          "lost": 3,
+          "full_failed": 13,
+          "full_success": 11,
+          "metrics": {
+            "full": {
+              "point": 0.4583333333333333,
+              "ci": [
+                0.25,
+                0.6666666666666666
+              ],
+              "resamples": 8000
+            },
+            "all_half": {
+              "point": 0.5416666666666666,
+              "ci": [
+                0.29166666666666663,
+                0.75
+              ],
+              "resamples": 8000
+            },
+            "random_half": {
+              "point": 0.5,
+              "ci": [
+                0.2708333333333333,
+                0.6875
+              ],
+              "resamples": 8000
+            },
+            "track_over_random": {
+              "point": -0.04166666666666667,
+              "ci": [
+                -0.1875,
+                0.0625
+              ],
+              "resamples": 8000
+            },
+            "track_over_borrowed": {
+              "point": -0.08333333333333334,
+              "ci": [
+                -0.35,
+                0.041666666666666664
+              ],
+              "resamples": 8000
+            },
+            "image_over_random": {
+              "point": 0.0625,
+              "ci": [
+                0.0,
+                0.1875
+              ],
+              "resamples": 8000
+            },
+            "margin_over_random": {
+              "point": -0.08333333333333333,
+              "ci": [
+                -0.20833333333333334,
+                0.0
+              ],
+              "resamples": 8000
+            }
+          }
+        }
+      },
+      "tworooms": {
+        "n": 18,
+        "runs": 72,
+        "actual_only": 39,
+        "reflected_only": 6,
+        "old_flag_disagreement": 0,
+        "old_step_disagreement": 0,
+        "discordant": 8,
+        "ties": 1,
+        "correct": 3.0,
+        "metrics": {
+          "actual": {
+            "point": 0.8333333333333331,
+            "ci": [
+              0.6944444444444444,
+              0.9444444444444444
+            ],
+            "resamples": 8000
+          },
+          "reflected": {
+            "point": 0.375,
+            "ci": [
+              0.24999999999999997,
+              0.5138888888888888
+            ],
+            "resamples": 8000
+          },
+          "actual_minus_reflected": {
+            "point": 0.45833333333333337,
+            "ci": [
+              0.23611111111111113,
+              0.638888888888889
+            ],
+            "resamples": 8000
+          },
+          "sign_gain": {
+            "point": 0.006944444444444444,
+            "ci": [
+              -0.10416666666666667,
+              0.13194444444444442
+            ],
+            "resamples": 8000
+          },
+          "sign_over_actual": {
+            "point": -0.2222222222222222,
+            "ci": [
+              -0.3333333333333333,
+              -0.10416666666666667
+            ],
+            "resamples": 8000
+          },
+          "gain_track": {
+            "point": -0.027777777777777776,
+            "ci": [
+              -0.12499999999999999,
+              0.06944444444444445
+            ],
+            "resamples": 8000
+          },
+          "track_over_track": {
+            "point": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "resamples": 8000
+          },
+          "gain_opposite": {
+            "point": -0.041666666666666664,
+            "ci": [
+              -0.125,
+              0.055555555555555546
+            ],
+            "resamples": 8000
+          },
+          "track_over_opposite": {
+            "point": 0.013888888888888888,
+            "ci": [
+              0.0,
+              0.041666666666666664
+            ],
+            "resamples": 8000
+          },
+          "gain_margin": {
+            "point": -0.027777777777777776,
+            "ci": [
+              -0.12499999999999999,
+              0.06944444444444445
+            ],
+            "resamples": 8000
+          },
+          "track_over_margin": {
+            "point": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "resamples": 8000
+          },
+          "gain_image": {
+            "point": -0.013888888888888888,
+            "ci": [
+              -0.09722222222222221,
+              0.05555555555555555
+            ],
+            "resamples": 8000
+          },
+          "track_over_image": {
+            "point": -0.013888888888888888,
+            "ci": [
+              -0.09722222222222221,
+              0.06944444444444445
+            ],
+            "resamples": 8000
+          },
+          "gain_line": {
+            "point": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "resamples": 8000
+          },
+          "track_over_line": {
+            "point": -0.027777777777777776,
+            "ci": [
+              -0.12499999999999999,
+              0.06944444444444445
+            ],
+            "resamples": 8000
+          },
+          "track_over_borrowed": {
+            "point": -0.011437908496732025,
+            "ci": [
+              -0.06025326797385621,
+              0.035294117647058816
+            ],
+            "resamples": 8000
+          }
+        },
+        "bounded": {
+          "runs": 72,
+          "changed_centers": 0,
+          "actual_only": 15,
+          "reverse_only": 3,
+          "actual_minus_reverse": {
+            "point": 0.16666666666666669,
+            "ci": [
+              0.055555555555555546,
+              0.2638888888888889
+            ],
+            "resamples": 8000
+          },
+          "energy_fraction": {
+            "point": 0.18391096743259927,
+            "ci": [
+              0.15762302695749342,
+              0.20789788908997953
+            ],
+            "resamples": 8000
+          }
+        },
+        "half": {
+          "rescued": 8,
+          "lost": 0,
+          "full_failed": 12,
+          "full_success": 60,
+          "metrics": {
+            "full": {
+              "point": 0.8333333333333331,
+              "ci": [
+                0.6944444444444444,
+                0.9444444444444444
+              ],
+              "resamples": 8000
+            },
+            "all_half": {
+              "point": 0.9444444444444444,
+              "ci": [
+                0.875,
+                1.0
+              ],
+              "resamples": 8000
+            },
+            "random_half": {
+              "point": 0.8888888888888887,
+              "ci": [
+                0.7916666666666665,
+                0.9652777777777778
+              ],
+              "resamples": 8000
+            },
+            "track_over_random": {
+              "point": -0.027777777777777776,
+              "ci": [
+                -0.0763888888888889,
+                0.013888888888888888
+              ],
+              "resamples": 8000
+            },
+            "track_over_borrowed": {
+              "point": -0.011437908496732025,
+              "ci": [
+                -0.03860512955182073,
+                0.0078125
+              ],
+              "resamples": 8000
+            },
+            "image_over_random": {
+              "point": 0.0,
+              "ci": [
+                -0.041666666666666664,
+                0.041666666666666664
+              ],
+              "resamples": 8000
+            },
+            "margin_over_random": {
+              "point": -0.027777777777777776,
+              "ci": [
+                -0.0763888888888889,
+                0.013888888888888888
+              ],
+              "resamples": 8000
+            }
+          }
+        }
+      }
+    }
+  },
+  "mean-edit": {
+    "n": 80,
+    "runs": 320,
+    "actual_only": 116,
+    "reflected_only": 19,
+    "old_flag_disagreement": 0,
+    "old_step_disagreement": 0,
+    "discordant": 26,
+    "ties": 22,
+    "correct": 12.0,
+    "metrics": {
+      "actual": {
+        "point": 0.7500000000000001,
+        "ci": [
+          0.68125,
+          0.815625
+        ],
+        "resamples": 8000
+      },
+      "reflected": {
+        "point": 0.446875,
+        "ci": [
+          0.36875,
+          0.521875
+        ],
+        "resamples": 8000
+      },
+      "actual_minus_reflected": {
+        "point": 0.30312500000000003,
+        "ci": [
+          0.21875,
+          0.39375
+        ],
+        "resamples": 8000
+      },
+      "sign_gain": {
+        "point": 0.003125000000000001,
+        "ci": [
+          -0.04531249999999999,
+          0.05
+        ],
+        "resamples": 8000
+      },
+      "sign_over_actual": {
+        "point": -0.1484375,
+        "ci": [
+          -0.21718750000000003,
+          -0.084375
+        ],
+        "resamples": 8000
+      },
+      "gain_track": {
+        "point": -0.00625,
+        "ci": [
+          -0.0375,
+          0.025
+        ],
+        "resamples": 8000
+      },
+      "track_over_track": {
+        "point": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "resamples": 8000
+      },
+      "gain_opposite": {
+        "point": -0.034375,
+        "ci": [
+          -0.06562499999999999,
+          -0.006249999999999999
+        ],
+        "resamples": 8000
+      },
+      "track_over_opposite": {
+        "point": 0.028125000000000004,
+        "ci": [
+          -0.018750000000000003,
+          0.078125
+        ],
+        "resamples": 8000
+      },
+      "gain_margin": {
+        "point": -0.025,
+        "ci": [
+          -0.059375000000000004,
+          0.009374999999999998
+        ],
+        "resamples": 8000
+      },
+      "track_over_margin": {
+        "point": 0.018750000000000003,
+        "ci": [
+          -0.025,
+          0.065625
+        ],
+        "resamples": 8000
+      },
+      "gain_image": {
+        "point": 0.009375000000000001,
+        "ci": [
+          -0.015625,
+          0.034375
+        ],
+        "resamples": 8000
+      },
+      "track_over_image": {
+        "point": -0.015625,
+        "ci": [
+          -0.065625,
+          0.03125
+        ],
+        "resamples": 8000
+      },
+      "gain_line": {
+        "point": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "resamples": 8000
+      },
+      "track_over_line": {
+        "point": -0.00625,
+        "ci": [
+          -0.0375,
+          0.025
+        ],
+        "resamples": 8000
+      },
+      "track_over_borrowed": {
+        "point": -0.003541666666666668,
+        "ci": [
+          -0.03278751622376479,
+          0.02672104752131926
+        ],
+        "resamples": 8000
+      }
+    },
+    "bounded": {
+      "runs": 320,
+      "changed_centers": 0,
+      "actual_only": 102,
+      "reverse_only": 18,
+      "actual_minus_reverse": {
+        "point": 0.2625,
+        "ci": [
+          0.1875,
+          0.34375
+        ],
+        "resamples": 8000
+      },
+      "energy_fraction": {
+        "point": 0.6532250460563562,
+        "ci": [
+          0.6350871713163521,
+          0.6708186407739921
+        ],
+        "resamples": 8000
+      }
+    },
+    "half": {
+      "rescued": 50,
+      "lost": 6,
+      "full_failed": 80,
+      "full_success": 240,
+      "metrics": {
+        "full": {
+          "point": 0.7500000000000001,
+          "ci": [
+            0.68125,
+            0.815625
+          ],
+          "resamples": 8000
+        },
+        "all_half": {
+          "point": 0.8875000000000002,
+          "ci": [
+            0.8375000000000001,
+            0.9312500000000001
+          ],
+          "resamples": 8000
+        },
+        "random_half": {
+          "point": 0.8187500000000001,
+          "ci": [
+            0.7671875000000001,
+            0.8671875000000001
+          ],
+          "resamples": 8000
+        },
+        "track_over_random": {
+          "point": -0.007812500000000002,
+          "ci": [
+            -0.025,
+            0.0109375
+          ],
+          "resamples": 8000
+        },
+        "track_over_borrowed": {
+          "point": -0.006567028985507247,
+          "ci": [
+            -0.02466948370922556,
+            0.011629234103758525
+          ],
+          "resamples": 8000
+        },
+        "image_over_random": {
+          "point": 0.007812500000000002,
+          "ci": [
+            -0.009375,
+            0.025
+          ],
+          "resamples": 8000
+        },
+        "margin_over_random": {
+          "point": -0.012500000000000002,
+          "ci": [
+            -0.0328125,
+            0.0078125
+          ],
+          "resamples": 8000
+        }
+      }
+    },
+    "tasks": {
+      "cube": {
+        "n": 24,
+        "runs": 96,
+        "actual_only": 17,
+        "reflected_only": 5,
+        "old_flag_disagreement": 0,
+        "old_step_disagreement": 0,
+        "discordant": 7,
+        "ties": 17,
+        "correct": 2.0,
+        "metrics": {
+          "actual": {
+            "point": 0.8645833333333333,
+            "ci": [
+              0.7604166666666665,
+              0.9583333333333333
+            ],
+            "resamples": 8000
+          },
+          "reflected": {
+            "point": 0.7395833333333333,
+            "ci": [
+              0.59375,
+              0.875
+            ],
+            "resamples": 8000
+          },
+          "actual_minus_reflected": {
+            "point": 0.125,
+            "ci": [
+              0.02083333333333333,
+              0.25
+            ],
+            "resamples": 8000
+          },
+          "sign_gain": {
+            "point": 0.020833333333333336,
+            "ci": [
+              -0.020833333333333336,
+              0.06770833333333333
+            ],
+            "resamples": 8000
+          },
+          "sign_over_actual": {
+            "point": -0.041666666666666664,
+            "ci": [
+              -0.11458333333333333,
+              0.010416666666666668
+            ],
+            "resamples": 8000
+          },
+          "gain_track": {
+            "point": -0.03125,
+            "ci": [
+              -0.08333333333333333,
+              0.0
+            ],
+            "resamples": 8000
+          },
+          "track_over_track": {
+            "point": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "resamples": 8000
+          },
+          "gain_opposite": {
+            "point": -0.020833333333333332,
+            "ci": [
+              -0.07291666666666667,
+              0.020833333333333332
+            ],
+            "resamples": 8000
+          },
+          "track_over_opposite": {
+            "point": -0.010416666666666668,
+            "ci": [
+              -0.07291666666666667,
+              0.052083333333333336
+            ],
+            "resamples": 8000
+          },
+          "gain_margin": {
+            "point": -0.05208333333333333,
+            "ci": [
+              -0.12499999999999999,
+              0.010416666666666666
+            ],
+            "resamples": 8000
+          },
+          "track_over_margin": {
+            "point": 0.020833333333333332,
+            "ci": [
+              -0.020833333333333332,
+              0.07291666666666667
+            ],
+            "resamples": 8000
+          },
+          "gain_image": {
+            "point": 0.06249999999999999,
+            "ci": [
+              0.010416666666666666,
+              0.125
+            ],
+            "resamples": 8000
+          },
+          "track_over_image": {
+            "point": -0.09374999999999999,
+            "ci": [
+              -0.19791666666666666,
+              -0.010416666666666666
+            ],
+            "resamples": 8000
+          },
+          "gain_line": {
+            "point": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "resamples": 8000
+          },
+          "track_over_line": {
+            "point": -0.03125,
+            "ci": [
+              -0.08333333333333333,
+              0.0
+            ],
+            "resamples": 8000
+          },
+          "track_over_borrowed": {
+            "point": -0.033967391304347824,
+            "ci": [
+              -0.08768424736495388,
+              0.0
+            ],
+            "resamples": 8000
+          }
+        },
+        "bounded": {
+          "runs": 96,
+          "changed_centers": 0,
+          "actual_only": 16,
+          "reverse_only": 4,
+          "actual_minus_reverse": {
+            "point": 0.125,
+            "ci": [
+              0.03125,
+              0.22916666666666663
+            ],
+            "resamples": 8000
+          },
+          "energy_fraction": {
+            "point": 0.7347138088306477,
+            "ci": [
+              0.7062347066787552,
+              0.7622967682207469
+            ],
+            "resamples": 8000
+          }
+        },
+        "half": {
+          "rescued": 10,
+          "lost": 0,
+          "full_failed": 13,
+          "full_success": 83,
+          "metrics": {
+            "full": {
+              "point": 0.8645833333333333,
+              "ci": [
+                0.7604166666666665,
+                0.9583333333333333
+              ],
+              "resamples": 8000
+            },
+            "all_half": {
+              "point": 0.9687499999999999,
+              "ci": [
+                0.9166666666666666,
+                1.0
+              ],
+              "resamples": 8000
+            },
+            "random_half": {
+              "point": 0.9166666666666666,
+              "ci": [
+                0.84375,
+                0.9739583333333334
+              ],
+              "resamples": 8000
+            },
+            "track_over_random": {
+              "point": -0.010416666666666666,
+              "ci": [
+                -0.036458333333333336,
+                0.010416666666666666
+              ],
+              "resamples": 8000
+            },
+            "track_over_borrowed": {
+              "point": -0.010869565217391304,
+              "ci": [
+                -0.03961391869000564,
+                0.010481366459627332
+              ],
+              "resamples": 8000
+            },
+            "image_over_random": {
+              "point": 0.031249999999999997,
+              "ci": [
+                0.005208333333333333,
+                0.0625
+              ],
+              "resamples": 8000
+            },
+            "margin_over_random": {
+              "point": -0.03125,
+              "ci": [
+                -0.06770833333333333,
+                0.0
+              ],
+              "resamples": 8000
+            }
+          }
+        }
+      },
+      "pusht": {
+        "n": 16,
+        "runs": 64,
+        "actual_only": 31,
+        "reflected_only": 2,
+        "old_flag_disagreement": 0,
+        "old_step_disagreement": 0,
+        "discordant": 3,
+        "ties": 2,
+        "correct": 2.0,
+        "metrics": {
+          "actual": {
+            "point": 0.734375,
+            "ci": [
+              0.546875,
+              0.90625
+            ],
+            "resamples": 8000
+          },
+          "reflected": {
+            "point": 0.28125,
+            "ci": [
+              0.125,
+              0.46875
+            ],
+            "resamples": 8000
+          },
+          "actual_minus_reflected": {
+            "point": 0.453125,
+            "ci": [
+              0.234375,
+              0.65625
+            ],
+            "resamples": 8000
+          },
+          "sign_gain": {
+            "point": 0.0,
+            "ci": [
+              -0.1171875,
+              0.1171875
+            ],
+            "resamples": 8000
+          },
+          "sign_over_actual": {
+            "point": -0.2265625,
+            "ci": [
+              -0.40625,
+              -0.0546875
+            ],
+            "resamples": 8000
+          },
+          "gain_track": {
+            "point": 0.015625,
+            "ci": [
+              -0.03125,
+              0.0625
+            ],
+            "resamples": 8000
+          },
+          "track_over_track": {
+            "point": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "resamples": 8000
+          },
+          "gain_opposite": {
+            "point": -0.046875,
+            "ci": [
+              -0.09375,
+              0.0
+            ],
+            "resamples": 8000
+          },
+          "track_over_opposite": {
+            "point": 0.0625,
+            "ci": [
+              0.0,
+              0.15625
+            ],
+            "resamples": 8000
+          },
+          "gain_margin": {
+            "point": -0.015625,
+            "ci": [
+              -0.0625,
+              0.03125
+            ],
+            "resamples": 8000
+          },
+          "track_over_margin": {
+            "point": 0.03125,
+            "ci": [
+              0.0,
+              0.09375
+            ],
+            "resamples": 8000
+          },
+          "gain_image": {
+            "point": -0.015625,
+            "ci": [
+              -0.046875,
+              0.0
+            ],
+            "resamples": 8000
+          },
+          "track_over_image": {
+            "point": 0.03125,
+            "ci": [
+              0.0,
+              0.078125
+            ],
+            "resamples": 8000
+          },
+          "gain_line": {
+            "point": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "resamples": 8000
+          },
+          "track_over_line": {
+            "point": 0.015625,
+            "ci": [
+              -0.03125,
+              0.0625
+            ],
+            "resamples": 8000
+          },
+          "track_over_borrowed": {
+            "point": 0.020833333333333332,
+            "ci": [
+              -0.028846153846153848,
+              0.0864010989010989
+            ],
+            "resamples": 8000
+          }
+        },
+        "bounded": {
+          "runs": 64,
+          "changed_centers": 0,
+          "actual_only": 31,
+          "reverse_only": 2,
+          "actual_minus_reverse": {
+            "point": 0.453125,
+            "ci": [
+              0.234375,
+              0.65625
+            ],
+            "resamples": 8000
+          },
+          "energy_fraction": {
+            "point": 0.9862834252604233,
+            "ci": [
+              0.9588502757812698,
+              1.0
+            ],
+            "resamples": 8000
+          }
+        },
+        "half": {
+          "rescued": 13,
+          "lost": 0,
+          "full_failed": 17,
+          "full_success": 47,
+          "metrics": {
+            "full": {
+              "point": 0.734375,
+              "ci": [
+                0.546875,
+                0.90625
+              ],
+              "resamples": 8000
+            },
+            "all_half": {
+              "point": 0.9375,
+              "ci": [
+                0.828125,
+                1.0
+              ],
+              "resamples": 8000
+            },
+            "random_half": {
+              "point": 0.8359375,
+              "ci": [
+                0.703125,
+                0.9453125
+              ],
+              "resamples": 8000
+            },
+            "track_over_random": {
+              "point": -0.0078125,
+              "ci": [
+                -0.03125,
+                0.015625
+              ],
+              "resamples": 8000
+            },
+            "track_over_borrowed": {
+              "point": -0.010416666666666666,
+              "ci": [
+                -0.041992902930402934,
+                0.014436383928571403
+              ],
+              "resamples": 8000
+            },
+            "image_over_random": {
+              "point": -0.015625,
+              "ci": [
+                -0.0390625,
+                0.0
+              ],
+              "resamples": 8000
+            },
+            "margin_over_random": {
+              "point": -0.0078125,
+              "ci": [
+                -0.03125,
+                0.015625
+              ],
+              "resamples": 8000
+            }
+          }
+        }
+      },
+      "reacher": {
+        "n": 16,
+        "runs": 64,
+        "actual_only": 21,
+        "reflected_only": 11,
+        "old_flag_disagreement": 0,
+        "old_step_disagreement": 0,
+        "discordant": 12,
+        "ties": 1,
+        "correct": 5.0,
+        "metrics": {
+          "actual": {
+            "point": 0.40625,
+            "ci": [
+              0.234375,
+              0.578125
+            ],
+            "resamples": 8000
+          },
+          "reflected": {
+            "point": 0.25,
+            "ci": [
+              0.125,
+              0.390625
+            ],
+            "resamples": 8000
+          },
+          "actual_minus_reflected": {
+            "point": 0.15625,
+            "ci": [
+              -0.078125,
+              0.390625
+            ],
+            "resamples": 8000
+          },
+          "sign_gain": {
+            "point": -0.0625,
+            "ci": [
+              -0.1640625,
+              0.03125
+            ],
+            "resamples": 8000
+          },
+          "sign_over_actual": {
+            "point": -0.140625,
+            "ci": [
+              -0.328125,
+              0.015625
+            ],
+            "resamples": 8000
+          },
+          "gain_track": {
+            "point": -0.03125,
+            "ci": [
+              -0.140625,
+              0.078125
+            ],
+            "resamples": 8000
+          },
+          "track_over_track": {
+            "point": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "resamples": 8000
+          },
+          "gain_opposite": {
+            "point": -0.046875,
+            "ci": [
+              -0.15625,
+              0.0625
+            ],
+            "resamples": 8000
+          },
+          "track_over_opposite": {
+            "point": 0.015625,
+            "ci": [
+              -0.171875,
+              0.203125
+            ],
+            "resamples": 8000
+          },
+          "gain_margin": {
+            "point": 0.0,
+            "ci": [
+              -0.109375,
+              0.125
+            ],
+            "resamples": 8000
+          },
+          "track_over_margin": {
+            "point": -0.03125,
+            "ci": [
+              -0.21875,
+              0.15625
+            ],
+            "resamples": 8000
+          },
+          "gain_image": {
+            "point": -0.015625,
+            "ci": [
+              -0.078125,
+              0.046875
+            ],
+            "resamples": 8000
+          },
+          "track_over_image": {
+            "point": -0.015625,
+            "ci": [
+              -0.171875,
+              0.140625
+            ],
+            "resamples": 8000
+          },
+          "gain_line": {
+            "point": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "resamples": 8000
+          },
+          "track_over_line": {
+            "point": -0.03125,
+            "ci": [
+              -0.140625,
+              0.078125
+            ],
+            "resamples": 8000
+          },
+          "track_over_borrowed": {
+            "point": -0.02291666666666667,
+            "ci": [
+              -0.11607142857142858,
+              0.07435897435897436
+            ],
+            "resamples": 8000
+          }
+        },
+        "bounded": {
+          "runs": 64,
+          "changed_centers": 0,
+          "actual_only": 18,
+          "reverse_only": 10,
+          "actual_minus_reverse": {
+            "point": 0.125,
+            "ci": [
+              -0.078125,
+              0.34375
+            ],
+            "resamples": 8000
+          },
+          "energy_fraction": {
+            "point": 0.7159257087553864,
+            "ci": [
+              0.6790482164314724,
+              0.7521506521610786
+            ],
+            "resamples": 8000
+          }
+        },
+        "half": {
+          "rescued": 21,
+          "lost": 5,
+          "full_failed": 38,
+          "full_success": 26,
+          "metrics": {
+            "full": {
+              "point": 0.40625,
+              "ci": [
+                0.234375,
+                0.578125
+              ],
+              "resamples": 8000
+            },
+            "all_half": {
+              "point": 0.65625,
+              "ci": [
+                0.46875,
+                0.8125
+              ],
+              "resamples": 8000
+            },
+            "random_half": {
+              "point": 0.53125,
+              "ci": [
+                0.375,
+                0.671875
+              ],
+              "resamples": 8000
+            },
+            "track_over_random": {
+              "point": -0.0390625,
+              "ci": [
+                -0.109375,
+                0.0390625
+              ],
+              "resamples": 8000
+            },
+            "track_over_borrowed": {
+              "point": -0.03125,
+              "ci": [
+                -0.1065481913919414,
+                0.04073975503663003
+              ],
+              "resamples": 8000
+            },
+            "image_over_random": {
+              "point": 0.0234375,
+              "ci": [
+                -0.0390625,
+                0.0859375
+              ],
+              "resamples": 8000
+            },
+            "margin_over_random": {
+              "point": -0.015625,
+              "ci": [
+                -0.09375,
+                0.0625
+              ],
+              "resamples": 8000
+            }
+          }
+        }
+      },
+      "tworooms": {
+        "n": 24,
+        "runs": 96,
+        "actual_only": 47,
+        "reflected_only": 1,
+        "old_flag_disagreement": 0,
+        "old_step_disagreement": 0,
+        "discordant": 4,
+        "ties": 2,
+        "correct": 3.0,
+        "metrics": {
+          "actual": {
+            "point": 0.8749999999999999,
+            "ci": [
+              0.7604166666666666,
+              0.9687499999999999
+            ],
+            "resamples": 8000
+          },
+          "reflected": {
+            "point": 0.3958333333333333,
+            "ci": [
+              0.23958333333333331,
+              0.5520833333333333
+            ],
+            "resamples": 8000
+          },
+          "actual_minus_reflected": {
+            "point": 0.4791666666666667,
+            "ci": [
+              0.3125,
+              0.6458333333333333
+            ],
+            "resamples": 8000
+          },
+          "sign_gain": {
+            "point": 0.03125,
+            "ci": [
+              -0.078125,
+              0.140625
+            ],
+            "resamples": 8000
+          },
+          "sign_over_actual": {
+            "point": -0.20833333333333334,
+            "ci": [
+              -0.34375,
+              -0.08333333333333333
+            ],
+            "resamples": 8000
+          },
+          "gain_track": {
+            "point": 0.020833333333333332,
+            "ci": [
+              -0.020833333333333332,
+              0.0625
+            ],
+            "resamples": 8000
+          },
+          "track_over_track": {
+            "point": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "resamples": 8000
+          },
+          "gain_opposite": {
+            "point": -0.03125,
+            "ci": [
+              -0.0625,
+              0.0
+            ],
+            "resamples": 8000
+          },
+          "track_over_opposite": {
+            "point": 0.05208333333333333,
+            "ci": [
+              0.0,
+              0.11458333333333333
+            ],
+            "resamples": 8000
+          },
+          "gain_margin": {
+            "point": -0.020833333333333332,
+            "ci": [
+              -0.0625,
+              0.020833333333333332
+            ],
+            "resamples": 8000
+          },
+          "track_over_margin": {
+            "point": 0.041666666666666664,
+            "ci": [
+              0.0,
+              0.10416666666666666
+            ],
+            "resamples": 8000
+          },
+          "gain_image": {
+            "point": -0.010416666666666666,
+            "ci": [
+              -0.04166666666666667,
+              0.020833333333333336
+            ],
+            "resamples": 8000
+          },
+          "track_over_image": {
+            "point": 0.03125,
+            "ci": [
+              -0.041666666666666664,
+              0.10416666666666666
+            ],
+            "resamples": 8000
+          },
+          "gain_line": {
+            "point": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ],
+            "resamples": 8000
+          },
+          "track_over_line": {
+            "point": 0.020833333333333332,
+            "ci": [
+              -0.020833333333333332,
+              0.0625
+            ],
+            "resamples": 8000
+          },
+          "track_over_borrowed": {
+            "point": 0.023550724637681156,
+            "ci": [
+              -0.02462121212121212,
+              0.0694228778467909
+            ],
+            "resamples": 8000
+          }
+        },
+        "bounded": {
+          "runs": 96,
+          "changed_centers": 0,
+          "actual_only": 37,
+          "reverse_only": 2,
+          "actual_minus_reverse": {
+            "point": 0.3645833333333333,
+            "ci": [
+              0.2289062500000002,
+              0.49999999999999994
+            ],
+            "resamples": 8000
+          },
+          "energy_fraction": {
+            "point": 0.3078969220133332,
+            "ci": [
+              0.26452399447724556,
+              0.349297279711526
+            ],
+            "resamples": 8000
+          }
+        },
+        "half": {
+          "rescued": 6,
+          "lost": 1,
+          "full_failed": 12,
+          "full_success": 84,
+          "metrics": {
+            "full": {
+              "point": 0.8749999999999999,
+              "ci": [
+                0.7604166666666666,
+                0.9687499999999999
+              ],
+              "resamples": 8000
+            },
+            "all_half": {
+              "point": 0.9270833333333333,
+              "ci": [
+                0.84375,
+                0.9895833333333333
+              ],
+              "resamples": 8000
+            },
+            "random_half": {
+              "point": 0.9010416666666665,
+              "ci": [
+                0.8125,
+                0.9739583333333333
+              ],
+              "resamples": 8000
+            },
+            "track_over_random": {
+              "point": 0.015625,
+              "ci": [
+                0.0,
+                0.03125
+              ],
+              "resamples": 8000
+            },
+            "track_over_borrowed": {
+              "point": 0.016757246376811592,
+              "ci": [
+                0.0,
+                0.037608225108225105
+              ],
+              "resamples": 8000
+            },
+            "image_over_random": {
+              "point": -0.010416666666666666,
+              "ci": [
+                -0.026041666666666664,
+                0.0
+              ],
+              "resamples": 8000
+            },
+            "margin_over_random": {
+              "point": 0.005208333333333333,
+              "ci": [
+                -0.010416666666666668,
+                0.020833333333333336
+              ],
+              "resamples": 8000
+            }
+          }
+        }
+      }
+    }
+  },
+  "factual-support": {
+    "n": 192,
+    "runs": 192,
+    "actual_only": 44,
+    "reflected_only": 10,
+    "old_flag_disagreement": 0,
+    "old_step_disagreement": 0,
+    "metrics": {
+      "actual": {
+        "point": 0.7500000000000002,
+        "ci": [
+          0.689119170984456,
+          0.8072916666666667
+        ],
+        "resamples": 8000
+      },
+      "reflected": {
+        "point": 0.5729166666666665,
+        "ci": [
+          0.5052083333333333,
+          0.6387434554973823
+        ],
+        "resamples": 8000
+      },
+      "actual_minus_reflected": {
+        "point": 0.17708333333333331,
+        "ci": [
+          0.10937500000000001,
+          0.24352331606217617
+        ],
+        "resamples": 8000
+      },
+      "sign_gain": {
+        "point": 0.0026041666666666644,
+        "ci": [
+          -0.028645833333333336,
+          0.033854166666666664
+        ],
+        "resamples": 8000
+      },
+      "sign_over_actual": {
+        "point": -0.0859375,
+        "ci": [
+          -0.13212435233160622,
+          -0.041661269430051884
+        ],
+        "resamples": 8000
+      },
+      "auc_track": {
+        "point": 0.6382275132275133,
+        "ci": [
+          0.5482132718629056,
+          0.7093104320378791
+        ],
+        "resamples": 7647
+      },
+      "auc_opposite": {
+        "point": 0.6621387871387872,
+        "ci": [
+          0.5761809287050735,
+          0.7436485026081507
+        ],
+        "resamples": 7647
+      },
+      "auc_margin": {
+        "point": 0.6060609143942477,
+        "ci": [
+          0.5182980065452891,
+          0.709304955605464
+        ],
+        "resamples": 7647
+      },
+      "auc_image": {
+        "point": 0.5789377289377289,
+        "ci": [
+          0.4438248112997268,
+          0.6850960053138736
+        ],
+        "resamples": 7647
+      },
+      "auc_line": {
+        "point": 0.5472764889431556,
+        "ci": [
+          0.4271155330831408,
+          0.6415661452701403
+        ],
+        "resamples": 7647
+      },
+      "auc_two_images": {
+        "point": 0.6574277574277575,
+        "ci": [
+          0.5549889144929906,
+          0.7770214666921634
+        ],
+        "resamples": 7647
+      },
+      "auc_track_over_line": {
+        "point": 0.09095102428435764,
+        "ci": [
+          -0.020394734867891,
+          0.218046415236942
+        ],
+        "resamples": 7647
+      },
+      "auc_track_over_two_images": {
+        "point": -0.019200244200244243,
+        "ci": [
+          -0.15513073987371995,
+          0.09163981679245332
+        ],
+        "resamples": 7647
+      },
+      "auc_track_over_margin": {
+        "point": 0.03216659883326556,
+        "ci": [
+          -0.11269297497556854,
+          0.14037121720410448
+        ],
+        "resamples": 7647
+      },
+      "auc_track_over_opposite": {
+        "point": -0.0239112739112739,
+        "ci": [
+          -0.11663607683365292,
+          0.05721806857340169
+        ],
+        "resamples": 7647
+      },
+      "auc_track_over_image": {
+        "point": 0.059289784289784375,
+        "ci": [
+          -0.05906236692068227,
+          0.19788861895187515
+        ],
+        "resamples": 7647
+      },
+      "auc_image_over_line": {
+        "point": 0.031661239994573265,
+        "ci": [
+          -0.02609857103362626,
+          0.0965181972649491
+        ],
+        "resamples": 7647
+      }
+    },
+    "bounded": {
+      "runs": 192,
+      "changed_centers": 1,
+      "actual_only": 34,
+      "reverse_only": 9,
+      "actual_minus_reverse": {
+        "point": 0.13020833333333331,
+        "ci": [
+          0.06770833333333334,
+          0.19270833333333334
+        ],
+        "resamples": 8000
+      },
+      "energy_fraction": {
+        "point": 0.6090918083105048,
+        "ci": [
+          0.5948694580756421,
+          0.6227410974371291
+        ],
+        "resamples": 8000
+      }
+    },
+    "half": {
+      "rescued": 33,
+      "lost": 2,
+      "full_failed": 48,
+      "full_success": 144,
+      "metrics": {
+        "full": {
+          "point": 0.7500000000000002,
+          "ci": [
+            0.689119170984456,
+            0.8072916666666667
+          ],
+          "resamples": 8000
+        },
+        "all_half": {
+          "point": 0.9114583333333339,
+          "ci": [
+            0.8743455497382202,
+            0.9476439790575919
+          ],
+          "resamples": 8000
+        },
+        "random_half": {
+          "point": 0.8307291666666669,
+          "ci": [
+            0.7905759162303667,
+            0.8697916666666667
+          ],
+          "resamples": 8000
+        },
+        "track_over_random": {
+          "point": 0.03276909722222224,
+          "ci": [
+            0.0,
+            0.056771806763508494
+          ],
+          "resamples": 8000
+        },
+        "image_over_random": {
+          "point": 0.03385416666666667,
+          "ci": [
+            0.0078125,
+            0.05968677283304244
+          ],
+          "resamples": 8000
+        },
+        "margin_over_random": {
+          "point": 0.0026041666666666713,
+          "ci": [
+            -0.02331606217616581,
+            0.026457450344884864
+          ],
+          "resamples": 8000
+        },
+        "two_images_over_random": {
+          "point": 0.039062500000000014,
+          "ci": [
+            0.007853403141361265,
+            0.06476683937823834
+          ],
+          "resamples": 8000
+        },
+        "track_over_two_images": {
+          "point": -0.006293402777777776,
+          "ci": [
+            -0.04365182705026455,
+            0.026943206506839925
+          ],
+          "resamples": 8000
+        }
+      }
+    },
+    "tasks": {
+      "cube": {
+        "n": 48,
+        "runs": 48,
+        "actual_only": 3,
+        "reflected_only": 1,
+        "old_flag_disagreement": 0,
+        "old_step_disagreement": 0,
+        "metrics": {
+          "actual": {
+            "point": 0.9375,
+            "ci": [
+              0.8541666666666667,
+              1.0
+            ],
+            "resamples": 8000
+          },
+          "reflected": {
+            "point": 0.8958333333333334,
+            "ci": [
+              0.7916666666666667,
+              0.9791666666666666
+            ],
+            "resamples": 8000
+          },
+          "actual_minus_reflected": {
+            "point": 0.041666666666666664,
+            "ci": [
+              -0.041666666666666664,
+              0.125
+            ],
+            "resamples": 8000
+          },
+          "sign_gain": {
+            "point": 0.010416666666666666,
+            "ci": [
+              -0.020833333333333336,
+              0.05208333333333333
+            ],
+            "resamples": 8000
+          },
+          "sign_over_actual": {
+            "point": -0.010416666666666666,
+            "ci": [
+              -0.0625,
+              0.03125
+            ],
+            "resamples": 8000
+          },
+          "auc_track": {
+            "point": 0.7962962962962963,
+            "ci": [
+              0.648936170212766,
+              0.9147741644083107
+            ],
+            "resamples": 7650
+          },
+          "auc_opposite": {
+            "point": 0.7037037037037037,
+            "ci": [
+              0.5319148936170213,
+              0.8685119047619039
+            ],
+            "resamples": 7650
+          },
+          "auc_margin": {
+            "point": 0.674074074074074,
+            "ci": [
+              0.45454545454545453,
+              0.9361702127659575
+            ],
+            "resamples": 7650
+          },
+          "auc_image": {
+            "point": 0.5481481481481482,
+            "ci": [
+              0.13829787234042554,
+              0.8297872340425532
+            ],
+            "resamples": 7650
+          },
+          "auc_line": {
+            "point": 0.4740740740740741,
+            "ci": [
+              0.13829787234042554,
+              0.7280385375494067
+            ],
+            "resamples": 7650
+          },
+          "auc_two_images": {
+            "point": 0.674074074074074,
+            "ci": [
+              0.4222222222222222,
+              1.0
+            ],
+            "resamples": 7650
+          },
+          "auc_track_over_line": {
+            "point": 0.3222222222222222,
+            "ci": [
+              0.02717391304347827,
+              0.7127659574468086
+            ],
+            "resamples": 7650
+          },
+          "auc_track_over_two_images": {
+            "point": 0.12222222222222223,
+            "ci": [
+              -0.1630434782608695,
+              0.36019379844961197
+            ],
+            "resamples": 7650
+          },
+          "auc_track_over_margin": {
+            "point": 0.12222222222222223,
+            "ci": [
+              -0.09782608695652173,
+              0.3297872340425532
+            ],
+            "resamples": 7650
+          },
+          "auc_track_over_opposite": {
+            "point": 0.09259259259259256,
+            "ci": [
+              -0.03409090909090906,
+              0.28723404255319146
+            ],
+            "resamples": 7650
+          },
+          "auc_track_over_image": {
+            "point": 0.24814814814814812,
+            "ci": [
+              -0.06666666666666665,
+              0.717391304347826
+            ],
+            "resamples": 7650
+          },
+          "auc_image_over_line": {
+            "point": 0.07407407407407407,
+            "ci": [
+              -0.010869565217391297,
+              0.17045454545454541
+            ],
+            "resamples": 7650
+          }
+        },
+        "bounded": {
+          "runs": 48,
+          "changed_centers": 0,
+          "actual_only": 2,
+          "reverse_only": 1,
+          "actual_minus_reverse": {
+            "point": 0.020833333333333332,
+            "ci": [
+              -0.04166666666666667,
+              0.08333333333333334
+            ],
+            "resamples": 8000
+          },
+          "energy_fraction": {
+            "point": 0.6994752201217227,
+            "ci": [
+              0.6685574882354833,
+              0.7298561279497483
+            ],
+            "resamples": 8000
+          }
+        },
+        "half": {
+          "rescued": 3,
+          "lost": 0,
+          "full_failed": 3,
+          "full_success": 45,
+          "metrics": {
+            "full": {
+              "point": 0.9375,
+              "ci": [
+                0.8541666666666667,
+                1.0
+              ],
+              "resamples": 8000
+            },
+            "all_half": {
+              "point": 1.0,
+              "ci": [
+                0.9999999999999999,
+                1.0
+              ],
+              "resamples": 8000
+            },
+            "random_half": {
+              "point": 0.96875,
+              "ci": [
+                0.9270833333333334,
+                1.0
+              ],
+              "resamples": 8000
+            },
+            "track_over_random": {
+              "point": 0.03125,
+              "ci": [
+                0.0,
+                0.07291666666666667
+              ],
+              "resamples": 8000
+            },
+            "image_over_random": {
+              "point": 0.010416666666666664,
+              "ci": [
+                -0.020833333333333332,
+                0.052083333333333336
+              ],
+              "resamples": 8000
+            },
+            "margin_over_random": {
+              "point": 0.03125,
+              "ci": [
+                -0.031249999999999993,
+                0.0625
+              ],
+              "resamples": 8000
+            },
+            "two_images_over_random": {
+              "point": 0.010416666666666664,
+              "ci": [
+                -0.03125,
+                0.05208333333333334
+              ],
+              "resamples": 8000
+            },
+            "track_over_two_images": {
+              "point": 0.020833333333333336,
+              "ci": [
+                0.0,
+                0.08333333333333333
+              ],
+              "resamples": 8000
+            }
+          }
+        }
+      },
+      "pusht": {
+        "n": 48,
+        "runs": 48,
+        "actual_only": 12,
+        "reflected_only": 2,
+        "old_flag_disagreement": 0,
+        "old_step_disagreement": 0,
+        "metrics": {
+          "actual": {
+            "point": 0.8125,
+            "ci": [
+              0.6530612244897959,
+              0.9387755102040816
+            ],
+            "resamples": 8000
+          },
+          "reflected": {
+            "point": 0.6041666666666666,
+            "ci": [
+              0.42553191489361697,
+              0.782608695652174
+            ],
+            "resamples": 8000
+          },
+          "actual_minus_reflected": {
+            "point": 0.20833333333333331,
+            "ci": [
+              0.0851063829787234,
+              0.346938775510204
+            ],
+            "resamples": 8000
+          },
+          "sign_gain": {
+            "point": -0.041666666666666664,
+            "ci": [
+              -0.08,
+              0.0
+            ],
+            "resamples": 8000
+          },
+          "sign_over_actual": {
+            "point": -0.14583333333333331,
+            "ci": [
+              -0.24468085106382978,
+              -0.05208333333333333
+            ],
+            "resamples": 8000
+          },
+          "auc_track": {
+            "point": 0.5968660968660968,
+            "ci": [
+              0.3446969696969697,
+              0.7415714712918657
+            ],
+            "resamples": 7995
+          },
+          "auc_opposite": {
+            "point": 0.6509971509971509,
+            "ci": [
+              0.4713740079365079,
+              0.799362244897959
+            ],
+            "resamples": 7995
+          },
+          "auc_margin": {
+            "point": 0.6381766381766382,
+            "ci": [
+              0.41366223908918404,
+              0.9116279069767442
+            ],
+            "resamples": 7995
+          },
+          "auc_image": {
+            "point": 0.5113960113960114,
+            "ci": [
+              0.21353820598006654,
+              0.6803571428571429
+            ],
+            "resamples": 7995
+          },
+          "auc_line": {
+            "point": 0.45584045584045585,
+            "ci": [
+              0.18604651162790697,
+              0.5443682795698924
+            ],
+            "resamples": 7995
+          },
+          "auc_two_images": {
+            "point": 0.5071225071225072,
+            "ci": [
+              0.29642857142857143,
+              0.7862111244019139
+            ],
+            "resamples": 7995
+          },
+          "auc_track_over_line": {
+            "point": 0.14102564102564097,
+            "ci": [
+              0.014802631578947345,
+              0.3016194766194766
+            ],
+            "resamples": 7995
+          },
+          "auc_track_over_two_images": {
+            "point": 0.08974358974358965,
+            "ci": [
+              -0.24624458874458874,
+              0.34090909090909094
+            ],
+            "resamples": 7995
+          },
+          "auc_track_over_margin": {
+            "point": -0.04131054131054135,
+            "ci": [
+              -0.5198480339105339,
+              0.24377286585365845
+            ],
+            "resamples": 7995
+          },
+          "auc_track_over_opposite": {
+            "point": -0.054131054131054124,
+            "ci": [
+              -0.24750830564784052,
+              0.03838383838383841
+            ],
+            "resamples": 7995
+          },
+          "auc_track_over_image": {
+            "point": 0.08547008547008539,
+            "ci": [
+              -0.0750304878048781,
+              0.2290226964769647
+            ],
+            "resamples": 7995
+          },
+          "auc_image_over_line": {
+            "point": 0.05555555555555558,
+            "ci": [
+              -0.007936507936507908,
+              0.18025124584717603
+            ],
+            "resamples": 7995
+          }
+        },
+        "bounded": {
+          "runs": 48,
+          "changed_centers": 1,
+          "actual_only": 12,
+          "reverse_only": 2,
+          "actual_minus_reverse": {
+            "point": 0.20833333333333331,
+            "ci": [
+              0.0851063829787234,
+              0.346938775510204
+            ],
+            "resamples": 8000
+          },
+          "energy_fraction": {
+            "point": 0.9980323872251009,
+            "ci": [
+              0.995227544392305,
+              0.9997704725542356
+            ],
+            "resamples": 8000
+          }
+        },
+        "half": {
+          "rescued": 6,
+          "lost": 0,
+          "full_failed": 9,
+          "full_success": 39,
+          "metrics": {
+            "full": {
+              "point": 0.8125,
+              "ci": [
+                0.6530612244897959,
+                0.9387755102040816
+              ],
+              "resamples": 8000
+            },
+            "all_half": {
+              "point": 0.9375,
+              "ci": [
+                0.8775510204081634,
+                0.9999999999999999
+              ],
+              "resamples": 8000
+            },
+            "random_half": {
+              "point": 0.875,
+              "ci": [
+                0.78,
+                0.9583333333333333
+              ],
+              "resamples": 8000
+            },
+            "track_over_random": {
+              "point": 0.04166666666666667,
+              "ci": [
+                -0.021739130434782594,
+                0.07291666666666669
+              ],
+              "resamples": 8000
+            },
+            "image_over_random": {
+              "point": 0.04166666666666667,
+              "ci": [
+                0.0,
+                0.07291666666666666
+              ],
+              "resamples": 8000
+            },
+            "margin_over_random": {
+              "point": 0.0,
+              "ci": [
+                -0.041666666666666664,
+                0.06521739130434784
+              ],
+              "resamples": 8000
+            },
+            "two_images_over_random": {
+              "point": 0.0,
+              "ci": [
+                -0.04081632653061225,
+                0.05555555555555555
+              ],
+              "resamples": 8000
+            },
+            "track_over_two_images": {
+              "point": 0.04166666666666667,
+              "ci": [
+                -0.062499999999999986,
+                0.10084336619263087
+              ],
+              "resamples": 8000
+            }
+          }
+        }
+      },
+      "reacher": {
+        "n": 48,
+        "runs": 48,
+        "actual_only": 17,
+        "reflected_only": 4,
+        "old_flag_disagreement": 0,
+        "old_step_disagreement": 0,
+        "metrics": {
+          "actual": {
+            "point": 0.4375,
+            "ci": [
+              0.29166666666666663,
+              0.5833333333333333
+            ],
+            "resamples": 8000
+          },
+          "reflected": {
+            "point": 0.16666666666666666,
+            "ci": [
+              0.0625,
+              0.2708333333333333
+            ],
+            "resamples": 8000
+          },
+          "actual_minus_reflected": {
+            "point": 0.2708333333333333,
+            "ci": [
+              0.10416666666666664,
+              0.4375
+            ],
+            "resamples": 8000
+          },
+          "sign_gain": {
+            "point": 0.010416666666666664,
+            "ci": [
+              -0.07291666666666667,
+              0.10416666666666666
+            ],
+            "resamples": 8000
+          },
+          "sign_over_actual": {
+            "point": -0.12499999999999999,
+            "ci": [
+              -0.22916666666666669,
+              -0.020833333333333332
+            ],
+            "resamples": 8000
+          },
+          "auc_track": {
+            "point": 0.5714285714285714,
+            "ci": [
+              0.40472024005939616,
+              0.7330401299585169
+            ],
+            "resamples": 8000
+          },
+          "auc_opposite": {
+            "point": 0.6243386243386243,
+            "ci": [
+              0.4628882323332577,
+              0.7767935189810189
+            ],
+            "resamples": 8000
+          },
+          "auc_margin": {
+            "point": 0.6119929453262787,
+            "ci": [
+              0.45149424890729234,
+              0.7663211700450789
+            ],
+            "resamples": 8000
+          },
+          "auc_image": {
+            "point": 0.6322751322751323,
+            "ci": [
+              0.4691261574074074,
+              0.7875
+            ],
+            "resamples": 8000
+          },
+          "auc_line": {
+            "point": 0.63668430335097,
+            "ci": [
+              0.4713427992724868,
+              0.7890669780643739
+            ],
+            "resamples": 8000
+          },
+          "auc_two_images": {
+            "point": 0.6507936507936508,
+            "ci": [
+              0.48956356736242884,
+              0.8026584922023244
+            ],
+            "resamples": 8000
+          },
+          "auc_track_over_line": {
+            "point": -0.06525573192239864,
+            "ci": [
+              -0.2513708387800947,
+              0.12849837662337665
+            ],
+            "resamples": 8000
+          },
+          "auc_track_over_two_images": {
+            "point": -0.07936507936507942,
+            "ci": [
+              -0.2478341384863123,
+              0.09297912713472489
+            ],
+            "resamples": 8000
+          },
+          "auc_track_over_margin": {
+            "point": -0.040564373897707284,
+            "ci": [
+              -0.25565832873037164,
+              0.17724867724867727
+            ],
+            "resamples": 8000
+          },
+          "auc_track_over_opposite": {
+            "point": -0.05291005291005291,
+            "ci": [
+              -0.18482274159663867,
+              0.08113177910052906
+            ],
+            "resamples": 8000
+          },
+          "auc_track_over_image": {
+            "point": -0.060846560846560926,
+            "ci": [
+              -0.21478260869565213,
+              0.09878077651515142
+            ],
+            "resamples": 8000
+          },
+          "auc_image_over_line": {
+            "point": -0.0044091710758377145,
+            "ci": [
+              -0.17448226686507934,
+              0.16700477771753833
+            ],
+            "resamples": 8000
+          }
+        },
+        "bounded": {
+          "runs": 48,
+          "changed_centers": 0,
+          "actual_only": 16,
+          "reverse_only": 6,
+          "actual_minus_reverse": {
+            "point": 0.20833333333333331,
+            "ci": [
+              0.02083333333333333,
+              0.39583333333333326
+            ],
+            "resamples": 8000
+          },
+          "energy_fraction": {
+            "point": 0.5970992585897202,
+            "ci": [
+              0.562783290878123,
+              0.6298211146889586
+            ],
+            "resamples": 8000
+          }
+        },
+        "half": {
+          "rescued": 16,
+          "lost": 1,
+          "full_failed": 27,
+          "full_success": 21,
+          "metrics": {
+            "full": {
+              "point": 0.4375,
+              "ci": [
+                0.29166666666666663,
+                0.5833333333333333
+              ],
+              "resamples": 8000
+            },
+            "all_half": {
+              "point": 0.75,
+              "ci": [
+                0.625,
+                0.8749999999999999
+              ],
+              "resamples": 8000
+            },
+            "random_half": {
+              "point": 0.59375,
+              "ci": [
+                0.47916666666666663,
+                0.6979166666666667
+              ],
+              "resamples": 8000
+            },
+            "track_over_random": {
+              "point": 0.03385416666666666,
+              "ci": [
+                -0.04166666666666666,
+                0.10763888888888892
+              ],
+              "resamples": 8000
+            },
+            "image_over_random": {
+              "point": 0.05208333333333334,
+              "ci": [
+                -0.010416666666666657,
+                0.12500000000000003
+              ],
+              "resamples": 8000
+            },
+            "margin_over_random": {
+              "point": -0.020833333333333343,
+              "ci": [
+                -0.09375,
+                0.046875
+              ],
+              "resamples": 8000
+            },
+            "two_images_over_random": {
+              "point": 0.09375,
+              "ci": [
+                0.010416666666666657,
+                0.14583333333333337
+              ],
+              "resamples": 8000
+            },
+            "track_over_two_images": {
+              "point": -0.05989583333333334,
+              "ci": [
+                -0.12916666666666662,
+                0.03473557692307677
+              ],
+              "resamples": 8000
+            }
+          }
+        }
+      },
+      "tworooms": {
+        "n": 48,
+        "runs": 48,
+        "actual_only": 12,
+        "reflected_only": 3,
+        "old_flag_disagreement": 0,
+        "old_step_disagreement": 0,
+        "metrics": {
+          "actual": {
+            "point": 0.8125,
+            "ci": [
+              0.6875,
+              0.9166666666666666
+            ],
+            "resamples": 8000
+          },
+          "reflected": {
+            "point": 0.625,
+            "ci": [
+              0.47916666666666663,
+              0.75
+            ],
+            "resamples": 8000
+          },
+          "actual_minus_reflected": {
+            "point": 0.1875,
+            "ci": [
+              0.041666666666666664,
+              0.3333333333333333
+            ],
+            "resamples": 8000
+          },
+          "sign_gain": {
+            "point": 0.03125,
+            "ci": [
+              -0.03125000000000001,
+              0.09375
+            ],
+            "resamples": 8000
+          },
+          "sign_over_actual": {
+            "point": -0.0625,
+            "ci": [
+              -0.16666666666666666,
+              0.03125000000000001
+            ],
+            "resamples": 8000
+          },
+          "auc_track": {
+            "point": 0.5883190883190883,
+            "ci": [
+              0.4259086993970715,
+              0.7445737986270023
+            ],
+            "resamples": 7999
+          },
+          "auc_opposite": {
+            "point": 0.6695156695156695,
+            "ci": [
+              0.4791131935317982,
+              0.8432787698412699
+            ],
+            "resamples": 7999
+          },
+          "auc_margin": {
+            "point": 0.5,
+            "ci": [
+              0.5,
+              0.5
+            ],
+            "resamples": 7999
+          },
+          "auc_image": {
+            "point": 0.6239316239316239,
+            "ci": [
+              0.4213719401219401,
+              0.7985490035490036
+            ],
+            "resamples": 7999
+          },
+          "auc_line": {
+            "point": 0.6225071225071225,
+            "ci": [
+              0.41875,
+              0.7962962962962963
+            ],
+            "resamples": 7999
+          },
+          "auc_two_images": {
+            "point": 0.7977207977207977,
+            "ci": [
+              0.6210826210826211,
+              0.9407407407407408
+            ],
+            "resamples": 7999
+          },
+          "auc_track_over_line": {
+            "point": -0.03418803418803418,
+            "ci": [
+              -0.24999999999999994,
+              0.2208043463857417
+            ],
+            "resamples": 7999
+          },
+          "auc_track_over_two_images": {
+            "point": -0.20940170940170943,
+            "ci": [
+              -0.4230858676207514,
+              0.013937282229965153
+            ],
+            "resamples": 7999
+          },
+          "auc_track_over_margin": {
+            "point": 0.0883190883190883,
+            "ci": [
+              -0.0740913006029285,
+              0.2445737986270023
+            ],
+            "resamples": 7999
+          },
+          "auc_track_over_opposite": {
+            "point": -0.08119658119658124,
+            "ci": [
+              -0.3048780487804878,
+              0.1461991370527957
+            ],
+            "resamples": 7999
+          },
+          "auc_track_over_image": {
+            "point": -0.035612535612535634,
+            "ci": [
+              -0.240079365079365,
+              0.2159271284271284
+            ],
+            "resamples": 7999
+          },
+          "auc_image_over_line": {
+            "point": 0.0014245014245014564,
+            "ci": [
+              -0.09770522758894855,
+              0.0963110269360269
+            ],
+            "resamples": 7999
+          }
+        },
+        "bounded": {
+          "runs": 48,
+          "changed_centers": 0,
+          "actual_only": 4,
+          "reverse_only": 0,
+          "actual_minus_reverse": {
+            "point": 0.08333333333333333,
+            "ci": [
+              0.020833333333333332,
+              0.16666666666666666
+            ],
+            "resamples": 8000
+          },
+          "energy_fraction": {
+            "point": 0.14176036730547617,
+            "ci": [
+              0.12285004343289409,
+              0.16121675037679858
+            ],
+            "resamples": 8000
+          }
+        },
+        "half": {
+          "rescued": 8,
+          "lost": 1,
+          "full_failed": 9,
+          "full_success": 39,
+          "metrics": {
+            "full": {
+              "point": 0.8125,
+              "ci": [
+                0.6875,
+                0.9166666666666666
+              ],
+              "resamples": 8000
+            },
+            "all_half": {
+              "point": 0.9583333333333334,
+              "ci": [
+                0.8958333333333333,
+                1.0
+              ],
+              "resamples": 8000
+            },
+            "random_half": {
+              "point": 0.8854166666666666,
+              "ci": [
+                0.8125,
+                0.9479166666666666
+              ],
+              "resamples": 8000
+            },
+            "track_over_random": {
+              "point": 0.024305555555555552,
+              "ci": [
+                -0.04050925925925925,
+                0.08144954004328993
+              ],
+              "resamples": 8000
+            },
+            "image_over_random": {
+              "point": 0.031250000000000014,
+              "ci": [
+                -0.031249999999999993,
+                0.08333333333333334
+              ],
+              "resamples": 8000
+            },
+            "margin_over_random": {
+              "point": 1.3877787807814457e-17,
+              "ci": [
+                -6.938893903907228e-18,
+                1.3877787807814457e-17
+              ],
+              "resamples": 8000
+            },
+            "two_images_over_random": {
+              "point": 0.05208333333333334,
+              "ci": [
+                -0.010416666666666664,
+                0.10416666666666669
+              ],
+              "resamples": 8000
+            },
+            "track_over_two_images": {
+              "point": -0.02777777777777779,
+              "ci": [
+                -0.10416666666666666,
+                0.041666666666666664
+              ],
+              "resamples": 8000
+            }
+          }
+        }
+      }
+    }
+  }
+}

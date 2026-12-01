@@ -1,0 +1,1 @@
+{"expected": 2010000, "scanned": 2010000, "dimensions": 2, "invalid_rows": 10000, "outside": 0, "on_boundary": 0, "minimum": [-0.9999997456386758, -0.9999998212267112], "maximum": [0.999997942467346, 0.9999991155472572], "stop_reason": null}

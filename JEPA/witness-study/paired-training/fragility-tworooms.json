@@ -1,0 +1,2234 @@
+[
+  {
+    "task": "tworooms",
+    "split": "timing",
+    "family": "wait",
+    "q": 0,
+    "episode": 699,
+    "group": 699,
+    "x": [
+      0.2697226365887962,
+      0.22267085892638197
+    ],
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.0,
+      "physical": 0.6176470588235294,
+      "physical_centered": 0.6176470588235294,
+      "decoded": 0.9117647058823529,
+      "decoded_centered": 0.8529411764705882
+    },
+    "arm_b": {
+      "initial_error": 0.0,
+      "physical": 0.6764705882352942,
+      "physical_centered": 0.6764705882352942,
+      "decoded": 0.9705882352941176,
+      "decoded_centered": 0.9117647058823529
+    }
+  },
+  {
+    "task": "tworooms",
+    "split": "timing",
+    "family": "wait",
+    "q": 1,
+    "episode": 533,
+    "group": 533,
+    "x": [
+      0.26601928574391814,
+      0.06162938094532311
+    ],
+    "fail": [
+      [
+        1,
+        0
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.0,
+      "physical": 0.5588235294117647,
+      "physical_centered": 0.5588235294117647,
+      "decoded": 0.2647058823529412,
+      "decoded_centered": 0.2647058823529412
+    },
+    "arm_b": {
+      "initial_error": 0.0,
+      "physical": 0.4411764705882353,
+      "physical_centered": 0.4411764705882353,
+      "decoded": 0.2647058823529412,
+      "decoded_centered": 0.2647058823529412
+    }
+  },
+  {
+    "task": "tworooms",
+    "split": "timing",
+    "family": "wait",
+    "q": 2,
+    "episode": 697,
+    "group": 697,
+    "x": [
+      0.35181699817509987,
+      0.3690189607648011
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.0,
+      "physical": 0.38235294117647056,
+      "physical_centered": 0.38235294117647056,
+      "decoded": 0.4411764705882353,
+      "decoded_centered": 0.38235294117647056
+    },
+    "arm_b": {
+      "initial_error": 0.0,
+      "physical": 0.3235294117647059,
+      "physical_centered": 0.3235294117647059,
+      "decoded": 0.3235294117647059,
+      "decoded_centered": 0.4411764705882353
+    }
+  },
+  {
+    "task": "tworooms",
+    "split": "timing",
+    "family": "wait",
+    "q": 3,
+    "episode": 564,
+    "group": 564,
+    "x": [
+      0.1953910505821858,
+      0.1793257804175065
+    ],
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.0,
+      "physical": 0.6764705882352942,
+      "physical_centered": 0.6764705882352942,
+      "decoded": 0.5,
+      "decoded_centered": 0.38235294117647056
+    },
+    "arm_b": {
+      "initial_error": 0.0,
+      "physical": 0.6764705882352942,
+      "physical_centered": 0.6764705882352942,
+      "decoded": 0.4411764705882353,
+      "decoded_centered": 0.38235294117647056
+    }
+  },
+  {
+    "task": "tworooms",
+    "split": "timing",
+    "family": "wait",
+    "q": 4,
+    "episode": 709,
+    "group": 709,
+    "x": [
+      0.33481534359589316,
+      0.2444004375574787
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.0,
+      "physical": 0.6764705882352942,
+      "physical_centered": 0.6764705882352942,
+      "decoded": 0.7352941176470589,
+      "decoded_centered": 0.6176470588235294
+    },
+    "arm_b": {
+      "initial_error": 0.0,
+      "physical": 0.5,
+      "physical_centered": 0.5,
+      "decoded": 0.7941176470588235,
+      "decoded_centered": 0.7352941176470589
+    }
+  },
+  {
+    "task": "tworooms",
+    "split": "timing",
+    "family": "wait",
+    "q": 5,
+    "episode": 679,
+    "group": 679,
+    "x": [
+      0.33818033231167516,
+      0.2673520645954959
+    ],
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.0,
+      "physical": 0.5,
+      "physical_centered": 0.5,
+      "decoded": 0.9117647058823529,
+      "decoded_centered": 0.9117647058823529
+    },
+    "arm_b": {
+      "initial_error": 0.0,
+      "physical": 0.6764705882352942,
+      "physical_centered": 0.6764705882352942,
+      "decoded": 0.8529411764705882,
+      "decoded_centered": 0.8529411764705882
+    }
+  },
+  {
+    "task": "tworooms",
+    "split": "timing",
+    "family": "wait",
+    "q": 6,
+    "episode": 574,
+    "group": 574,
+    "x": [
+      0.19985384532219244,
+      0.23354097802659887
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.0,
+      "physical": 0.38235294117647056,
+      "physical_centered": 0.38235294117647056,
+      "decoded": 0.5,
+      "decoded_centered": 0.5
+    },
+    "arm_b": {
+      "initial_error": 0.0,
+      "physical": 0.14705882352941177,
+      "physical_centered": 0.14705882352941177,
+      "decoded": 0.38235294117647056,
+      "decoded_centered": 0.38235294117647056
+    }
+  },
+  {
+    "task": "tworooms",
+    "split": "timing",
+    "family": "wait",
+    "q": 7,
+    "episode": 651,
+    "group": 651,
+    "x": [
+      0.18366655782085814,
+      0.15505951964604892
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.0,
+      "physical": 0.6176470588235294,
+      "physical_centered": 0.6176470588235294,
+      "decoded": 0.5588235294117647,
+      "decoded_centered": 0.4411764705882353
+    },
+    "arm_b": {
+      "initial_error": 0.0,
+      "physical": 0.6176470588235294,
+      "physical_centered": 0.6176470588235294,
+      "decoded": 0.5588235294117647,
+      "decoded_centered": 0.5588235294117647
+    }
+  },
+  {
+    "task": "tworooms",
+    "split": "timing",
+    "family": "wait",
+    "q": 8,
+    "episode": 701,
+    "group": 701,
+    "x": [
+      0.16160731283305602,
+      0.14718034217030965
+    ],
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.0,
+      "physical": 0.38235294117647056,
+      "physical_centered": 0.38235294117647056,
+      "decoded": 0.5,
+      "decoded_centered": 0.4411764705882353
+    },
+    "arm_b": {
+      "initial_error": 0.0,
+      "physical": 0.4411764705882353,
+      "physical_centered": 0.4411764705882353,
+      "decoded": 0.5,
+      "decoded_centered": 0.5
+    }
+  },
+  {
+    "task": "tworooms",
+    "split": "timing",
+    "family": "wait",
+    "q": 9,
+    "episode": 537,
+    "group": 537,
+    "x": [
+      0.1143272403466079,
+      0.10799797268175922
+    ],
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.0,
+      "physical": 0.6176470588235294,
+      "physical_centered": 0.6176470588235294,
+      "decoded": 0.7941176470588235,
+      "decoded_centered": 0.7941176470588235
+    },
+    "arm_b": {
+      "initial_error": 0.0,
+      "physical": 0.6176470588235294,
+      "physical_centered": 0.6176470588235294,
+      "decoded": 0.7941176470588235,
+      "decoded_centered": 0.7941176470588235
+    }
+  },
+  {
+    "task": "tworooms",
+    "split": "timing",
+    "family": "wait",
+    "q": 10,
+    "episode": 672,
+    "group": 672,
+    "x": [
+      0.3709486088528819,
+      0.3734362506592035
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.0,
+      "physical": 0.6764705882352942,
+      "physical_centered": 0.6764705882352942,
+      "decoded": 0.5588235294117647,
+      "decoded_centered": 0.5
+    },
+    "arm_b": {
+      "initial_error": 0.0,
+      "physical": 0.3235294117647059,
+      "physical_centered": 0.3235294117647059,
+      "decoded": 0.5,
+      "decoded_centered": 0.38235294117647056
+    }
+  },
+  {
+    "task": "tworooms",
+    "split": "timing",
+    "family": "wait",
+    "q": 11,
+    "episode": 653,
+    "group": 653,
+    "x": [
+      0.27350245979408394,
+      0.2520476076823655
+    ],
+    "fail": [
+      [
+        1,
+        0
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.0,
+      "physical": 0.7941176470588235,
+      "physical_centered": 0.7941176470588235,
+      "decoded": 0.7352941176470589,
+      "decoded_centered": 0.6176470588235294
+    },
+    "arm_b": {
+      "initial_error": 0.0,
+      "physical": 0.6176470588235294,
+      "physical_centered": 0.6176470588235294,
+      "decoded": 0.7352941176470589,
+      "decoded_centered": 0.6764705882352942
+    }
+  },
+  {
+    "task": "tworooms",
+    "split": "timing",
+    "family": "wait",
+    "q": 12,
+    "episode": 633,
+    "group": 633,
+    "x": [
+      0.25081850453089655,
+      0.21325650759087536
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.0,
+      "physical": 0.5588235294117647,
+      "physical_centered": 0.5588235294117647,
+      "decoded": 0.5,
+      "decoded_centered": 0.5588235294117647
+    },
+    "arm_b": {
+      "initial_error": 0.0,
+      "physical": 0.5,
+      "physical_centered": 0.5,
+      "decoded": 0.38235294117647056,
+      "decoded_centered": 0.4411764705882353
+    }
+  },
+  {
+    "task": "tworooms",
+    "split": "timing",
+    "family": "wait",
+    "q": 13,
+    "episode": 525,
+    "group": 525,
+    "x": [
+      0.22905334383942286,
+      0.12535307592061537
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.0,
+      "physical": 0.3235294117647059,
+      "physical_centered": 0.3235294117647059,
+      "decoded": 0.5,
+      "decoded_centered": 0.4411764705882353
+    },
+    "arm_b": {
+      "initial_error": 0.0,
+      "physical": 0.20588235294117646,
+      "physical_centered": 0.20588235294117646,
+      "decoded": 0.38235294117647056,
+      "decoded_centered": 0.38235294117647056
+    }
+  },
+  {
+    "task": "tworooms",
+    "split": "timing",
+    "family": "wait",
+    "q": 14,
+    "episode": 723,
+    "group": 723,
+    "x": [
+      0.3090499032779711,
+      0.3265359991696873
+    ],
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.0,
+      "physical": 0.5,
+      "physical_centered": 0.5,
+      "decoded": 0.4411764705882353,
+      "decoded_centered": 0.4411764705882353
+    },
+    "arm_b": {
+      "initial_error": 0.0,
+      "physical": 0.4411764705882353,
+      "physical_centered": 0.4411764705882353,
+      "decoded": 0.4411764705882353,
+      "decoded_centered": 0.4411764705882353
+    }
+  },
+  {
+    "task": "tworooms",
+    "split": "timing",
+    "family": "wait",
+    "q": 15,
+    "episode": 656,
+    "group": 656,
+    "x": [
+      0.19548475057006273,
+      0.18875958105703802
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.0,
+      "physical": 0.7352941176470589,
+      "physical_centered": 0.7352941176470589,
+      "decoded": 0.7352941176470589,
+      "decoded_centered": 0.6176470588235294
+    },
+    "arm_b": {
+      "initial_error": 0.0,
+      "physical": 0.6176470588235294,
+      "physical_centered": 0.6176470588235294,
+      "decoded": 0.7941176470588235,
+      "decoded_centered": 0.6764705882352942
+    }
+  },
+  {
+    "task": "tworooms",
+    "split": "replication",
+    "family": "wait",
+    "q": 0,
+    "episode": 961,
+    "group": 961,
+    "x": [
+      0.13211247641835133,
+      0.12317292976846925
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.0,
+      "physical": 0.4411764705882353,
+      "physical_centered": 0.4411764705882353,
+      "decoded": 0.5588235294117647,
+      "decoded_centered": 0.7352941176470589
+    },
+    "arm_b": {
+      "initial_error": 0.0,
+      "physical": 0.4411764705882353,
+      "physical_centered": 0.4411764705882353,
+      "decoded": 0.5588235294117647,
+      "decoded_centered": 0.7941176470588235
+    }
+  },
+  {
+    "task": "tworooms",
+    "split": "replication",
+    "family": "wait",
+    "q": 1,
+    "episode": 776,
+    "group": 776,
+    "x": [
+      0.08146854976559802,
+      0.07596331877052515
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.0,
+      "physical": 0.4411764705882353,
+      "physical_centered": 0.4411764705882353,
+      "decoded": 0.4411764705882353,
+      "decoded_centered": 0.4411764705882353
+    },
+    "arm_b": {
+      "initial_error": 0.0,
+      "physical": 0.5,
+      "physical_centered": 0.5,
+      "decoded": 0.4411764705882353,
+      "decoded_centered": 0.4411764705882353
+    }
+  },
+  {
+    "task": "tworooms",
+    "split": "replication",
+    "family": "wait",
+    "q": 2,
+    "episode": 929,
+    "group": 929,
+    "x": [
+      0.17096159107480582,
+      0.1763435231797222
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.0,
+      "physical": 0.5588235294117647,
+      "physical_centered": 0.5588235294117647,
+      "decoded": 0.8529411764705882,
+      "decoded_centered": 0.8529411764705882
+    },
+    "arm_b": {
+      "initial_error": 0.0,
+      "physical": 0.6176470588235294,
+      "physical_centered": 0.6176470588235294,
+      "decoded": 0.8529411764705882,
+      "decoded_centered": 0.7941176470588235
+    }
+  },
+  {
+    "task": "tworooms",
+    "split": "replication",
+    "family": "wait",
+    "q": 3,
+    "episode": 810,
+    "group": 810,
+    "x": [
+      0.22444936053106507,
+      0.12461224163560988
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.0,
+      "physical": 0.6764705882352942,
+      "physical_centered": 0.6764705882352942,
+      "decoded": 0.5588235294117647,
+      "decoded_centered": 0.7352941176470589
+    },
+    "arm_b": {
+      "initial_error": 0.0,
+      "physical": 0.4411764705882353,
+      "physical_centered": 0.4411764705882353,
+      "decoded": 0.38235294117647056,
+      "decoded_centered": 0.5588235294117647
+    }
+  },
+  {
+    "task": "tworooms",
+    "split": "replication",
+    "family": "wait",
+    "q": 4,
+    "episode": 975,
+    "group": 975,
+    "x": [
+      0.23786563366215727,
+      0.23844943218908396
+    ],
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.0,
+      "physical": 0.5588235294117647,
+      "physical_centered": 0.5588235294117647,
+      "decoded": 0.7352941176470589,
+      "decoded_centered": 0.6764705882352942
+    },
+    "arm_b": {
+      "initial_error": 0.0,
+      "physical": 0.2647058823529412,
+      "physical_centered": 0.2647058823529412,
+      "decoded": 0.6764705882352942,
+      "decoded_centered": 0.6176470588235294
+    }
+  },
+  {
+    "task": "tworooms",
+    "split": "replication",
+    "family": "wait",
+    "q": 5,
+    "episode": 924,
+    "group": 924,
+    "x": [
+      0.2802865381905546,
+      0.3076516554725977
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.0,
+      "physical": 0.6764705882352942,
+      "physical_centered": 0.6764705882352942,
+      "decoded": 0.7941176470588235,
+      "decoded_centered": 0.8529411764705882
+    },
+    "arm_b": {
+      "initial_error": 0.0,
+      "physical": 0.6176470588235294,
+      "physical_centered": 0.6176470588235294,
+      "decoded": 0.9117647058823529,
+      "decoded_centered": 0.9705882352941176
+    }
+  },
+  {
+    "task": "tworooms",
+    "split": "replication",
+    "family": "wait",
+    "q": 6,
+    "episode": 950,
+    "group": 950,
+    "x": [
+      0.09709495305411943,
+      0.13660202633501267
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.0,
+      "physical": 0.7941176470588235,
+      "physical_centered": 0.7941176470588235,
+      "decoded": 0.8529411764705882,
+      "decoded_centered": 0.8529411764705882
+    },
+    "arm_b": {
+      "initial_error": 0.0,
+      "physical": 0.6764705882352942,
+      "physical_centered": 0.6764705882352942,
+      "decoded": 0.8529411764705882,
+      "decoded_centered": 0.8529411764705882
+    }
+  },
+  {
+    "task": "tworooms",
+    "split": "replication",
+    "family": "wait",
+    "q": 7,
+    "episode": 902,
+    "group": 902,
+    "x": [
+      0.4852530814684088,
+      0.4274951491186984
+    ],
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.0,
+      "physical": 0.6176470588235294,
+      "physical_centered": 0.6176470588235294,
+      "decoded": 0.7352941176470589,
+      "decoded_centered": 0.7352941176470589
+    },
+    "arm_b": {
+      "initial_error": 0.0,
+      "physical": 0.5588235294117647,
+      "physical_centered": 0.5588235294117647,
+      "decoded": 0.7941176470588235,
+      "decoded_centered": 0.7352941176470589
+    }
+  },
+  {
+    "task": "tworooms",
+    "split": "replication",
+    "family": "wait",
+    "q": 8,
+    "episode": 939,
+    "group": 939,
+    "x": [
+      0.16745695502131727,
+      0.1355904594371351
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.0,
+      "physical": 0.38235294117647056,
+      "physical_centered": 0.38235294117647056,
+      "decoded": 0.9705882352941176,
+      "decoded_centered": 0.9117647058823529
+    },
+    "arm_b": {
+      "initial_error": 0.0,
+      "physical": 0.5588235294117647,
+      "physical_centered": 0.5588235294117647,
+      "decoded": 0.6176470588235294,
+      "decoded_centered": 0.6176470588235294
+    }
+  },
+  {
+    "task": "tworooms",
+    "split": "replication",
+    "family": "wait",
+    "q": 9,
+    "episode": 817,
+    "group": 817,
+    "x": [
+      0.38638734745940334,
+      0.3800965940901227
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.0,
+      "physical": 0.5,
+      "physical_centered": 0.5,
+      "decoded": 0.8529411764705882,
+      "decoded_centered": 0.7941176470588235
+    },
+    "arm_b": {
+      "initial_error": 0.0,
+      "physical": 0.5,
+      "physical_centered": 0.5,
+      "decoded": 0.8529411764705882,
+      "decoded_centered": 0.7941176470588235
+    }
+  },
+  {
+    "task": "tworooms",
+    "split": "replication",
+    "family": "wait",
+    "q": 10,
+    "episode": 913,
+    "group": 913,
+    "x": [
+      0.29409670539599064,
+      0.26838422202819456
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.0,
+      "physical": 0.3235294117647059,
+      "physical_centered": 0.3235294117647059,
+      "decoded": 0.5,
+      "decoded_centered": 0.4411764705882353
+    },
+    "arm_b": {
+      "initial_error": 0.0,
+      "physical": 0.08823529411764706,
+      "physical_centered": 0.08823529411764706,
+      "decoded": 0.4411764705882353,
+      "decoded_centered": 0.5
+    }
+  },
+  {
+    "task": "tworooms",
+    "split": "replication",
+    "family": "wait",
+    "q": 11,
+    "episode": 957,
+    "group": 957,
+    "x": [
+      0.36418782200420735,
+      0.2768953407447686
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.0,
+      "physical": 0.38235294117647056,
+      "physical_centered": 0.38235294117647056,
+      "decoded": 0.5,
+      "decoded_centered": 0.38235294117647056
+    },
+    "arm_b": {
+      "initial_error": 0.0,
+      "physical": 0.20588235294117646,
+      "physical_centered": 0.20588235294117646,
+      "decoded": 0.4411764705882353,
+      "decoded_centered": 0.4411764705882353
+    }
+  },
+  {
+    "task": "tworooms",
+    "split": "replication",
+    "family": "wait",
+    "q": 12,
+    "episode": 960,
+    "group": 960,
+    "x": [
+      0.07278324961590518,
+      0.22348627971804771
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.0,
+      "physical": 0.38235294117647056,
+      "physical_centered": 0.38235294117647056,
+      "decoded": 0.8529411764705882,
+      "decoded_centered": 0.8529411764705882
+    },
+    "arm_b": {
+      "initial_error": 0.0,
+      "physical": 0.2647058823529412,
+      "physical_centered": 0.2647058823529412,
+      "decoded": 0.6176470588235294,
+      "decoded_centered": 0.6764705882352942
+    }
+  },
+  {
+    "task": "tworooms",
+    "split": "replication",
+    "family": "wait",
+    "q": 13,
+    "episode": 934,
+    "group": 934,
+    "x": [
+      0.11562388399699328,
+      0.05263588459997114
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.0,
+      "physical": 0.7352941176470589,
+      "physical_centered": 0.7352941176470589,
+      "decoded": 0.8529411764705882,
+      "decoded_centered": 0.8529411764705882
+    },
+    "arm_b": {
+      "initial_error": 0.0,
+      "physical": 0.7941176470588235,
+      "physical_centered": 0.7941176470588235,
+      "decoded": 0.8529411764705882,
+      "decoded_centered": 0.8529411764705882
+    }
+  },
+  {
+    "task": "tworooms",
+    "split": "replication",
+    "family": "wait",
+    "q": 14,
+    "episode": 845,
+    "group": 845,
+    "x": [
+      0.41176605212335055,
+      0.39000945120898145
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.0,
+      "physical": 0.7352941176470589,
+      "physical_centered": 0.7352941176470589,
+      "decoded": 0.7941176470588235,
+      "decoded_centered": 0.6764705882352942
+    },
+    "arm_b": {
+      "initial_error": 0.0,
+      "physical": 0.5588235294117647,
+      "physical_centered": 0.5588235294117647,
+      "decoded": 0.7352941176470589,
+      "decoded_centered": 0.6764705882352942
+    }
+  },
+  {
+    "task": "tworooms",
+    "split": "replication",
+    "family": "wait",
+    "q": 15,
+    "episode": 985,
+    "group": 985,
+    "x": [
+      0.13995695967563873,
+      0.21354730303209946
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.0,
+      "physical": 0.5,
+      "physical_centered": 0.5,
+      "decoded": 0.7352941176470589,
+      "decoded_centered": 0.6764705882352942
+    },
+    "arm_b": {
+      "initial_error": 0.0,
+      "physical": 0.5588235294117647,
+      "physical_centered": 0.5588235294117647,
+      "decoded": 0.7352941176470589,
+      "decoded_centered": 0.7352941176470589
+    }
+  },
+  {
+    "task": "tworooms",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 0,
+    "episode": 39,
+    "group": 39,
+    "x": [
+      0.37096577658243046,
+      0.13898119473325277
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.0,
+      "physical": 0.4411764705882353,
+      "physical_centered": 0.4411764705882353,
+      "decoded": 0.5,
+      "decoded_centered": 0.7352941176470589
+    },
+    "arm_b": {
+      "initial_error": 0.06560611724853516,
+      "physical": 0.6764705882352942,
+      "physical_centered": 0.6176470588235294,
+      "decoded": 0.7941176470588235,
+      "decoded_centered": 0.7352941176470589
+    }
+  },
+  {
+    "task": "tworooms",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 2,
+    "episode": 25,
+    "group": 25,
+    "x": [
+      0.3772059978421854,
+      0.3071342123511101
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.0,
+      "physical": 0.5588235294117647,
+      "physical_centered": 0.5588235294117647,
+      "decoded": 0.7941176470588235,
+      "decoded_centered": 0.7941176470588235
+    },
+    "arm_b": {
+      "initial_error": 0.0,
+      "physical": 0.7352941176470589,
+      "physical_centered": 0.7352941176470589,
+      "decoded": 0.8529411764705882,
+      "decoded_centered": 0.8529411764705882
+    }
+  },
+  {
+    "task": "tworooms",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 3,
+    "episode": 115,
+    "group": 115,
+    "x": [
+      0.07601650835413033,
+      0.36448807784799075
+    ],
+    "fail": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.0,
+      "physical": 0.4411764705882353,
+      "physical_centered": 0.4411764705882353,
+      "decoded": 0.4411764705882353,
+      "decoded_centered": 0.4411764705882353
+    },
+    "arm_b": {
+      "initial_error": 0.2536897659301758,
+      "physical": 0.5,
+      "physical_centered": 0.4411764705882353,
+      "decoded": 0.4411764705882353,
+      "decoded_centered": 0.5588235294117647
+    }
+  },
+  {
+    "task": "tworooms",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 4,
+    "episode": 108,
+    "group": 108,
+    "x": [
+      0.48101716205014505,
+      1.32382724803941
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.0,
+      "physical": 0.6176470588235294,
+      "physical_centered": 0.6176470588235294,
+      "decoded": 0.8529411764705882,
+      "decoded_centered": 0.9117647058823529
+    },
+    "arm_b": {
+      "initial_error": 0.3124995231628418,
+      "physical": 0.7352941176470589,
+      "physical_centered": 0.6764705882352942,
+      "decoded": 0.9117647058823529,
+      "decoded_centered": 0.7352941176470589
+    }
+  },
+  {
+    "task": "tworooms",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 5,
+    "episode": 190,
+    "group": 190,
+    "x": [
+      0.2613958156020177,
+      0.5884552023519124
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.0,
+      "physical": 0.2647058823529412,
+      "physical_centered": 0.2647058823529412,
+      "decoded": 0.38235294117647056,
+      "decoded_centered": 0.38235294117647056
+    },
+    "arm_b": {
+      "initial_error": 0.3125,
+      "physical": 0.2647058823529412,
+      "physical_centered": 0.20588235294117646,
+      "decoded": 0.4411764705882353,
+      "decoded_centered": 0.3235294117647059
+    }
+  },
+  {
+    "task": "tworooms",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 6,
+    "episode": 36,
+    "group": 36,
+    "x": [
+      0.1756531160629721,
+      1.1113631417592198
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.0,
+      "physical": 0.6764705882352942,
+      "physical_centered": 0.6764705882352942,
+      "decoded": 0.7352941176470589,
+      "decoded_centered": 0.6764705882352942
+    },
+    "arm_b": {
+      "initial_error": 0.5414078235626221,
+      "physical": 0.7352941176470589,
+      "physical_centered": 0.5588235294117647,
+      "decoded": 0.8529411764705882,
+      "decoded_centered": 0.7941176470588235
+    }
+  },
+  {
+    "task": "tworooms",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 7,
+    "episode": 85,
+    "group": 85,
+    "x": [
+      0.1769873936851727,
+      0.08309252695012549
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.0,
+      "physical": 0.6176470588235294,
+      "physical_centered": 0.6176470588235294,
+      "decoded": 0.20588235294117646,
+      "decoded_centered": 0.14705882352941177
+    },
+    "arm_b": {
+      "initial_error": 0.26547834277153015,
+      "physical": 0.5588235294117647,
+      "physical_centered": 0.6176470588235294,
+      "decoded": 0.14705882352941177,
+      "decoded_centered": 0.14705882352941177
+    }
+  },
+  {
+    "task": "tworooms",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 8,
+    "episode": 146,
+    "group": 146,
+    "x": [
+      0.22452882229843205,
+      0.20417262483657916
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.0,
+      "physical": 0.4411764705882353,
+      "physical_centered": 0.4411764705882353,
+      "decoded": 0.3235294117647059,
+      "decoded_centered": 0.38235294117647056
+    },
+    "arm_b": {
+      "initial_error": 0.0,
+      "physical": 0.4411764705882353,
+      "physical_centered": 0.4411764705882353,
+      "decoded": 0.38235294117647056,
+      "decoded_centered": 0.38235294117647056
+    }
+  },
+  {
+    "task": "tworooms",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 9,
+    "episode": 130,
+    "group": 130,
+    "x": [
+      0.30661712380365475,
+      0.8640190844405435
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.0,
+      "physical": 0.38235294117647056,
+      "physical_centered": 0.38235294117647056,
+      "decoded": 0.4411764705882353,
+      "decoded_centered": 0.4411764705882353
+    },
+    "arm_b": {
+      "initial_error": 0.4229907989501953,
+      "physical": 0.4411764705882353,
+      "physical_centered": 0.38235294117647056,
+      "decoded": 0.6764705882352942,
+      "decoded_centered": 0.3235294117647059
+    }
+  },
+  {
+    "task": "tworooms",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 11,
+    "episode": 18,
+    "group": 18,
+    "x": [
+      0.29060556991958153,
+      0.4749439278030111
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.0,
+      "physical": 0.6176470588235294,
+      "physical_centered": 0.6176470588235294,
+      "decoded": 0.6764705882352942,
+      "decoded_centered": 0.7352941176470589
+    },
+    "arm_b": {
+      "initial_error": 0.5472545623779297,
+      "physical": 0.6764705882352942,
+      "physical_centered": 0.5,
+      "decoded": 0.7352941176470589,
+      "decoded_centered": 0.6176470588235294
+    }
+  },
+  {
+    "task": "tworooms",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 12,
+    "episode": 1,
+    "group": 1,
+    "x": [
+      0.2661688634530812,
+      0.3203005670382396
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.0,
+      "physical": 0.6176470588235294,
+      "physical_centered": 0.6176470588235294,
+      "decoded": 0.7352941176470589,
+      "decoded_centered": 0.7352941176470589
+    },
+    "arm_b": {
+      "initial_error": 9.5367431640625e-07,
+      "physical": 0.4411764705882353,
+      "physical_centered": 0.4411764705882353,
+      "decoded": 0.6764705882352942,
+      "decoded_centered": 0.6764705882352942
+    }
+  },
+  {
+    "task": "tworooms",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 13,
+    "episode": 68,
+    "group": 68,
+    "x": [
+      0.20606130402750597,
+      0.38733820153750503
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.0,
+      "physical": 0.8529411764705882,
+      "physical_centered": 0.8529411764705882,
+      "decoded": 0.9705882352941176,
+      "decoded_centered": 0.9705882352941176
+    },
+    "arm_b": {
+      "initial_error": 0.0,
+      "physical": 0.9117647058823529,
+      "physical_centered": 0.9117647058823529,
+      "decoded": 0.9705882352941176,
+      "decoded_centered": 0.8529411764705882
+    }
+  },
+  {
+    "task": "tworooms",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 14,
+    "episode": 249,
+    "group": 249,
+    "x": [
+      0.43626976671169865,
+      0.2946910235580534
+    ],
+    "fail": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.0,
+      "physical": 0.7352941176470589,
+      "physical_centered": 0.7352941176470589,
+      "decoded": 0.5,
+      "decoded_centered": 0.6176470588235294
+    },
+    "arm_b": {
+      "initial_error": 0.03921985626220703,
+      "physical": 0.8529411764705882,
+      "physical_centered": 0.8529411764705882,
+      "decoded": 0.5,
+      "decoded_centered": 0.5588235294117647
+    }
+  },
+  {
+    "task": "tworooms",
+    "split": "factual-support",
+    "family": "reverse",
+    "q": 15,
+    "episode": 61,
+    "group": 61,
+    "x": [
+      0.12040050892154479,
+      0.10647407242953195
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.0,
+      "physical": 0.5,
+      "physical_centered": 0.5,
+      "decoded": 0.8529411764705882,
+      "decoded_centered": 0.8529411764705882
+    },
+    "arm_b": {
+      "initial_error": 0.0,
+      "physical": 0.5588235294117647,
+      "physical_centered": 0.5588235294117647,
+      "decoded": 0.8529411764705882,
+      "decoded_centered": 0.8529411764705882
+    }
+  },
+  {
+    "task": "tworooms",
+    "split": "probability",
+    "family": "transfer",
+    "q": 0,
+    "episode": 69,
+    "group": 69,
+    "x": [
+      0.18328448050194437,
+      0.42498804431638343
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.0,
+      "physical": 0.5588235294117647,
+      "physical_centered": 0.5588235294117647,
+      "decoded": 0.7352941176470589,
+      "decoded_centered": 0.7941176470588235
+    },
+    "arm_b": {
+      "initial_error": 0.5642518997192383,
+      "physical": 0.7941176470588235,
+      "physical_centered": 0.6764705882352942,
+      "decoded": 0.7352941176470589,
+      "decoded_centered": 0.5588235294117647
+    }
+  },
+  {
+    "task": "tworooms",
+    "split": "probability",
+    "family": "transfer",
+    "q": 1,
+    "episode": 186,
+    "group": 186,
+    "x": [
+      0.2769599876317293,
+      0.9577805654624683
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.0,
+      "physical": 0.4411764705882353,
+      "physical_centered": 0.4411764705882353,
+      "decoded": 0.5,
+      "decoded_centered": 0.4411764705882353
+    },
+    "arm_b": {
+      "initial_error": 0.6374392509460449,
+      "physical": 0.5588235294117647,
+      "physical_centered": 0.3235294117647059,
+      "decoded": 0.9117647058823529,
+      "decoded_centered": 0.38235294117647056
+    }
+  },
+  {
+    "task": "tworooms",
+    "split": "probability",
+    "family": "transfer",
+    "q": 2,
+    "episode": 154,
+    "group": 154,
+    "x": [
+      0.16447727836369383,
+      0.3742063664837668
+    ],
+    "fail": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.0,
+      "physical": 0.4411764705882353,
+      "physical_centered": 0.4411764705882353,
+      "decoded": 0.7941176470588235,
+      "decoded_centered": 0.7352941176470589
+    },
+    "arm_b": {
+      "initial_error": 0.8325867056846619,
+      "physical": 0.7352941176470589,
+      "physical_centered": 0.5,
+      "decoded": 0.7352941176470589,
+      "decoded_centered": 0.7352941176470589
+    }
+  },
+  {
+    "task": "tworooms",
+    "split": "probability",
+    "family": "transfer",
+    "q": 4,
+    "episode": 99,
+    "group": 99,
+    "x": [
+      0.2527210945258274,
+      1.0661693536054024
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.0,
+      "physical": 0.5588235294117647,
+      "physical_centered": 0.5588235294117647,
+      "decoded": 0.3235294117647059,
+      "decoded_centered": 0.3235294117647059
+    },
+    "arm_b": {
+      "initial_error": 0.6615143418312073,
+      "physical": 0.7352941176470589,
+      "physical_centered": 0.5,
+      "decoded": 0.7941176470588235,
+      "decoded_centered": 0.5588235294117647
+    }
+  },
+  {
+    "task": "tworooms",
+    "split": "probability",
+    "family": "transfer",
+    "q": 5,
+    "episode": 223,
+    "group": 223,
+    "x": [
+      0.23940319628742004,
+      0.2806002951070232
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.0,
+      "physical": 0.4411764705882353,
+      "physical_centered": 0.4411764705882353,
+      "decoded": 0.4411764705882353,
+      "decoded_centered": 0.5
+    },
+    "arm_b": {
+      "initial_error": 0.3352871835231781,
+      "physical": 0.38235294117647056,
+      "physical_centered": 0.5,
+      "decoded": 0.38235294117647056,
+      "decoded_centered": 0.4411764705882353
+    }
+  },
+  {
+    "task": "tworooms",
+    "split": "probability",
+    "family": "transfer",
+    "q": 6,
+    "episode": 73,
+    "group": 73,
+    "x": [
+      0.2558468610642329,
+      0.9025618992403476
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.0,
+      "physical": 0.7941176470588235,
+      "physical_centered": 0.7941176470588235,
+      "decoded": 0.9117647058823529,
+      "decoded_centered": 0.9117647058823529
+    },
+    "arm_b": {
+      "initial_error": 0.5651899576187134,
+      "physical": 0.9705882352941176,
+      "physical_centered": 0.8529411764705882,
+      "decoded": 0.9705882352941176,
+      "decoded_centered": 0.6176470588235294
+    }
+  },
+  {
+    "task": "tworooms",
+    "split": "probability",
+    "family": "transfer",
+    "q": 7,
+    "episode": 74,
+    "group": 74,
+    "x": [
+      0.539405838831658,
+      1.0422885845685723
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.0,
+      "physical": 0.5,
+      "physical_centered": 0.5,
+      "decoded": 0.5588235294117647,
+      "decoded_centered": 0.6764705882352942
+    },
+    "arm_b": {
+      "initial_error": 0.702797532081604,
+      "physical": 0.5588235294117647,
+      "physical_centered": 0.7352941176470589,
+      "decoded": 0.6176470588235294,
+      "decoded_centered": 0.7941176470588235
+    }
+  },
+  {
+    "task": "tworooms",
+    "split": "probability",
+    "family": "transfer",
+    "q": 8,
+    "episode": 24,
+    "group": 24,
+    "x": [
+      0.44232097028844,
+      1.2252374890960187
+    ],
+    "fail": [
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.0,
+      "physical": 0.7352941176470589,
+      "physical_centered": 0.7352941176470589,
+      "decoded": 0.7941176470588235,
+      "decoded_centered": 0.7941176470588235
+    },
+    "arm_b": {
+      "initial_error": 0.8482828736305237,
+      "physical": 0.7352941176470589,
+      "physical_centered": 0.6764705882352942,
+      "decoded": 0.9705882352941176,
+      "decoded_centered": 0.7352941176470589
+    }
+  },
+  {
+    "task": "tworooms",
+    "split": "probability",
+    "family": "transfer",
+    "q": 10,
+    "episode": 34,
+    "group": 34,
+    "x": [
+      0.2793791699345344,
+      0.8016506807946905
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.0,
+      "physical": 0.5588235294117647,
+      "physical_centered": 0.5588235294117647,
+      "decoded": 0.7941176470588235,
+      "decoded_centered": 0.7352941176470589
+    },
+    "arm_b": {
+      "initial_error": 0.9040904641151428,
+      "physical": 0.9117647058823529,
+      "physical_centered": 0.7352941176470589,
+      "decoded": 0.8529411764705882,
+      "decoded_centered": 0.4411764705882353
+    }
+  },
+  {
+    "task": "tworooms",
+    "split": "probability",
+    "family": "transfer",
+    "q": 11,
+    "episode": 129,
+    "group": 129,
+    "x": [
+      0.1183965381931965,
+      0.554984356379441
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.0,
+      "physical": 0.5,
+      "physical_centered": 0.5,
+      "decoded": 0.5588235294117647,
+      "decoded_centered": 0.4411764705882353
+    },
+    "arm_b": {
+      "initial_error": 0.8875380158424377,
+      "physical": 0.4411764705882353,
+      "physical_centered": 0.5588235294117647,
+      "decoded": 0.38235294117647056,
+      "decoded_centered": 0.5
+    }
+  },
+  {
+    "task": "tworooms",
+    "split": "probability",
+    "family": "transfer",
+    "q": 12,
+    "episode": 145,
+    "group": 145,
+    "x": [
+      0.11586234600175233,
+      0.7045549713495896
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.0,
+      "physical": 0.38235294117647056,
+      "physical_centered": 0.38235294117647056,
+      "decoded": 0.6764705882352942,
+      "decoded_centered": 0.6764705882352942
+    },
+    "arm_b": {
+      "initial_error": 0.5699633359909058,
+      "physical": 0.6764705882352942,
+      "physical_centered": 0.5588235294117647,
+      "decoded": 0.7941176470588235,
+      "decoded_centered": 0.7352941176470589
+    }
+  },
+  {
+    "task": "tworooms",
+    "split": "probability",
+    "family": "transfer",
+    "q": 13,
+    "episode": 201,
+    "group": 201,
+    "x": [
+      0.147974289047078,
+      0.6284918226174911
+    ],
+    "fail": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.0,
+      "physical": 0.6764705882352942,
+      "physical_centered": 0.6764705882352942,
+      "decoded": 0.4411764705882353,
+      "decoded_centered": 0.5
+    },
+    "arm_b": {
+      "initial_error": 0.5889728665351868,
+      "physical": 0.8529411764705882,
+      "physical_centered": 0.6764705882352942,
+      "decoded": 0.7352941176470589,
+      "decoded_centered": 0.6764705882352942
+    }
+  },
+  {
+    "task": "tworooms",
+    "split": "probability",
+    "family": "transfer",
+    "q": 14,
+    "episode": 227,
+    "group": 227,
+    "x": [
+      0.2918720946099988,
+      0.9877183880786886
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.0,
+      "physical": 0.5,
+      "physical_centered": 0.5,
+      "decoded": 0.5,
+      "decoded_centered": 0.38235294117647056
+    },
+    "arm_b": {
+      "initial_error": 0.858653724193573,
+      "physical": 0.6176470588235294,
+      "physical_centered": 0.6176470588235294,
+      "decoded": 0.3235294117647059,
+      "decoded_centered": 0.7941176470588235
+    }
+  },
+  {
+    "task": "tworooms",
+    "split": "probability",
+    "family": "transfer",
+    "q": 15,
+    "episode": 103,
+    "group": 103,
+    "x": [
+      0.21721256017554103,
+      0.41032661106138657
+    ],
+    "fail": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.0,
+      "physical": 0.6176470588235294,
+      "physical_centered": 0.6176470588235294,
+      "decoded": 0.6764705882352942,
+      "decoded_centered": 0.6176470588235294
+    },
+    "arm_b": {
+      "initial_error": 0.9507699608802795,
+      "physical": 0.6764705882352942,
+      "physical_centered": 0.5,
+      "decoded": 0.5,
+      "decoded_centered": 0.5
+    }
+  },
+  {
+    "task": "tworooms",
+    "split": "probability",
+    "family": "transfer",
+    "q": 16,
+    "episode": 149,
+    "group": 149,
+    "x": [
+      0.1655850661038282,
+      0.3539382553755795
+    ],
+    "fail": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.0,
+      "physical": 0.38235294117647056,
+      "physical_centered": 0.38235294117647056,
+      "decoded": 0.6176470588235294,
+      "decoded_centered": 0.6176470588235294
+    },
+    "arm_b": {
+      "initial_error": 0.1783122569322586,
+      "physical": 0.7352941176470589,
+      "physical_centered": 0.6764705882352942,
+      "decoded": 0.7352941176470589,
+      "decoded_centered": 0.7352941176470589
+    }
+  },
+  {
+    "task": "tworooms",
+    "split": "probability",
+    "family": "transfer",
+    "q": 17,
+    "episode": 182,
+    "group": 182,
+    "x": [
+      0.31278201995824,
+      0.7136994392854633
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.0,
+      "physical": 0.5588235294117647,
+      "physical_centered": 0.5588235294117647,
+      "decoded": 0.38235294117647056,
+      "decoded_centered": 0.4411764705882353
+    },
+    "arm_b": {
+      "initial_error": 0.7667831778526306,
+      "physical": 0.7941176470588235,
+      "physical_centered": 0.6764705882352942,
+      "decoded": 0.9117647058823529,
+      "decoded_centered": 0.5
+    }
+  },
+  {
+    "task": "tworooms",
+    "split": "probability",
+    "family": "transfer",
+    "q": 18,
+    "episode": 246,
+    "group": 246,
+    "x": [
+      0.41589411521997266,
+      1.2269016390914318
+    ],
+    "fail": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.0,
+      "physical": 0.9117647058823529,
+      "physical_centered": 0.9117647058823529,
+      "decoded": 0.7941176470588235,
+      "decoded_centered": 0.8529411764705882
+    },
+    "arm_b": {
+      "initial_error": 0.847663402557373,
+      "physical": 0.8529411764705882,
+      "physical_centered": 0.7941176470588235,
+      "decoded": 0.7941176470588235,
+      "decoded_centered": 0.5
+    }
+  },
+  {
+    "task": "tworooms",
+    "split": "probability",
+    "family": "transfer",
+    "q": 19,
+    "episode": 179,
+    "group": 179,
+    "x": [
+      0.2661776824902536,
+      0.7298874268618215
+    ],
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "arm_a": {
+      "initial_error": 0.0,
+      "physical": 0.5588235294117647,
+      "physical_centered": 0.5588235294117647,
+      "decoded": 0.6764705882352942,
+      "decoded_centered": 0.38235294117647056
+    },
+    "arm_b": {
+      "initial_error": 0.7700023651123047,
+      "physical": 0.9705882352941176,
+      "physical_centered": 0.6764705882352942,
+      "decoded": 0.7941176470588235,
+      "decoded_centered": 0.5
+    }
+  }
+]

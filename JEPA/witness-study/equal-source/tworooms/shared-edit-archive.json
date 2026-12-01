@@ -1,0 +1,1694 @@
+[
+  {
+    "q": 0,
+    "episode": 39,
+    "neighbors": 18.57696533203125,
+    "fixed": 3.879486083984375,
+    "mean": 34.9071044921875,
+    "zero": -21.730539321899414,
+    "task": "tworooms",
+    "group": 39,
+    "batch": "factual-support",
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "q": 2,
+    "episode": 25,
+    "neighbors": 24.2230224609375,
+    "fixed": 33.712646484375,
+    "mean": 0.21356201171875,
+    "zero": -1.9588336944580078,
+    "task": "tworooms",
+    "group": 25,
+    "batch": "factual-support",
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "q": 3,
+    "episode": 115,
+    "neighbors": -58.42657470703125,
+    "fixed": -60.7864990234375,
+    "mean": -16.2447509765625,
+    "zero": 212.35015869140625,
+    "task": "tworooms",
+    "group": 115,
+    "batch": "factual-support",
+    "fail": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "q": 4,
+    "episode": 108,
+    "neighbors": -2.8511962890625,
+    "fixed": 8.069976806640625,
+    "mean": -325.5179748535156,
+    "zero": 184.8221435546875,
+    "task": "tworooms",
+    "group": 108,
+    "batch": "factual-support",
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "q": 5,
+    "episode": 190,
+    "neighbors": 134.2293701171875,
+    "fixed": 70.69544982910156,
+    "mean": 169.69448852539062,
+    "zero": 245.7325439453125,
+    "task": "tworooms",
+    "group": 190,
+    "batch": "factual-support",
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "q": 6,
+    "episode": 36,
+    "neighbors": -13.060150146484375,
+    "fixed": 11.6734619140625,
+    "mean": 316.4654541015625,
+    "zero": 212.63519287109375,
+    "task": "tworooms",
+    "group": 36,
+    "batch": "factual-support",
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "q": 7,
+    "episode": 85,
+    "neighbors": -11.86871337890625,
+    "fixed": 14.485992431640625,
+    "mean": 16.571197509765625,
+    "zero": 6.265326499938965,
+    "task": "tworooms",
+    "group": 85,
+    "batch": "factual-support",
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "q": 8,
+    "episode": 146,
+    "neighbors": 9.474533081054688,
+    "fixed": -21.121429443359375,
+    "mean": -8.29195785522461,
+    "zero": 5.296832084655762,
+    "task": "tworooms",
+    "group": 146,
+    "batch": "factual-support",
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "q": 9,
+    "episode": 130,
+    "neighbors": 101.51496887207031,
+    "fixed": 44.212005615234375,
+    "mean": 227.82321166992188,
+    "zero": 290.05621337890625,
+    "task": "tworooms",
+    "group": 130,
+    "batch": "factual-support",
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "q": 11,
+    "episode": 18,
+    "neighbors": 23.15216064453125,
+    "fixed": -44.16461181640625,
+    "mean": 12.243072509765625,
+    "zero": 273.6643371582031,
+    "task": "tworooms",
+    "group": 18,
+    "batch": "factual-support",
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "q": 12,
+    "episode": 1,
+    "neighbors": 27.623733520507812,
+    "fixed": -13.407073974609375,
+    "mean": 15.722747802734375,
+    "zero": 7.430060386657715,
+    "task": "tworooms",
+    "group": 1,
+    "batch": "factual-support",
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ]
+  },
+  {
+    "q": 13,
+    "episode": 68,
+    "neighbors": 33.715850830078125,
+    "fixed": -15.180267333984375,
+    "mean": -68.03482818603516,
+    "zero": 5.112821578979492,
+    "task": "tworooms",
+    "group": 68,
+    "batch": "factual-support",
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "q": 14,
+    "episode": 249,
+    "neighbors": 42.26982116699219,
+    "fixed": -25.22998046875,
+    "mean": 59.77801513671875,
+    "zero": -17.42081642150879,
+    "task": "tworooms",
+    "group": 249,
+    "batch": "factual-support",
+    "fail": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "q": 15,
+    "episode": 61,
+    "neighbors": -5.264312744140625,
+    "fixed": -6.400604248046875,
+    "mean": 5.013153076171875,
+    "zero": -0.5541763305664062,
+    "task": "tworooms",
+    "group": 61,
+    "batch": "factual-support",
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "q": 0,
+    "episode": 69,
+    "neighbors": 96.7440185546875,
+    "fixed": 39.642822265625,
+    "mean": 45.578216552734375,
+    "zero": 297.4416809082031,
+    "task": "tworooms",
+    "group": 69,
+    "batch": "probability",
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ]
+  },
+  {
+    "q": 1,
+    "episode": 186,
+    "neighbors": 88.18743896484375,
+    "fixed": 85.57733154296875,
+    "mean": -42.267303466796875,
+    "zero": 267.1624450683594,
+    "task": "tworooms",
+    "group": 186,
+    "batch": "probability",
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "q": 2,
+    "episode": 154,
+    "neighbors": 32.7314453125,
+    "fixed": -5.1424560546875,
+    "mean": -14.5948486328125,
+    "zero": 297.0935974121094,
+    "task": "tworooms",
+    "group": 154,
+    "batch": "probability",
+    "fail": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "q": 4,
+    "episode": 99,
+    "neighbors": 104.20985412597656,
+    "fixed": 7.3367156982421875,
+    "mean": 64.09738159179688,
+    "zero": 212.38241577148438,
+    "task": "tworooms",
+    "group": 99,
+    "batch": "probability",
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "q": 5,
+    "episode": 223,
+    "neighbors": 69.68963623046875,
+    "fixed": 40.890106201171875,
+    "mean": -15.640487670898438,
+    "zero": 193.21246337890625,
+    "task": "tworooms",
+    "group": 223,
+    "batch": "probability",
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "q": 6,
+    "episode": 73,
+    "neighbors": 139.12002563476562,
+    "fixed": 37.6785888671875,
+    "mean": 85.40792846679688,
+    "zero": 400.6100769042969,
+    "task": "tworooms",
+    "group": 73,
+    "batch": "probability",
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "q": 7,
+    "episode": 74,
+    "neighbors": 113.19668579101562,
+    "fixed": 25.851776123046875,
+    "mean": -232.83938598632812,
+    "zero": 321.95050048828125,
+    "task": "tworooms",
+    "group": 74,
+    "batch": "probability",
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "q": 8,
+    "episode": 24,
+    "neighbors": 28.19677734375,
+    "fixed": 41.09495544433594,
+    "mean": 115.05975341796875,
+    "zero": 225.041015625,
+    "task": "tworooms",
+    "group": 24,
+    "batch": "probability",
+    "fail": [
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "q": 10,
+    "episode": 34,
+    "neighbors": 157.414306640625,
+    "fixed": 100.33502197265625,
+    "mean": 438.46331787109375,
+    "zero": 419.21466064453125,
+    "task": "tworooms",
+    "group": 34,
+    "batch": "probability",
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "q": 11,
+    "episode": 129,
+    "neighbors": 112.67295837402344,
+    "fixed": 57.5450439453125,
+    "mean": 13.87872314453125,
+    "zero": 327.4058837890625,
+    "task": "tworooms",
+    "group": 129,
+    "batch": "probability",
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "q": 12,
+    "episode": 145,
+    "neighbors": 96.89602661132812,
+    "fixed": 27.8414306640625,
+    "mean": 55.61102294921875,
+    "zero": 197.15225219726562,
+    "task": "tworooms",
+    "group": 145,
+    "batch": "probability",
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "q": 13,
+    "episode": 201,
+    "neighbors": 88.56866455078125,
+    "fixed": 91.01309204101562,
+    "mean": -9.166534423828125,
+    "zero": 364.5416564941406,
+    "task": "tworooms",
+    "group": 201,
+    "batch": "probability",
+    "fail": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "q": 14,
+    "episode": 227,
+    "neighbors": 100.9273681640625,
+    "fixed": 36.971160888671875,
+    "mean": 99.5303955078125,
+    "zero": 396.7944030761719,
+    "task": "tworooms",
+    "group": 227,
+    "batch": "probability",
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "q": 15,
+    "episode": 103,
+    "neighbors": 44.7191162109375,
+    "fixed": 13.93682861328125,
+    "mean": -12.60382080078125,
+    "zero": 281.27960205078125,
+    "task": "tworooms",
+    "group": 103,
+    "batch": "probability",
+    "fail": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ]
+  },
+  {
+    "q": 16,
+    "episode": 149,
+    "neighbors": -5.669464111328125,
+    "fixed": -23.996734619140625,
+    "mean": -8.401275634765625,
+    "zero": 123.85486602783203,
+    "task": "tworooms",
+    "group": 149,
+    "batch": "probability",
+    "fail": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "q": 17,
+    "episode": 182,
+    "neighbors": 4.8033447265625,
+    "fixed": 39.689361572265625,
+    "mean": -100.19949340820312,
+    "zero": 95.30198669433594,
+    "task": "tworooms",
+    "group": 182,
+    "batch": "probability",
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "q": 18,
+    "episode": 246,
+    "neighbors": 82.34922790527344,
+    "fixed": 0.04095458984375,
+    "mean": 84.42741394042969,
+    "zero": 153.510986328125,
+    "task": "tworooms",
+    "group": 246,
+    "batch": "probability",
+    "fail": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "q": 19,
+    "episode": 179,
+    "neighbors": 184.70175170898438,
+    "fixed": 77.8726806640625,
+    "mean": 339.37042236328125,
+    "zero": 349.3574523925781,
+    "task": "tworooms",
+    "group": 179,
+    "batch": "probability",
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "q": 0,
+    "episode": 119,
+    "neighbors": -9.321563720703125,
+    "fixed": -27.661041259765625,
+    "mean": -32.96014404296875,
+    "zero": 398.57244873046875,
+    "task": "tworooms",
+    "group": 119,
+    "batch": "support-holdout",
+    "fail": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "q": 1,
+    "episode": 136,
+    "neighbors": 49.5189208984375,
+    "fixed": 25.41436767578125,
+    "mean": -99.70535278320312,
+    "zero": 216.77163696289062,
+    "task": "tworooms",
+    "group": 136,
+    "batch": "support-holdout",
+    "fail": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ]
+  },
+  {
+    "q": 2,
+    "episode": 143,
+    "neighbors": 78.395751953125,
+    "fixed": 126.4549560546875,
+    "mean": 305.8492736816406,
+    "zero": 438.7593078613281,
+    "task": "tworooms",
+    "group": 143,
+    "batch": "support-holdout",
+    "fail": [
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "q": 3,
+    "episode": 197,
+    "neighbors": 243.5948486328125,
+    "fixed": 126.62509155273438,
+    "mean": 302.85906982421875,
+    "zero": 529.7924194335938,
+    "task": "tworooms",
+    "group": 197,
+    "batch": "support-holdout",
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "q": 4,
+    "episode": 66,
+    "neighbors": 46.17041015625,
+    "fixed": 15.547607421875,
+    "mean": -259.70843505859375,
+    "zero": 186.8974609375,
+    "task": "tworooms",
+    "group": 66,
+    "batch": "support-holdout",
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "q": 5,
+    "episode": 158,
+    "neighbors": 86.35086059570312,
+    "fixed": 23.193115234375,
+    "mean": 31.553680419921875,
+    "zero": 110.90705871582031,
+    "task": "tworooms",
+    "group": 158,
+    "batch": "support-holdout",
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "q": 6,
+    "episode": 194,
+    "neighbors": -27.773910522460938,
+    "fixed": 37.013702392578125,
+    "mean": -79.52517700195312,
+    "zero": 285.9826965332031,
+    "task": "tworooms",
+    "group": 194,
+    "batch": "support-holdout",
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "q": 7,
+    "episode": 48,
+    "neighbors": 64.28335571289062,
+    "fixed": 67.18283081054688,
+    "mean": 63.057861328125,
+    "zero": 307.9171447753906,
+    "task": "tworooms",
+    "group": 48,
+    "batch": "support-holdout",
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "q": 8,
+    "episode": 188,
+    "neighbors": 71.32977294921875,
+    "fixed": 15.995025634765625,
+    "mean": 220.33795166015625,
+    "zero": 291.52630615234375,
+    "task": "tworooms",
+    "group": 188,
+    "batch": "support-holdout",
+    "fail": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "q": 9,
+    "episode": 47,
+    "neighbors": -48.051414489746094,
+    "fixed": -8.615333557128906,
+    "mean": -38.95848083496094,
+    "zero": 12.748136520385742,
+    "task": "tworooms",
+    "group": 47,
+    "batch": "support-holdout",
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "q": 10,
+    "episode": 250,
+    "neighbors": -3.574871063232422,
+    "fixed": 69.1168212890625,
+    "mean": -0.7827968597412109,
+    "zero": 9.306986808776855,
+    "task": "tworooms",
+    "group": 250,
+    "batch": "support-holdout",
+    "fail": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "q": 11,
+    "episode": 58,
+    "neighbors": 85.33642578125,
+    "fixed": 48.287445068359375,
+    "mean": 53.1082763671875,
+    "zero": 279.3607482910156,
+    "task": "tworooms",
+    "group": 58,
+    "batch": "support-holdout",
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "q": 12,
+    "episode": 139,
+    "neighbors": 55.825653076171875,
+    "fixed": 54.590362548828125,
+    "mean": 135.201904296875,
+    "zero": 161.29620361328125,
+    "task": "tworooms",
+    "group": 139,
+    "batch": "support-holdout",
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "q": 13,
+    "episode": 171,
+    "neighbors": 140.19351196289062,
+    "fixed": 56.3157958984375,
+    "mean": 386.29266357421875,
+    "zero": 418.58758544921875,
+    "task": "tworooms",
+    "group": 171,
+    "batch": "support-holdout",
+    "fail": [
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "q": 14,
+    "episode": 49,
+    "neighbors": 191.11912536621094,
+    "fixed": 86.31192016601562,
+    "mean": 12.246337890625,
+    "zero": 292.3460693359375,
+    "task": "tworooms",
+    "group": 49,
+    "batch": "support-holdout",
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "q": 15,
+    "episode": 30,
+    "neighbors": 39.204559326171875,
+    "fixed": -29.32037353515625,
+    "mean": -31.356185913085938,
+    "zero": 119.61498260498047,
+    "task": "tworooms",
+    "group": 30,
+    "batch": "support-holdout",
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "q": 16,
+    "episode": 224,
+    "neighbors": -2.52239990234375,
+    "fixed": 81.51055908203125,
+    "mean": 173.36624145507812,
+    "zero": 235.9176483154297,
+    "task": "tworooms",
+    "group": 224,
+    "batch": "support-holdout",
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ]
+  },
+  {
+    "q": 17,
+    "episode": 124,
+    "neighbors": -74.71121215820312,
+    "fixed": -7.96588134765625,
+    "mean": -342.2039794921875,
+    "zero": 248.97703552246094,
+    "task": "tworooms",
+    "group": 124,
+    "batch": "support-holdout",
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "q": 18,
+    "episode": 52,
+    "neighbors": 150.72906494140625,
+    "fixed": 19.99609375,
+    "mean": 244.08949279785156,
+    "zero": 342.1318054199219,
+    "task": "tworooms",
+    "group": 52,
+    "batch": "support-holdout",
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "q": 19,
+    "episode": 161,
+    "neighbors": 96.44857788085938,
+    "fixed": 28.18548583984375,
+    "mean": 100.38528442382812,
+    "zero": 177.53851318359375,
+    "task": "tworooms",
+    "group": 161,
+    "batch": "support-holdout",
+    "fail": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "q": 0,
+    "episode": 699,
+    "neighbors": 0.68408203125,
+    "fixed": -28.65814208984375,
+    "mean": 3.511505126953125,
+    "zero": -4.837860107421875,
+    "task": "tworooms",
+    "group": 699,
+    "batch": "timing",
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "q": 1,
+    "episode": 533,
+    "neighbors": 4.175750732421875,
+    "fixed": -15.585891723632812,
+    "mean": 41.618499755859375,
+    "zero": -9.266133308410645,
+    "task": "tworooms",
+    "group": 533,
+    "batch": "timing",
+    "fail": [
+      [
+        1,
+        0
+      ]
+    ]
+  },
+  {
+    "q": 2,
+    "episode": 697,
+    "neighbors": -36.26460266113281,
+    "fixed": -16.859115600585938,
+    "mean": -36.87342834472656,
+    "zero": 1.9900779724121094,
+    "task": "tworooms",
+    "group": 697,
+    "batch": "timing",
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "q": 3,
+    "episode": 564,
+    "neighbors": 20.605377197265625,
+    "fixed": 3.96258544921875,
+    "mean": 1.2667236328125,
+    "zero": -0.9737777709960938,
+    "task": "tworooms",
+    "group": 564,
+    "batch": "timing",
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "q": 4,
+    "episode": 709,
+    "neighbors": -57.53175354003906,
+    "fixed": -12.08819580078125,
+    "mean": -5.581085205078125,
+    "zero": -96.0723876953125,
+    "task": "tworooms",
+    "group": 709,
+    "batch": "timing",
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "q": 5,
+    "episode": 679,
+    "neighbors": 92.56590270996094,
+    "fixed": -3.916290283203125,
+    "mean": 161.107421875,
+    "zero": -4.600795745849609,
+    "task": "tworooms",
+    "group": 679,
+    "batch": "timing",
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "q": 6,
+    "episode": 574,
+    "neighbors": 28.744384765625,
+    "fixed": -35.2020263671875,
+    "mean": 9.012298583984375,
+    "zero": 0.7005786895751953,
+    "task": "tworooms",
+    "group": 574,
+    "batch": "timing",
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "q": 7,
+    "episode": 651,
+    "neighbors": 15.40765380859375,
+    "fixed": -19.08599853515625,
+    "mean": -24.477840423583984,
+    "zero": -2.7027230262756348,
+    "task": "tworooms",
+    "group": 651,
+    "batch": "timing",
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "q": 8,
+    "episode": 701,
+    "neighbors": 80.97853088378906,
+    "fixed": -2.0843505859375,
+    "mean": 4.52728271484375,
+    "zero": -0.44570446014404297,
+    "task": "tworooms",
+    "group": 701,
+    "batch": "timing",
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "q": 9,
+    "episode": 537,
+    "neighbors": -11.301422119140625,
+    "fixed": 0.764007568359375,
+    "mean": -21.13128662109375,
+    "zero": 0.562169075012207,
+    "task": "tworooms",
+    "group": 537,
+    "batch": "timing",
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "q": 10,
+    "episode": 672,
+    "neighbors": -85.63111877441406,
+    "fixed": -52.16558837890625,
+    "mean": -61.64940643310547,
+    "zero": -1.8043804168701172,
+    "task": "tworooms",
+    "group": 672,
+    "batch": "timing",
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "q": 11,
+    "episode": 653,
+    "neighbors": 3.7759246826171875,
+    "fixed": -6.11248779296875,
+    "mean": -0.51123046875,
+    "zero": -4.384882926940918,
+    "task": "tworooms",
+    "group": 653,
+    "batch": "timing",
+    "fail": [
+      [
+        1,
+        0
+      ]
+    ]
+  },
+  {
+    "q": 12,
+    "episode": 633,
+    "neighbors": -5.21246337890625,
+    "fixed": -7.33612060546875,
+    "mean": 17.972076416015625,
+    "zero": 2.4824209213256836,
+    "task": "tworooms",
+    "group": 633,
+    "batch": "timing",
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "q": 13,
+    "episode": 525,
+    "neighbors": -105.09916687011719,
+    "fixed": -59.385498046875,
+    "mean": -9.409381866455078,
+    "zero": -21.374176025390625,
+    "task": "tworooms",
+    "group": 525,
+    "batch": "timing",
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "q": 14,
+    "episode": 723,
+    "neighbors": -1.0973358154296875,
+    "fixed": -0.9420623779296875,
+    "mean": -30.992210388183594,
+    "zero": -3.9655656814575195,
+    "task": "tworooms",
+    "group": 723,
+    "batch": "timing",
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "q": 15,
+    "episode": 656,
+    "neighbors": 4.83740234375,
+    "fixed": -29.069244384765625,
+    "mean": 6.39080810546875,
+    "zero": 2.059772491455078,
+    "task": "tworooms",
+    "group": 656,
+    "batch": "timing",
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "q": 0,
+    "episode": 961,
+    "neighbors": 28.743194580078125,
+    "fixed": 8.196624755859375,
+    "mean": 0.587921142578125,
+    "zero": 4.550286293029785,
+    "task": "tworooms",
+    "group": 961,
+    "batch": "replication",
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "q": 1,
+    "episode": 776,
+    "neighbors": 13.708778381347656,
+    "fixed": 7.898612976074219,
+    "mean": -12.311820983886719,
+    "zero": -1.946913719177246,
+    "task": "tworooms",
+    "group": 776,
+    "batch": "replication",
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "q": 2,
+    "episode": 929,
+    "neighbors": -31.5360107421875,
+    "fixed": 0.29302978515625,
+    "mean": -0.47100830078125,
+    "zero": 6.678804397583008,
+    "task": "tworooms",
+    "group": 929,
+    "batch": "replication",
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "q": 3,
+    "episode": 810,
+    "neighbors": -58.20379638671875,
+    "fixed": -24.850860595703125,
+    "mean": 29.92755126953125,
+    "zero": -1.390904426574707,
+    "task": "tworooms",
+    "group": 810,
+    "batch": "replication",
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "q": 4,
+    "episode": 975,
+    "neighbors": -97.69132995605469,
+    "fixed": 5.572296142578125,
+    "mean": -14.58099365234375,
+    "zero": 2.8800048828125,
+    "task": "tworooms",
+    "group": 975,
+    "batch": "replication",
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "q": 5,
+    "episode": 924,
+    "neighbors": 75.18170166015625,
+    "fixed": 16.778961181640625,
+    "mean": 15.1875,
+    "zero": -1.2576904296875,
+    "task": "tworooms",
+    "group": 924,
+    "batch": "replication",
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "q": 6,
+    "episode": 950,
+    "neighbors": -2.4241943359375,
+    "fixed": 8.3765869140625,
+    "mean": -9.077423095703125,
+    "zero": 0.32032203674316406,
+    "task": "tworooms",
+    "group": 950,
+    "batch": "replication",
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "q": 7,
+    "episode": 902,
+    "neighbors": -3.392669677734375,
+    "fixed": -12.061614990234375,
+    "mean": -1.2201919555664062,
+    "zero": 3.6594314575195312,
+    "task": "tworooms",
+    "group": 902,
+    "batch": "replication",
+    "fail": [
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "q": 8,
+    "episode": 939,
+    "neighbors": -84.73678588867188,
+    "fixed": 14.250579833984375,
+    "mean": -59.774658203125,
+    "zero": 3.7925844192504883,
+    "task": "tworooms",
+    "group": 939,
+    "batch": "replication",
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "q": 9,
+    "episode": 817,
+    "neighbors": 13.45184326171875,
+    "fixed": -23.056640625,
+    "mean": 12.188446044921875,
+    "zero": 5.234996795654297,
+    "task": "tworooms",
+    "group": 817,
+    "batch": "replication",
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "q": 10,
+    "episode": 913,
+    "neighbors": 6.845794677734375,
+    "fixed": 5.803253173828125,
+    "mean": 2.145538330078125,
+    "zero": 0.04117012023925781,
+    "task": "tworooms",
+    "group": 913,
+    "batch": "replication",
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "q": 11,
+    "episode": 957,
+    "neighbors": -40.74951171875,
+    "fixed": -13.28265380859375,
+    "mean": 0.23584842681884766,
+    "zero": -25.832901000976562,
+    "task": "tworooms",
+    "group": 957,
+    "batch": "replication",
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "q": 12,
+    "episode": 960,
+    "neighbors": -26.734771728515625,
+    "fixed": -13.50189208984375,
+    "mean": 11.043439865112305,
+    "zero": 4.852222442626953,
+    "task": "tworooms",
+    "group": 960,
+    "batch": "replication",
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "q": 13,
+    "episode": 934,
+    "neighbors": 5.008148193359375,
+    "fixed": -3.7874755859375,
+    "mean": 46.2362060546875,
+    "zero": -3.5201425552368164,
+    "task": "tworooms",
+    "group": 934,
+    "batch": "replication",
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "q": 14,
+    "episode": 845,
+    "neighbors": -3.3584442138671875,
+    "fixed": -2.546966552734375,
+    "mean": 29.64691162109375,
+    "zero": -0.3192157745361328,
+    "task": "tworooms",
+    "group": 845,
+    "batch": "replication",
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  {
+    "q": 15,
+    "episode": 985,
+    "neighbors": -32.75422668457031,
+    "fixed": -13.989501953125,
+    "mean": -13.337554931640625,
+    "zero": -6.6956329345703125,
+    "task": "tworooms",
+    "group": 985,
+    "batch": "replication",
+    "fail": [
+      [
+        0,
+        0
+      ]
+    ]
+  }
+]

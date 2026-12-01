@@ -1,0 +1,327 @@
+{
+  "n": 64,
+  "identical_replays": 64,
+  "distinct_action_endpoints": 64,
+  "rows": [
+    {
+      "episode": 750,
+      "split": "timing",
+      "actions_changed_pixels": true
+    },
+    {
+      "episode": 514,
+      "split": "timing",
+      "actions_changed_pixels": true
+    },
+    {
+      "episode": 675,
+      "split": "timing",
+      "actions_changed_pixels": true
+    },
+    {
+      "episode": 737,
+      "split": "timing",
+      "actions_changed_pixels": true
+    },
+    {
+      "episode": 679,
+      "split": "timing",
+      "actions_changed_pixels": true
+    },
+    {
+      "episode": 657,
+      "split": "timing",
+      "actions_changed_pixels": true
+    },
+    {
+      "episode": 556,
+      "split": "timing",
+      "actions_changed_pixels": true
+    },
+    {
+      "episode": 636,
+      "split": "timing",
+      "actions_changed_pixels": true
+    },
+    {
+      "episode": 602,
+      "split": "timing",
+      "actions_changed_pixels": true
+    },
+    {
+      "episode": 551,
+      "split": "timing",
+      "actions_changed_pixels": true
+    },
+    {
+      "episode": 704,
+      "split": "timing",
+      "actions_changed_pixels": true
+    },
+    {
+      "episode": 684,
+      "split": "timing",
+      "actions_changed_pixels": true
+    },
+    {
+      "episode": 701,
+      "split": "timing",
+      "actions_changed_pixels": true
+    },
+    {
+      "episode": 764,
+      "split": "timing",
+      "actions_changed_pixels": true
+    },
+    {
+      "episode": 706,
+      "split": "timing",
+      "actions_changed_pixels": true
+    },
+    {
+      "episode": 656,
+      "split": "timing",
+      "actions_changed_pixels": true
+    },
+    {
+      "episode": 754,
+      "split": "timing",
+      "actions_changed_pixels": true
+    },
+    {
+      "episode": 587,
+      "split": "timing",
+      "actions_changed_pixels": true
+    },
+    {
+      "episode": 629,
+      "split": "timing",
+      "actions_changed_pixels": true
+    },
+    {
+      "episode": 553,
+      "split": "timing",
+      "actions_changed_pixels": true
+    },
+    {
+      "episode": 699,
+      "split": "timing",
+      "actions_changed_pixels": true
+    },
+    {
+      "episode": 633,
+      "split": "timing",
+      "actions_changed_pixels": true
+    },
+    {
+      "episode": 690,
+      "split": "timing",
+      "actions_changed_pixels": true
+    },
+    {
+      "episode": 521,
+      "split": "timing",
+      "actions_changed_pixels": true
+    },
+    {
+      "episode": 525,
+      "split": "timing",
+      "actions_changed_pixels": true
+    },
+    {
+      "episode": 574,
+      "split": "timing",
+      "actions_changed_pixels": true
+    },
+    {
+      "episode": 709,
+      "split": "timing",
+      "actions_changed_pixels": true
+    },
+    {
+      "episode": 697,
+      "split": "timing",
+      "actions_changed_pixels": true
+    },
+    {
+      "episode": 519,
+      "split": "timing",
+      "actions_changed_pixels": true
+    },
+    {
+      "episode": 595,
+      "split": "timing",
+      "actions_changed_pixels": true
+    },
+    {
+      "episode": 537,
+      "split": "timing",
+      "actions_changed_pixels": true
+    },
+    {
+      "episode": 687,
+      "split": "timing",
+      "actions_changed_pixels": true
+    },
+    {
+      "episode": 715,
+      "split": "timing",
+      "actions_changed_pixels": true
+    },
+    {
+      "episode": 653,
+      "split": "timing",
+      "actions_changed_pixels": true
+    },
+    {
+      "episode": 564,
+      "split": "timing",
+      "actions_changed_pixels": true
+    },
+    {
+      "episode": 672,
+      "split": "timing",
+      "actions_changed_pixels": true
+    },
+    {
+      "episode": 725,
+      "split": "timing",
+      "actions_changed_pixels": true
+    },
+    {
+      "episode": 664,
+      "split": "timing",
+      "actions_changed_pixels": true
+    },
+    {
+      "episode": 702,
+      "split": "timing",
+      "actions_changed_pixels": true
+    },
+    {
+      "episode": 638,
+      "split": "timing",
+      "actions_changed_pixels": true
+    },
+    {
+      "episode": 555,
+      "split": "timing",
+      "actions_changed_pixels": true
+    },
+    {
+      "episode": 760,
+      "split": "timing",
+      "actions_changed_pixels": true
+    },
+    {
+      "episode": 665,
+      "split": "timing",
+      "actions_changed_pixels": true
+    },
+    {
+      "episode": 571,
+      "split": "timing",
+      "actions_changed_pixels": true
+    },
+    {
+      "episode": 651,
+      "split": "timing",
+      "actions_changed_pixels": true
+    },
+    {
+      "episode": 533,
+      "split": "timing",
+      "actions_changed_pixels": true
+    },
+    {
+      "episode": 723,
+      "split": "timing",
+      "actions_changed_pixels": true
+    },
+    {
+      "episode": 596,
+      "split": "timing",
+      "actions_changed_pixels": true
+    },
+    {
+      "episode": 913,
+      "split": "replication",
+      "actions_changed_pixels": true
+    },
+    {
+      "episode": 975,
+      "split": "replication",
+      "actions_changed_pixels": true
+    },
+    {
+      "episode": 939,
+      "split": "replication",
+      "actions_changed_pixels": true
+    },
+    {
+      "episode": 810,
+      "split": "replication",
+      "actions_changed_pixels": true
+    },
+    {
+      "episode": 960,
+      "split": "replication",
+      "actions_changed_pixels": true
+    },
+    {
+      "episode": 957,
+      "split": "replication",
+      "actions_changed_pixels": true
+    },
+    {
+      "episode": 934,
+      "split": "replication",
+      "actions_changed_pixels": true
+    },
+    {
+      "episode": 902,
+      "split": "replication",
+      "actions_changed_pixels": true
+    },
+    {
+      "episode": 961,
+      "split": "replication",
+      "actions_changed_pixels": true
+    },
+    {
+      "episode": 950,
+      "split": "replication",
+      "actions_changed_pixels": true
+    },
+    {
+      "episode": 924,
+      "split": "replication",
+      "actions_changed_pixels": true
+    },
+    {
+      "episode": 845,
+      "split": "replication",
+      "actions_changed_pixels": true
+    },
+    {
+      "episode": 929,
+      "split": "replication",
+      "actions_changed_pixels": true
+    },
+    {
+      "episode": 817,
+      "split": "replication",
+      "actions_changed_pixels": true
+    },
+    {
+      "episode": 776,
+      "split": "replication",
+      "actions_changed_pixels": true
+    },
+    {
+      "episode": 985,
+      "split": "replication",
+      "actions_changed_pixels": true
+    }
+  ]
+}

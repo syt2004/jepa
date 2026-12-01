@@ -1,0 +1,18 @@
+{
+  "n": 12,
+  "worlds": 108,
+  "with_alternative": 11,
+  "far_arm_flips": 5,
+  "far_winner_flips": 0,
+  "far_unique_queries": 0,
+  "any_arm_ambiguous": 9,
+  "any_winner_ambiguous": 0,
+  "any_queries": 0,
+  "repeat_same_pair": 0,
+  "repeat_fixed_winners": 0,
+  "seed_query_cases": [
+    0,
+    0
+  ],
+  "example": null
+}

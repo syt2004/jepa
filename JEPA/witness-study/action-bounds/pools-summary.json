@@ -1,0 +1,118 @@
+{
+  "tworooms": {
+    "n": 48,
+    "hits": [
+      47,
+      47,
+      37,
+      48,
+      48,
+      30
+    ],
+    "best_changed": 33,
+    "elite_overlap": 4.979166666666667,
+    "elite_gain": {
+      "point": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "resamples": 8000
+    },
+    "best_gain": {
+      "point": 0.22916666666666663,
+      "ci": [
+        0.12499999999999999,
+        0.35416666666666663
+      ],
+      "resamples": 8000
+    }
+  },
+  "reacher": {
+    "n": 48,
+    "hits": [
+      23,
+      20,
+      19,
+      25,
+      48,
+      10
+    ],
+    "best_changed": 45,
+    "elite_overlap": 13.416666666666666,
+    "elite_gain": {
+      "point": -0.0625,
+      "ci": [
+        -0.25,
+        0.125
+      ],
+      "resamples": 8000
+    },
+    "best_gain": {
+      "point": 0.125,
+      "ci": [
+        -0.0625,
+        0.3125
+      ],
+      "resamples": 8000
+    }
+  },
+  "pusht": {
+    "n": 48,
+    "hits": [
+      36,
+      36,
+      38,
+      38,
+      48,
+      7
+    ],
+    "best_changed": 0,
+    "elite_overlap": 29.854166666666668,
+    "elite_gain": {
+      "point": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "resamples": 8000
+    },
+    "best_gain": {
+      "point": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "resamples": 8000
+    }
+  },
+  "cube": {
+    "n": 48,
+    "hits": [
+      48,
+      48,
+      47,
+      46,
+      48,
+      33
+    ],
+    "best_changed": 24,
+    "elite_overlap": 15.4375,
+    "elite_gain": {
+      "point": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "resamples": 8000
+    },
+    "best_gain": {
+      "point": -0.020833333333333332,
+      "ci": [
+        -0.0625,
+        0.0
+      ],
+      "resamples": 8000
+    }
+  }
+}

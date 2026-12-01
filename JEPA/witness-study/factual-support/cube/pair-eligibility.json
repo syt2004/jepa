@@ -1,0 +1,178 @@
+[
+  {
+    "q": 0,
+    "episode": 39,
+    "accepted": true,
+    "initial": [
+      0.04431984284169483,
+      0.059852147765253404
+    ],
+    "original": true,
+    "reversed": true
+  },
+  {
+    "q": 1,
+    "episode": 251,
+    "accepted": true,
+    "initial": [
+      0.04993036804781032,
+      0.08627831519484037
+    ],
+    "original": true,
+    "reversed": true
+  },
+  {
+    "q": 2,
+    "episode": 25,
+    "accepted": true,
+    "initial": [
+      0.010531284427449904,
+      0.09522100161100094
+    ],
+    "original": true,
+    "reversed": true
+  },
+  {
+    "q": 3,
+    "episode": 115,
+    "accepted": true,
+    "initial": [
+      0.0,
+      1.3877787807814457e-15
+    ],
+    "original": true,
+    "reversed": true
+  },
+  {
+    "q": 4,
+    "episode": 108,
+    "accepted": true,
+    "initial": [
+      0.05973340600749163,
+      0.12108509203798089
+    ],
+    "original": true,
+    "reversed": true
+  },
+  {
+    "q": 5,
+    "episode": 190,
+    "accepted": true,
+    "initial": [
+      0.05692801557597344,
+      0.0663775691693854
+    ],
+    "original": true,
+    "reversed": true
+  },
+  {
+    "q": 6,
+    "episode": 36,
+    "accepted": true,
+    "initial": [
+      0.0,
+      0.0
+    ],
+    "original": true,
+    "reversed": true
+  },
+  {
+    "q": 7,
+    "episode": 85,
+    "accepted": true,
+    "initial": [
+      0.07983848297477047,
+      0.1817573954403246
+    ],
+    "original": true,
+    "reversed": true
+  },
+  {
+    "q": 8,
+    "episode": 146,
+    "accepted": true,
+    "initial": [
+      0.02494445638550512,
+      0.08313109468791247
+    ],
+    "original": true,
+    "reversed": true
+  },
+  {
+    "q": 9,
+    "episode": 130,
+    "accepted": true,
+    "initial": [
+      0.007044603676188167,
+      0.13307487772134627
+    ],
+    "original": true,
+    "reversed": true
+  },
+  {
+    "q": 10,
+    "episode": 165,
+    "accepted": true,
+    "initial": [
+      0.0,
+      0.0
+    ],
+    "original": true,
+    "reversed": true
+  },
+  {
+    "q": 11,
+    "episode": 18,
+    "accepted": true,
+    "initial": [
+      0.0358282402050927,
+      0.17628629166589932
+    ],
+    "original": true,
+    "reversed": true
+  },
+  {
+    "q": 12,
+    "episode": 1,
+    "accepted": true,
+    "initial": [
+      0.0,
+      0.0
+    ],
+    "original": true,
+    "reversed": true
+  },
+  {
+    "q": 13,
+    "episode": 68,
+    "accepted": true,
+    "initial": [
+      0.0412626425360572,
+      0.17905577740967277
+    ],
+    "original": true,
+    "reversed": true
+  },
+  {
+    "q": 14,
+    "episode": 249,
+    "accepted": true,
+    "initial": [
+      1.734723475976807e-16,
+      3.469446951953614e-16
+    ],
+    "original": true,
+    "reversed": true
+  },
+  {
+    "q": 15,
+    "episode": 61,
+    "accepted": true,
+    "initial": [
+      0.10112129185594644,
+      0.2911096497994207
+    ],
+    "original": true,
+    "reversed": true
+  }
+]
