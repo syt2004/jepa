@@ -1,0 +1,1 @@
+stable-worldmodel==0.1.1
