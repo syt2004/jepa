@@ -1,0 +1,30 @@
+[
+  {
+    "task": "tworooms",
+    "name": "tworoom.tar.zst",
+    "size": 3425937909,
+    "sha256": "494b1a02f0765cd9a0d9daf1786c419ced1009977fc45d01e3158932f8d080ca",
+    "url": "https://hf-mirror.com/datasets/quentinll/lewm-tworooms/resolve/main/tworoom.tar.zst"
+  },
+  {
+    "task": "pusht",
+    "name": "pusht_expert_train.h5.zst",
+    "size": 13136247974,
+    "sha256": "7cfbd6d90fa2f27876379a5ff169715a36ed82edbda64f9e5b5bfa34d212f318",
+    "url": "https://hf-mirror.com/datasets/quentinll/lewm-pusht/resolve/main/pusht_expert_train.h5.zst"
+  },
+  {
+    "task": "reacher",
+    "name": "reacher.tar.zst",
+    "size": 23750614946,
+    "sha256": "4ff2385e49712caa89f21b8e0a246e2614b621d3f22cf2d1224d845e879a1cc2",
+    "url": "https://hf-mirror.com/datasets/quentinll/lewm-reacher/resolve/main/reacher.tar.zst"
+  },
+  {
+    "task": "cube",
+    "name": "cube_single_expert.tar.zst",
+    "size": 46184624478,
+    "sha256": "3725d6a01abd492164441ef0a27e588f52b94a118fab56b96987b1a34a6c2600",
+    "url": "https://hf-mirror.com/datasets/quentinll/lewm-cube/resolve/main/cube_single_expert.tar.zst"
+  }
+]

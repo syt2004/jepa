@@ -1,0 +1,370 @@
+{
+  "as_of": "2026-11-19T18:22Z",
+  "source": "https://raw.githubusercontent.com/dipta007/iclr-2027-rebuttal-radar/34ecff9/docs/data/papers.json",
+  "selection": "exactly 3 ratings of 4",
+  "papers": [
+    {
+      "rank": 1,
+      "number": 4088,
+      "forum": "mztlVxoA85",
+      "title": "Carve VFM: Carving Specialists out of Generalists, Automatic Task-Specific Compression of Vision Foundation Models",
+      "ratings": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "rank": 2,
+      "number": 4501,
+      "forum": "ErDssTAXQA",
+      "title": "Evidence Is All You Need—But Not Forever: Open-World Continual Image Forensics",
+      "ratings": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "rank": 3,
+      "number": 5083,
+      "forum": "20aqR8E6En",
+      "title": "EvoSteer: Restoring Safety in Experience-Driven Agentic Evolution via Activation Steering",
+      "ratings": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "rank": 4,
+      "number": 10345,
+      "forum": "eQAELNKt4a",
+      "title": "OSReward: Instituting Standardized Evaluation for Cross-Platform Computer-Use Reward Models",
+      "ratings": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "rank": 5,
+      "number": 10806,
+      "forum": "RFvMxqnGL9",
+      "title": "SMELT: Scaling Laws for Compute-Matched MoE Looped Transformers",
+      "ratings": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "rank": 6,
+      "number": 11995,
+      "forum": "2RuXSrvuem",
+      "title": "Integral DeltaNet: Improved Linear Attention with Adaptive Memory Integration",
+      "ratings": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "rank": 7,
+      "number": 12797,
+      "forum": "Azyz6klPCa",
+      "title": "TaxoMFM: A Taxonomy-Aware Foundation Model for the Human Gut Microbiome",
+      "ratings": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "rank": 8,
+      "number": 14440,
+      "forum": "SXTGDKLDdB",
+      "title": "Trajectory Matching: Discrete Flow Matching with Structured Actions",
+      "ratings": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "rank": 9,
+      "number": 15173,
+      "forum": "Hul3VALKi0",
+      "title": "Multi-stage Bayesian Optimisation under Unknown Stopping Constraints",
+      "ratings": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "rank": 10,
+      "number": 15829,
+      "forum": "ReOTai8HD3",
+      "title": "DynamicKV: Predictive and Reversible KV-Cache Precision Allocation for Agentic LLM Inference",
+      "ratings": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "rank": 11,
+      "number": 19064,
+      "forum": "yRmdNlDhJS",
+      "title": "LeanPolish: Verified Supervision for Lean Proof Compression",
+      "ratings": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "rank": 12,
+      "number": 21932,
+      "forum": "xT5agIyCVG",
+      "title": "Multilinguality in Hybrid Attention LLMs",
+      "ratings": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "rank": 13,
+      "number": 22968,
+      "forum": "U1ObEVC4A7",
+      "title": "Context Language Models",
+      "ratings": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "rank": 14,
+      "number": 23443,
+      "forum": "2dhoYgHiC2",
+      "title": "Periodic Weak Spots: Phase Sensitivity from Chunked KV-Cache Compression",
+      "ratings": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "rank": 15,
+      "number": 23543,
+      "forum": "fY0in3HE1E",
+      "title": "Minimal Travel Sampling for Metric Path Discrete Flow Models",
+      "ratings": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "rank": 16,
+      "number": 26211,
+      "forum": "uVnBtqEgSk",
+      "title": "Interacting Particle Guidance for Sampling Reward-tilted Generative Priors",
+      "ratings": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "rank": 17,
+      "number": 26575,
+      "forum": "2tazO2bYY3",
+      "title": "Mass Producing Training Data with Surprising Side Effects",
+      "ratings": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "rank": 18,
+      "number": 27788,
+      "forum": "mkncGn42Ir",
+      "title": "Parallel Decoding Distillation for Fast Image and Video Generation",
+      "ratings": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "rank": 19,
+      "number": 28446,
+      "forum": "Jn7WiQ9LtS",
+      "title": "Co-folding with a Soup of Representations",
+      "ratings": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "rank": 20,
+      "number": 29197,
+      "forum": "9N6imeDiHG",
+      "title": "Learning Clean Generative Processes from Noisy Measurements",
+      "ratings": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "rank": 21,
+      "number": 31029,
+      "forum": "LLqzdeta7Y",
+      "title": "Proper Learning of Signed Narrow ReLU Networks",
+      "ratings": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "rank": 22,
+      "number": 33909,
+      "forum": "CqEHkct4Dm",
+      "title": "Topographic Soft Matching Distance (TSMD): A Framework for Comparing the Spatial Organization of Neural Tuning",
+      "ratings": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "rank": 23,
+      "number": 35804,
+      "forum": "iikGG5Se3J",
+      "title": "DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D reconstruction",
+      "ratings": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "rank": 24,
+      "number": 36378,
+      "forum": "al2VWDI7lR",
+      "title": "Where MLLMs Fail and Why: Causal Task Decomposition for Capability Failure Diagnosis",
+      "ratings": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "rank": 25,
+      "number": 39437,
+      "forum": "3LkAAAp6uA",
+      "title": "Constant Regret in Finite Games via Higher-Order Optimism",
+      "ratings": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "rank": 26,
+      "number": 42215,
+      "forum": "5nZYvSLKhV",
+      "title": "UltraBERT: Beyond the Limit of BERT Pre-Training",
+      "ratings": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "rank": 27,
+      "number": 45284,
+      "forum": "m5TLPK0U7O",
+      "title": "Latent Taxonomies: How Property Induction Develops in Language Model Pre-training",
+      "ratings": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "rank": 28,
+      "number": 47490,
+      "forum": "PTsclw583x",
+      "title": "What Defines a High-Quality Generated Material? Stress-Testing Generative Models on Amorphous Matter",
+      "ratings": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "rank": 29,
+      "number": 49327,
+      "forum": "rGUbthevD0",
+      "title": "Inherent Trade-offs when Enforcing Correct Data Symmetries in Multi-head Self-attention",
+      "ratings": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "rank": 30,
+      "number": 50344,
+      "forum": "q1jd5DsPfx",
+      "title": "DecodingTrust-Agent Platform (DTap): A Controllable and Interactive Red-Teaming Platform for AI Agents",
+      "ratings": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "rank": 31,
+      "number": 50478,
+      "forum": "6pbC57phxh",
+      "title": "Variable-Width Transformers",
+      "ratings": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "rank": 32,
+      "number": 51628,
+      "forum": "NpBFkL2BTm",
+      "title": "Books, Copyright, and the Future of Foundation Models: An Empirical Study of Fiction in Pretraining",
+      "ratings": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "rank": 33,
+      "number": 60501,
+      "forum": "ldn229Iy07",
+      "title": "Outperforming 1000 Euclidean Layers With Hyperbolic Contrastive RL",
+      "ratings": [
+        4,
+        4,
+        4
+      ]
+    }
+  ]
+}
