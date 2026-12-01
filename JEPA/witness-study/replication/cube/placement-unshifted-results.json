@@ -1,0 +1,146 @@
+[
+  {
+    "q": 0,
+    "early_logged": true,
+    "late_logged": true,
+    "eligible": true,
+    "core_close": true,
+    "early_success": true,
+    "late_success": true
+  },
+  {
+    "q": 1,
+    "early_logged": true,
+    "late_logged": true,
+    "eligible": true,
+    "core_close": true,
+    "early_success": true,
+    "late_success": true
+  },
+  {
+    "q": 2,
+    "early_logged": true,
+    "late_logged": true,
+    "eligible": true,
+    "core_close": true,
+    "early_success": true,
+    "late_success": true
+  },
+  {
+    "q": 3,
+    "early_logged": true,
+    "late_logged": true,
+    "eligible": true,
+    "core_close": true,
+    "early_success": true,
+    "late_success": true
+  },
+  {
+    "q": 4,
+    "early_logged": true,
+    "late_logged": true,
+    "eligible": true,
+    "core_close": true,
+    "early_success": true,
+    "late_success": true
+  },
+  {
+    "q": 5,
+    "early_logged": true,
+    "late_logged": true,
+    "eligible": true,
+    "core_close": true,
+    "early_success": true,
+    "late_success": true
+  },
+  {
+    "q": 6,
+    "early_logged": true,
+    "late_logged": true,
+    "eligible": true,
+    "core_close": true,
+    "early_success": true,
+    "late_success": true
+  },
+  {
+    "q": 7,
+    "early_logged": true,
+    "late_logged": true,
+    "eligible": true,
+    "core_close": true,
+    "early_success": true,
+    "late_success": false
+  },
+  {
+    "q": 8,
+    "early_logged": true,
+    "late_logged": true,
+    "eligible": true,
+    "core_close": true,
+    "early_success": true,
+    "late_success": false
+  },
+  {
+    "q": 9,
+    "early_logged": true,
+    "late_logged": true,
+    "eligible": true,
+    "core_close": true,
+    "early_success": true,
+    "late_success": true
+  },
+  {
+    "q": 10,
+    "early_logged": true,
+    "late_logged": true,
+    "eligible": true,
+    "core_close": true,
+    "early_success": true,
+    "late_success": true
+  },
+  {
+    "q": 11,
+    "early_logged": true,
+    "late_logged": true,
+    "eligible": true,
+    "core_close": true,
+    "early_success": true,
+    "late_success": true
+  },
+  {
+    "q": 12,
+    "early_logged": true,
+    "late_logged": true,
+    "eligible": true,
+    "core_close": true,
+    "early_success": true,
+    "late_success": true
+  },
+  {
+    "q": 13,
+    "early_logged": true,
+    "late_logged": true,
+    "eligible": true,
+    "core_close": true,
+    "early_success": true,
+    "late_success": false
+  },
+  {
+    "q": 14,
+    "early_logged": true,
+    "late_logged": true,
+    "eligible": true,
+    "core_close": true,
+    "early_success": true,
+    "late_success": true
+  },
+  {
+    "q": 15,
+    "early_logged": true,
+    "late_logged": true,
+    "eligible": true,
+    "core_close": true,
+    "early_success": true,
+    "late_success": true
+  }
+]

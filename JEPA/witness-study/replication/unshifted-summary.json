@@ -1,0 +1,8 @@
+{
+  "eligible": 53,
+  "early_failed": 7,
+  "late_failed": 12,
+  "only_late_failed": 9,
+  "only_early_failed": 4,
+  "paired_exact_p": 0.266845703125
+}

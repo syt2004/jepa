@@ -1,0 +1,898 @@
+{
+  "tasks": {
+    "tworooms": {
+      "total": 48,
+      "eligible": 48,
+      "failures": 15,
+      "scores": {
+        "score": {
+          "low": [
+            10,
+            24
+          ],
+          "high": [
+            5,
+            24
+          ],
+          "rho": -0.24489795918367346,
+          "rho_fewer_prior_hits": 0.17743931828722925,
+          "rho_observed_score": 1.0,
+          "auc": 0.3515151515151515,
+          "ci": [
+            0.20606060606060606,
+            0.5111111111111111
+          ],
+          "pair_count": 495,
+          "main_wins_differing_pairs": 0,
+          "baseline_wins_differing_pairs": 0
+        },
+        "reverse": {
+          "low": [
+            10,
+            24
+          ],
+          "high": [
+            5,
+            24
+          ],
+          "rho": -0.09205384281372123,
+          "rho_fewer_prior_hits": -0.13143026721561213,
+          "rho_observed_score": 0.3522579244463743,
+          "auc": 0.4,
+          "ci": [
+            0.24444444444444444,
+            0.5636363636363636
+          ],
+          "pair_count": 495,
+          "main_wins_differing_pairs": 77,
+          "baseline_wins_differing_pairs": 101
+        },
+        "timing": {
+          "low": [
+            6,
+            24
+          ],
+          "high": [
+            9,
+            24
+          ],
+          "rho": 0.07240555796786799,
+          "rho_fewer_prior_hits": 0.21600572874432006,
+          "rho_observed_score": 0.09769865392965696,
+          "auc": 0.6,
+          "ci": [
+            0.42828282828282827,
+            0.76570707070707
+          ],
+          "pair_count": 495,
+          "main_wins_differing_pairs": 53,
+          "baseline_wins_differing_pairs": 176
+        },
+        "directness": {
+          "low": [
+            11,
+            24
+          ],
+          "high": [
+            4,
+            24
+          ],
+          "rho": -0.27105948762483717,
+          "rho_fewer_prior_hits": 0.13272709095905233,
+          "rho_observed_score": 0.8950282240555796,
+          "auc": 0.31717171717171716,
+          "ci": [
+            0.17373737373737375,
+            0.472777777777777
+          ],
+          "pair_count": 495,
+          "main_wins_differing_pairs": 41,
+          "baseline_wins_differing_pairs": 24
+        },
+        "goal_motion": {
+          "low": [
+            9,
+            24
+          ],
+          "high": [
+            6,
+            24
+          ],
+          "rho": -0.007924446374294397,
+          "rho_fewer_prior_hits": 0.2001619256179421,
+          "rho_observed_score": 0.5166087711680417,
+          "auc": 0.44242424242424244,
+          "ci": [
+            0.2767676767676768,
+            0.5980303030303022
+          ],
+          "pair_count": 495,
+          "main_wins_differing_pairs": 53,
+          "baseline_wins_differing_pairs": 98
+        },
+        "arc": {
+          "low": [
+            3,
+            24
+          ],
+          "high": [
+            12,
+            24
+          ],
+          "rho": 0.2803951367781155,
+          "rho_fewer_prior_hits": 0.19390334146481772,
+          "rho_observed_score": -0.5726226660877117,
+          "auc": 0.7474747474747475,
+          "ci": [
+            0.593939393939394,
+            0.8787878787878788
+          ],
+          "pair_count": 495,
+          "main_wins_differing_pairs": 80,
+          "baseline_wins_differing_pairs": 276
+        },
+        "total_error": {
+          "low": [
+            7,
+            24
+          ],
+          "high": [
+            8,
+            24
+          ],
+          "rho": 0.04211897524967434,
+          "rho_fewer_prior_hits": 0.10955341450018635,
+          "rho_observed_score": -0.23284845853234912,
+          "auc": 0.5696969696969697,
+          "ci": [
+            0.35555555555555557,
+            0.7656565656565657
+          ],
+          "pair_count": 495,
+          "main_wins_differing_pairs": 85,
+          "baseline_wins_differing_pairs": 193
+        },
+        "imagined": {
+          "low": [
+            10,
+            24
+          ],
+          "high": [
+            5,
+            24
+          ],
+          "rho": -0.24880590534085972,
+          "rho_fewer_prior_hits": 0.1637944771605977,
+          "rho_observed_score": 0.9811115935735996,
+          "auc": 0.3414141414141414,
+          "ci": [
+            0.19595959595959597,
+            0.498989898989899
+          ],
+          "pair_count": 495,
+          "main_wins_differing_pairs": 15,
+          "baseline_wins_differing_pairs": 10
+        },
+        "surrogate": {
+          "low": [
+            10,
+            24
+          ],
+          "high": [
+            5,
+            24
+          ],
+          "rho": -0.24489795918367346,
+          "rho_fewer_prior_hits": 0.22316645115375067,
+          "rho_observed_score": 0.9785062961354755,
+          "auc": 0.35353535353535354,
+          "ci": [
+            0.20404040404040405,
+            0.5111111111111111
+          ],
+          "pair_count": 495,
+          "main_wins_differing_pairs": 15,
+          "baseline_wins_differing_pairs": 16
+        }
+      }
+    },
+    "reacher": {
+      "total": 48,
+      "eligible": 48,
+      "failures": 41,
+      "scores": {
+        "score": {
+          "low": [
+            21,
+            24
+          ],
+          "high": [
+            20,
+            24
+          ],
+          "rho": -0.009661311333043857,
+          "rho_fewer_prior_hits": 0.29170090608242255,
+          "rho_observed_score": 1.0,
+          "auc": 0.5365853658536586,
+          "ci": [
+            0.2787456445993031,
+            0.7805749128919848
+          ],
+          "pair_count": 287,
+          "main_wins_differing_pairs": 0,
+          "baseline_wins_differing_pairs": 0
+        },
+        "reverse": {
+          "low": [
+            19,
+            24
+          ],
+          "high": [
+            22,
+            24
+          ],
+          "rho": 0.06719496309161962,
+          "rho_fewer_prior_hits": -0.260666881692207,
+          "rho_observed_score": 0.0017368649587494573,
+          "auc": 0.7630662020905923,
+          "ci": [
+            0.5400696864111498,
+            0.9442508710801394
+          ],
+          "pair_count": 287,
+          "main_wins_differing_pairs": 25,
+          "baseline_wins_differing_pairs": 90
+        },
+        "timing": {
+          "low": [
+            21,
+            24
+          ],
+          "high": [
+            20,
+            24
+          ],
+          "rho": -0.06936604429005645,
+          "rho_fewer_prior_hits": 0.29122782644232775,
+          "rho_observed_score": 0.3682153712548849,
+          "auc": 0.397212543554007,
+          "ci": [
+            0.21254355400696864,
+            0.5923344947735192
+          ],
+          "pair_count": 287,
+          "main_wins_differing_pairs": 73,
+          "baseline_wins_differing_pairs": 33
+        },
+        "directness": {
+          "low": [
+            20,
+            24
+          ],
+          "high": [
+            21,
+            24
+          ],
+          "rho": 0.025944420321320015,
+          "rho_fewer_prior_hits": 0.135963088563231,
+          "rho_observed_score": 0.8911202778983934,
+          "auc": 0.5958188153310104,
+          "ci": [
+            0.37630662020905925,
+            0.7979094076655052
+          ],
+          "pair_count": 287,
+          "main_wins_differing_pairs": 12,
+          "baseline_wins_differing_pairs": 29
+        },
+        "goal_motion": {
+          "low": [
+            20,
+            24
+          ],
+          "high": [
+            21,
+            24
+          ],
+          "rho": 0.15392965696917063,
+          "rho_fewer_prior_hits": 0.3616220768884265,
+          "rho_observed_score": 0.2693226226660877,
+          "auc": 0.6585365853658537,
+          "ci": [
+            0.3902439024390244,
+            0.8954703832752613
+          ],
+          "pair_count": 287,
+          "main_wins_differing_pairs": 24,
+          "baseline_wins_differing_pairs": 59
+        },
+        "arc": {
+          "low": [
+            20,
+            24
+          ],
+          "high": [
+            21,
+            24
+          ],
+          "rho": 0.1622883195831524,
+          "rho_fewer_prior_hits": 0.3128948739586673,
+          "rho_observed_score": -0.28462874511506725,
+          "auc": 0.5296167247386759,
+          "ci": [
+            0.31010452961672474,
+            0.7421602787456446
+          ],
+          "pair_count": 287,
+          "main_wins_differing_pairs": 78,
+          "baseline_wins_differing_pairs": 76
+        },
+        "total_error": {
+          "low": [
+            18,
+            24
+          ],
+          "high": [
+            23,
+            24
+          ],
+          "rho": 0.510855405992184,
+          "rho_fewer_prior_hits": -0.02847939433370392,
+          "rho_observed_score": 0.12961354754667823,
+          "auc": 0.7735191637630662,
+          "ci": [
+            0.627177700348432,
+            0.9024390243902439
+          ],
+          "pair_count": 287,
+          "main_wins_differing_pairs": 30,
+          "baseline_wins_differing_pairs": 98
+        },
+        "imagined": {
+          "low": [
+            21,
+            24
+          ],
+          "high": [
+            20,
+            24
+          ],
+          "rho": -0.05568823273990447,
+          "rho_fewer_prior_hits": 0.17655332168336052,
+          "rho_observed_score": 0.9349761181068172,
+          "auc": 0.5505226480836237,
+          "ci": [
+            0.30662020905923343,
+            0.7839721254355401
+          ],
+          "pair_count": 287,
+          "main_wins_differing_pairs": 11,
+          "baseline_wins_differing_pairs": 15
+        },
+        "surrogate": {
+          "low": [
+            21,
+            24
+          ],
+          "high": [
+            20,
+            24
+          ],
+          "rho": 0.029635258358662615,
+          "rho_fewer_prior_hits": 0.28725395746553184,
+          "rho_observed_score": 0.9757924446374294,
+          "auc": 0.5853658536585366,
+          "ci": [
+            0.33797909407665505,
+            0.818815331010453
+          ],
+          "pair_count": 287,
+          "main_wins_differing_pairs": 4,
+          "baseline_wins_differing_pairs": 18
+        }
+      }
+    },
+    "pusht": {
+      "total": 48,
+      "eligible": 48,
+      "failures": 3,
+      "scores": {
+        "score": {
+          "low": [
+            1,
+            24
+          ],
+          "high": [
+            2,
+            24
+          ],
+          "rho": 0.1812852800694746,
+          "rho_fewer_prior_hits": 0.048621663832631515,
+          "rho_observed_score": 1.0,
+          "auc": 0.7037037037037037,
+          "ci": [
+            0.2222222222222222,
+            0.9925925925925926
+          ],
+          "pair_count": 135,
+          "main_wins_differing_pairs": 0,
+          "baseline_wins_differing_pairs": 0
+        },
+        "reverse": {
+          "low": [
+            2,
+            24
+          ],
+          "high": [
+            1,
+            24
+          ],
+          "rho": -0.14871906209292227,
+          "rho_fewer_prior_hits": -0.5348383021589468,
+          "rho_observed_score": 0.002930959617889709,
+          "auc": 0.31851851851851853,
+          "ci": [
+            0.1111111111111111,
+            0.5555555555555556
+          ],
+          "pair_count": 135,
+          "main_wins_differing_pairs": 72,
+          "baseline_wins_differing_pairs": 20
+        },
+        "timing": {
+          "low": [
+            1,
+            24
+          ],
+          "high": [
+            2,
+            24
+          ],
+          "rho": 0.21417716022579245,
+          "rho_fewer_prior_hits": 0.5001085422784957,
+          "rho_observed_score": 0.6311333043855839,
+          "auc": 0.674074074074074,
+          "ci": [
+            0.15555555555555556,
+            1.0
+          ],
+          "pair_count": 135,
+          "main_wins_differing_pairs": 9,
+          "baseline_wins_differing_pairs": 5
+        },
+        "directness": {
+          "low": [
+            1,
+            24
+          ],
+          "high": [
+            2,
+            24
+          ],
+          "rho": -0.007056013894919669,
+          "rho_fewer_prior_hits": -0.28825700700774404,
+          "rho_observed_score": 0.8187147199305255,
+          "auc": 0.7037037037037037,
+          "ci": [
+            0.37777777777777777,
+            0.9481481481481482
+          ],
+          "pair_count": 135,
+          "main_wins_differing_pairs": 8,
+          "baseline_wins_differing_pairs": 8
+        },
+        "goal_motion": {
+          "low": [
+            2,
+            24
+          ],
+          "high": [
+            1,
+            24
+          ],
+          "rho": -0.3450933564915328,
+          "rho_fewer_prior_hits": -0.045148687844586415,
+          "rho_observed_score": -0.3735345201910551,
+          "auc": 0.2814814814814815,
+          "ci": [
+            0.0,
+            0.8
+          ],
+          "pair_count": 135,
+          "main_wins_differing_pairs": 86,
+          "baseline_wins_differing_pairs": 29
+        },
+        "arc": {
+          "low": [
+            2,
+            24
+          ],
+          "high": [
+            1,
+            24
+          ],
+          "rho": -0.22666087711680416,
+          "rho_fewer_prior_hits": 0.18059475137834566,
+          "rho_observed_score": -0.647524967433782,
+          "auc": 0.3037037037037037,
+          "ci": [
+            0.0,
+            0.8444444444444444
+          ],
+          "pair_count": 135,
+          "main_wins_differing_pairs": 89,
+          "baseline_wins_differing_pairs": 35
+        },
+        "total_error": {
+          "low": [
+            2,
+            24
+          ],
+          "high": [
+            1,
+            24
+          ],
+          "rho": 0.13634389926183238,
+          "rho_fewer_prior_hits": 0.1562839194620299,
+          "rho_observed_score": 0.04548415110725141,
+          "auc": 0.4740740740740741,
+          "ci": [
+            0.2,
+            0.7555555555555555
+          ],
+          "pair_count": 135,
+          "main_wins_differing_pairs": 59,
+          "baseline_wins_differing_pairs": 28
+        },
+        "imagined": {
+          "low": [
+            1,
+            24
+          ],
+          "high": [
+            2,
+            24
+          ],
+          "rho": 0.16771602257924448,
+          "rho_fewer_prior_hits": 0.1215541595815788,
+          "rho_observed_score": 0.9696048632218845,
+          "auc": 0.7111111111111111,
+          "ci": [
+            0.26666666666666666,
+            0.9925925925925926
+          ],
+          "pair_count": 135,
+          "main_wins_differing_pairs": 2,
+          "baseline_wins_differing_pairs": 3
+        },
+        "surrogate": {
+          "low": [
+            1,
+            24
+          ],
+          "high": [
+            2,
+            24
+          ],
+          "rho": 0.14383412939643941,
+          "rho_fewer_prior_hits": 0.10766225562939835,
+          "rho_observed_score": 0.9767694311767261,
+          "auc": 0.7333333333333333,
+          "ci": [
+            0.28888888888888886,
+            1.0
+          ],
+          "pair_count": 135,
+          "main_wins_differing_pairs": 1,
+          "baseline_wins_differing_pairs": 5
+        }
+      }
+    },
+    "cube": {
+      "total": 48,
+      "eligible": 48,
+      "failures": 5,
+      "scores": {
+        "score": {
+          "low": [
+            0,
+            24
+          ],
+          "high": [
+            5,
+            24
+          ],
+          "rho": 0.5458494147586244,
+          "rho_fewer_prior_hits": 0.09718363383193832,
+          "rho_observed_score": 1.0,
+          "auc": 0.8046511627906977,
+          "ci": [
+            0.6651162790697674,
+            0.9209302325581395
+          ],
+          "pair_count": 215,
+          "main_wins_differing_pairs": 0,
+          "baseline_wins_differing_pairs": 0
+        },
+        "reverse": {
+          "low": [
+            4,
+            24
+          ],
+          "high": [
+            1,
+            24
+          ],
+          "rho": -0.068244749786313,
+          "rho_fewer_prior_hits": -0.5222495507889926,
+          "rho_observed_score": 0.1310247503256622,
+          "auc": 0.4232558139534884,
+          "ci": [
+            0.2558139534883721,
+            0.5953488372093023
+          ],
+          "pair_count": 215,
+          "main_wins_differing_pairs": 100,
+          "baseline_wins_differing_pairs": 18
+        },
+        "timing": {
+          "low": [
+            0,
+            24
+          ],
+          "high": [
+            5,
+            24
+          ],
+          "rho": 0.40089039969939144,
+          "rho_fewer_prior_hits": 0.31427207514633754,
+          "rho_observed_score": 0.700825010855406,
+          "auc": 0.8558139534883721,
+          "ci": [
+            0.7302325581395349,
+            0.958139534883721
+          ],
+          "pair_count": 215,
+          "main_wins_differing_pairs": 11,
+          "baseline_wins_differing_pairs": 22
+        },
+        "directness": {
+          "low": [
+            0,
+            24
+          ],
+          "high": [
+            5,
+            24
+          ],
+          "rho": 0.46126284342443524,
+          "rho_fewer_prior_hits": -0.1056197131576274,
+          "rho_observed_score": 0.8655015197568389,
+          "auc": 0.7023255813953488,
+          "ci": [
+            0.5581395348837209,
+            0.8372093023255814
+          ],
+          "pair_count": 215,
+          "main_wins_differing_pairs": 29,
+          "baseline_wins_differing_pairs": 7
+        },
+        "goal_motion": {
+          "low": [
+            2,
+            24
+          ],
+          "high": [
+            3,
+            24
+          ],
+          "rho": 0.26217493772323425,
+          "rho_fewer_prior_hits": 0.3624139678316033,
+          "rho_observed_score": 0.19789405123751627,
+          "auc": 0.5720930232558139,
+          "ci": [
+            0.3673255813953489,
+            0.7813953488372093
+          ],
+          "pair_count": 215,
+          "main_wins_differing_pairs": 69,
+          "baseline_wins_differing_pairs": 19
+        },
+        "arc": {
+          "low": [
+            3,
+            24
+          ],
+          "high": [
+            2,
+            24
+          ],
+          "rho": 0.10538031768912769,
+          "rho_fewer_prior_hits": 0.6203330330823377,
+          "rho_observed_score": -0.36658706035605737,
+          "auc": 0.4558139534883721,
+          "ci": [
+            0.2837209302325581,
+            0.6325581395348837
+          ],
+          "pair_count": 215,
+          "main_wins_differing_pairs": 105,
+          "baseline_wins_differing_pairs": 30
+        },
+        "total_error": {
+          "low": [
+            3,
+            24
+          ],
+          "high": [
+            2,
+            24
+          ],
+          "rho": 0.053803140046329495,
+          "rho_fewer_prior_hits": -0.08661041441040798,
+          "rho_observed_score": 0.09194528875379938,
+          "auc": 0.35348837209302325,
+          "ci": [
+            0.08372093023255814,
+            0.6465116279069767
+          ],
+          "pair_count": 215,
+          "main_wins_differing_pairs": 108,
+          "baseline_wins_differing_pairs": 11
+        },
+        "imagined": {
+          "low": [
+            0,
+            24
+          ],
+          "high": [
+            5,
+            24
+          ],
+          "rho": 0.564362906944092,
+          "rho_fewer_prior_hits": 0.11146872815677183,
+          "rho_observed_score": 0.9966348241424229,
+          "auc": 0.8232558139534883,
+          "ci": [
+            0.6790697674418604,
+            0.9348837209302325
+          ],
+          "pair_count": 215,
+          "main_wins_differing_pairs": 0,
+          "baseline_wins_differing_pairs": 4
+        },
+        "surrogate": {
+          "low": [
+            0,
+            24
+          ],
+          "high": [
+            5,
+            24
+          ],
+          "rho": 0.5529073443307968,
+          "rho_fewer_prior_hits": 0.09864588758172443,
+          "rho_observed_score": 0.99587494572297,
+          "auc": 0.827906976744186,
+          "ci": [
+            0.6930232558139535,
+            0.9348837209302325
+          ],
+          "pair_count": 215,
+          "main_wins_differing_pairs": 0,
+          "baseline_wins_differing_pairs": 5
+        }
+      }
+    }
+  },
+  "macro": {
+    "score": {
+      "auc": 0.5991138459658029,
+      "ci": [
+        0.4591743246826911,
+        0.7192557861247594
+      ],
+      "primary_minus_baseline": 0.0,
+      "paired_ci": [
+        0.0,
+        0.0
+      ]
+    },
+    "reverse": {
+      "auc": 0.4762101336406498,
+      "ci": [
+        0.37763473163147016,
+        0.5710463997673301
+      ],
+      "primary_minus_baseline": 0.12290371232515307,
+      "paired_ci": [
+        -0.06191577164563553,
+        0.28807485218716056
+      ]
+    },
+    "timing": {
+      "auc": 0.6317751427791133,
+      "ci": [
+        0.49294613783624,
+        0.750888498672815
+      ],
+      "primary_minus_baseline": -0.0326612968133104,
+      "paired_ci": [
+        -0.11882769910705247,
+        0.05612052615668602
+      ]
+    },
+    "directness": {
+      "auc": 0.579754954400445,
+      "ci": [
+        0.4695529014587438,
+        0.678809072615794
+      ],
+      "primary_minus_baseline": 0.019358891565357833,
+      "paired_ci": [
+        -0.04115373578859115,
+        0.07988859402713627
+      ]
+    },
+    "goal_motion": {
+      "auc": 0.4886338331318479,
+      "ci": [
+        0.35080644280091244,
+        0.6363059306295265
+      ],
+      "primary_minus_baseline": 0.11048001283395499,
+      "paired_ci": [
+        -0.13026485378867683,
+        0.29427822371951695
+      ]
+    },
+    "arc": {
+      "auc": 0.5091522823513749,
+      "ci": [
+        0.3802208158482974,
+        0.6514390675656981
+      ],
+      "primary_minus_baseline": 0.08996156361442806,
+      "paired_ci": [
+        -0.16983441803989166,
+        0.30560365935507733
+      ]
+    },
+    "total_error": {
+      "auc": 0.5426946449067833,
+      "ci": [
+        0.4292007353741614,
+        0.6613841341322906
+      ],
+      "primary_minus_baseline": 0.05641920105901957,
+      "paired_ci": [
+        -0.15729415641710026,
+        0.24391950424210765
+      ]
+    },
+    "imagined": {
+      "auc": 0.6065759286405912,
+      "ci": [
+        0.4739564451745394,
+        0.7212202907856623
+      ],
+      "primary_minus_baseline": -0.007462082674788276,
+      "paired_ci": [
+        -0.0322954844204135,
+        0.016581450392425968
+      ]
+    },
+    "surrogate": {
+      "auc": 0.6250353793178524,
+      "ci": [
+        0.492482121405831,
+        0.7406870033288071
+      ],
+      "primary_minus_baseline": -0.02592153335204947,
+      "paired_ci": [
+        -0.05273997811079487,
+        0.0003226331870687813
+      ]
+    }
+  }
+}

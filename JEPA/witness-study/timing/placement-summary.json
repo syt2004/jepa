@@ -1,0 +1,96 @@
+{
+  "tasks": {
+    "tworooms": {
+      "total": 16,
+      "all": {
+        "eligible": 16,
+        "early_failed": 2,
+        "late_failed": 6,
+        "only_late_failed": 6,
+        "only_early_failed": 2,
+        "paired_exact_p": 0.2890625
+      },
+      "close": {
+        "eligible": 16,
+        "early_failed": 2,
+        "late_failed": 6,
+        "only_late_failed": 6,
+        "only_early_failed": 2,
+        "paired_exact_p": 0.2890625
+      }
+    },
+    "reacher": {
+      "total": 16,
+      "all": {
+        "eligible": 4,
+        "early_failed": 3,
+        "late_failed": 4,
+        "only_late_failed": 1,
+        "only_early_failed": 0,
+        "paired_exact_p": 1.0
+      },
+      "close": {
+        "eligible": 1,
+        "early_failed": 1,
+        "late_failed": 1,
+        "only_late_failed": 0,
+        "only_early_failed": 0,
+        "paired_exact_p": 1.0
+      }
+    },
+    "pusht": {
+      "total": 16,
+      "all": {
+        "eligible": 16,
+        "early_failed": 3,
+        "late_failed": 5,
+        "only_late_failed": 3,
+        "only_early_failed": 1,
+        "paired_exact_p": 0.625
+      },
+      "close": {
+        "eligible": 16,
+        "early_failed": 3,
+        "late_failed": 5,
+        "only_late_failed": 3,
+        "only_early_failed": 1,
+        "paired_exact_p": 0.625
+      }
+    },
+    "cube": {
+      "total": 16,
+      "all": {
+        "eligible": 16,
+        "early_failed": 0,
+        "late_failed": 8,
+        "only_late_failed": 8,
+        "only_early_failed": 0,
+        "paired_exact_p": 0.0078125
+      },
+      "close": {
+        "eligible": 16,
+        "early_failed": 0,
+        "late_failed": 8,
+        "only_late_failed": 8,
+        "only_early_failed": 0,
+        "paired_exact_p": 0.0078125
+      }
+    }
+  },
+  "pooled": {
+    "eligible": 52,
+    "early_failed": 8,
+    "late_failed": 23,
+    "only_late_failed": 18,
+    "only_early_failed": 3,
+    "paired_exact_p": 0.0014896392822265625
+  },
+  "close": {
+    "eligible": 49,
+    "early_failed": 6,
+    "late_failed": 20,
+    "only_late_failed": 17,
+    "only_early_failed": 3,
+    "paired_exact_p": 0.0025768280029296875
+  }
+}

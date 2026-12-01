@@ -1,0 +1,120 @@
+{
+  "tasks": {
+    "tworooms": {
+      "total": 16,
+      "all": {
+        "eligible": 16,
+        "early_failed": 0,
+        "late_failed": 1,
+        "only_late_failed": 1,
+        "only_early_failed": 0,
+        "paired_exact_p": 1.0
+      },
+      "close": {
+        "eligible": 16,
+        "early_failed": 0,
+        "late_failed": 1,
+        "only_late_failed": 1,
+        "only_early_failed": 0,
+        "paired_exact_p": 1.0
+      },
+      "initial_cost_comparison": {
+        "discordant": 1,
+        "cost_correct": 0,
+        "opposite_calls": 1,
+        "placement_correct": 1
+      }
+    },
+    "reacher": {
+      "total": 16,
+      "all": {
+        "eligible": 5,
+        "early_failed": 5,
+        "late_failed": 3,
+        "only_late_failed": 0,
+        "only_early_failed": 2,
+        "paired_exact_p": 0.5
+      },
+      "close": {
+        "eligible": 2,
+        "early_failed": 2,
+        "late_failed": 1,
+        "only_late_failed": 0,
+        "only_early_failed": 1,
+        "paired_exact_p": 1.0
+      },
+      "initial_cost_comparison": {
+        "discordant": 2,
+        "cost_correct": 2,
+        "opposite_calls": 2,
+        "placement_correct": 0
+      }
+    },
+    "pusht": {
+      "total": 16,
+      "all": {
+        "eligible": 16,
+        "early_failed": 2,
+        "late_failed": 2,
+        "only_late_failed": 1,
+        "only_early_failed": 1,
+        "paired_exact_p": 1.0
+      },
+      "close": {
+        "eligible": 16,
+        "early_failed": 2,
+        "late_failed": 2,
+        "only_late_failed": 1,
+        "only_early_failed": 1,
+        "paired_exact_p": 1.0
+      },
+      "initial_cost_comparison": {
+        "discordant": 2,
+        "cost_correct": 0,
+        "opposite_calls": 1,
+        "placement_correct": 1
+      }
+    },
+    "cube": {
+      "total": 16,
+      "all": {
+        "eligible": 16,
+        "early_failed": 0,
+        "late_failed": 1,
+        "only_late_failed": 1,
+        "only_early_failed": 0,
+        "paired_exact_p": 1.0
+      },
+      "close": {
+        "eligible": 16,
+        "early_failed": 0,
+        "late_failed": 1,
+        "only_late_failed": 1,
+        "only_early_failed": 0,
+        "paired_exact_p": 1.0
+      },
+      "initial_cost_comparison": {
+        "discordant": 1,
+        "cost_correct": 0,
+        "opposite_calls": 1,
+        "placement_correct": 1
+      }
+    }
+  },
+  "pooled": {
+    "eligible": 53,
+    "early_failed": 7,
+    "late_failed": 7,
+    "only_late_failed": 3,
+    "only_early_failed": 3,
+    "paired_exact_p": 1.0
+  },
+  "close": {
+    "eligible": 50,
+    "early_failed": 4,
+    "late_failed": 5,
+    "only_late_failed": 3,
+    "only_early_failed": 2,
+    "paired_exact_p": 1.0
+  }
+}

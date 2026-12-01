@@ -1,0 +1,38 @@
+[
+  {
+    "q": 1,
+    "early_logged": true,
+    "late_logged": true,
+    "eligible": true,
+    "core_close": false,
+    "early_success": false,
+    "late_success": false
+  },
+  {
+    "q": 2,
+    "early_logged": true,
+    "late_logged": true,
+    "eligible": true,
+    "core_close": false,
+    "early_success": true,
+    "late_success": false
+  },
+  {
+    "q": 6,
+    "early_logged": true,
+    "late_logged": true,
+    "eligible": true,
+    "core_close": false,
+    "early_success": false,
+    "late_success": false
+  },
+  {
+    "q": 7,
+    "early_logged": true,
+    "late_logged": true,
+    "eligible": true,
+    "core_close": true,
+    "early_success": false,
+    "late_success": false
+  }
+]

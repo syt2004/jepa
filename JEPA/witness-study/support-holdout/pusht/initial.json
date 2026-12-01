@@ -1,0 +1,138 @@
+[
+  {
+    "q": 0,
+    "episode": 4912,
+    "original_error": 0.13461264437262485
+  },
+  {
+    "q": 1,
+    "episode": 5910,
+    "original_error": 0.04899430259099453
+  },
+  {
+    "q": 2,
+    "episode": 8848,
+    "original_error": 0.03900286716150868,
+    "fraction": 0.25,
+    "rms": 0.22958294915231764,
+    "alternative_error": 0.689432122349751,
+    "donor": 91
+  },
+  {
+    "q": 3,
+    "episode": 11259,
+    "original_error": 0.5609628405453531
+  },
+  {
+    "q": 4,
+    "episode": 5091,
+    "original_error": 0.06684167093059473
+  },
+  {
+    "q": 5,
+    "episode": 13651,
+    "original_error": 0.055955728059247235,
+    "fraction": 0.5,
+    "rms": 0.33804727632473974,
+    "alternative_error": 0.687563235733163,
+    "donor": 12
+  },
+  {
+    "q": 6,
+    "episode": 7814,
+    "original_error": 0.0458265129052541,
+    "fraction": 0.25,
+    "rms": 0.17940370137673986,
+    "alternative_error": 0.798616808700552,
+    "donor": 101
+  },
+  {
+    "q": 7,
+    "episode": 12771,
+    "original_error": 0.0409914476616586,
+    "fraction": 0.5,
+    "rms": 0.1865599250349717,
+    "alternative_error": 0.56183589796437,
+    "donor": 22
+  },
+  {
+    "q": 8,
+    "episode": 11436,
+    "original_error": 0.03394102719657263,
+    "fraction": 0.25,
+    "rms": 0.19782561851764488,
+    "alternative_error": 0.7092797364496936,
+    "donor": 47
+  },
+  {
+    "q": 9,
+    "episode": 2022,
+    "original_error": 0.07133919279952369
+  },
+  {
+    "q": 10,
+    "episode": 16592,
+    "original_error": 0.02487103018691957
+  },
+  {
+    "q": 11,
+    "episode": 3763,
+    "original_error": 0.11338453538290816
+  },
+  {
+    "q": 12,
+    "episode": 13761,
+    "original_error": 0.1495468281892726,
+    "fraction": 0.25,
+    "rms": 0.3503284850307416,
+    "alternative_error": 0.9317593838930441,
+    "donor": 76
+  },
+  {
+    "q": 13,
+    "episode": 7612,
+    "original_error": 0.0351421261285725,
+    "fraction": 0.5,
+    "rms": 0.49112068956021515,
+    "alternative_error": 0.6107080178164022,
+    "donor": 8
+  },
+  {
+    "q": 14,
+    "episode": 18449,
+    "original_error": 0.03356462079905374
+  },
+  {
+    "q": 15,
+    "episode": 1716,
+    "original_error": 0.020933827631529713
+  },
+  {
+    "q": 16,
+    "episode": 11180,
+    "original_error": 0.034385065104925484
+  },
+  {
+    "q": 17,
+    "episode": 8219,
+    "original_error": 0.042102326147470046,
+    "fraction": 1.0,
+    "rms": 0.5183432802907955,
+    "alternative_error": 0.9712106265410906,
+    "donor": 68
+  },
+  {
+    "q": 18,
+    "episode": 17265,
+    "original_error": 0.10380169864666297,
+    "fraction": 0.25,
+    "rms": 0.34859107187121674,
+    "alternative_error": 0.9437477295802632,
+    "donor": 51
+  },
+  {
+    "q": 19,
+    "episode": 10394,
+    "original_error": 0.024834448182590944
+  }
+]

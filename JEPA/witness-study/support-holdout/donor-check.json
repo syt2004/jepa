@@ -1,0 +1,279 @@
+{
+  "counts": {
+    "tworooms": {
+      "attempts": 20,
+      "original_failed": 0,
+      "paired": 20
+    },
+    "reacher": {
+      "attempts": 20,
+      "original_failed": 0,
+      "paired": 5
+    },
+    "pusht": {
+      "attempts": 20,
+      "original_failed": 0,
+      "paired": 9
+    },
+    "cube": {
+      "attempts": 20,
+      "original_failed": 0,
+      "paired": 19
+    }
+  },
+  "results": {
+    "all": {
+      "n": 53,
+      "discordant": [
+        11,
+        11
+      ],
+      "correct": [
+        6.0,
+        4.0
+      ],
+      "random_success": 0.7924528301886793,
+      "always_a_success": 0.8018867924528301,
+      "conditional_success": 0.7830188679245284,
+      "conditional_gain": {
+        "point": -0.009433962264150945,
+        "ci": [
+          -0.05660377358490566,
+          0.03773584905660377
+        ]
+      },
+      "vs_original": {
+        "point": -0.01886792452830177,
+        "ci": [
+          -0.06603773584905659,
+          0.018867924528301994
+        ]
+      },
+      "vs_global": {
+        "point": -0.009433962264150945,
+        "ci": [
+          -0.0849056603773585,
+          0.06603773584905662
+        ]
+      },
+      "vs_local": {
+        "point": -0.009433962264150945,
+        "ci": [
+          -0.0849056603773585,
+          0.0660377358490566
+        ]
+      },
+      "seed_gain": [
+        0.009433962264150943,
+        -0.02830188679245283
+      ],
+      "choose_original": 38
+    },
+    "tworooms": {
+      "n": 20,
+      "discordant": [
+        3,
+        6
+      ],
+      "correct": [
+        2.0,
+        4.0
+      ],
+      "random_success": 0.8125,
+      "always_a_success": 0.8750000000000001,
+      "conditional_success": 0.85,
+      "conditional_gain": {
+        "point": 0.0375,
+        "ci": [
+          -0.05,
+          0.125
+        ]
+      },
+      "vs_original": {
+        "point": -0.025000000000000133,
+        "ci": [
+          -0.15000000000000002,
+          0.07499999999999996
+        ]
+      },
+      "vs_global": {
+        "point": 0.1,
+        "ci": [
+          -0.025,
+          0.25
+        ]
+      },
+      "vs_local": {
+        "point": 0.1,
+        "ci": [
+          -0.025,
+          0.25
+        ]
+      },
+      "seed_gain": [
+        0.025,
+        0.05
+      ],
+      "choose_original": 15
+    },
+    "reacher": {
+      "n": 5,
+      "discordant": [
+        1,
+        1
+      ],
+      "correct": [
+        0.0,
+        0.0
+      ],
+      "random_success": 0.2,
+      "always_a_success": 0.1,
+      "conditional_success": 0.1,
+      "conditional_gain": {
+        "point": -0.1,
+        "ci": [
+          -0.3,
+          0.0
+        ]
+      },
+      "vs_original": {
+        "point": 0.0,
+        "ci": [
+          0.0,
+          2.7755575615628914e-17
+        ]
+      },
+      "vs_global": {
+        "point": -0.2,
+        "ci": [
+          -0.6,
+          0.0
+        ]
+      },
+      "vs_local": {
+        "point": -0.2,
+        "ci": [
+          -0.6,
+          0.0
+        ]
+      },
+      "seed_gain": [
+        -0.1,
+        -0.1
+      ],
+      "choose_original": 4
+    },
+    "pusht": {
+      "n": 9,
+      "discordant": [
+        2,
+        2
+      ],
+      "correct": [
+        0.0,
+        0.0
+      ],
+      "random_success": 0.8888888888888888,
+      "always_a_success": 0.8333333333333333,
+      "conditional_success": 0.7777777777777777,
+      "conditional_gain": {
+        "point": -0.1111111111111111,
+        "ci": [
+          -0.2222222222222222,
+          0.0
+        ]
+      },
+      "vs_original": {
+        "point": -0.05555555555555558,
+        "ci": [
+          -0.16666666666666674,
+          1.1102230246251565e-16
+        ]
+      },
+      "vs_global": {
+        "point": -0.2222222222222222,
+        "ci": [
+          -0.4444444444444444,
+          0.0
+        ]
+      },
+      "vs_local": {
+        "point": -0.16666666666666666,
+        "ci": [
+          -0.4444444444444444,
+          0.0
+        ]
+      },
+      "seed_gain": [
+        -0.1111111111111111,
+        -0.1111111111111111
+      ],
+      "choose_original": 5
+    },
+    "cube": {
+      "n": 19,
+      "discordant": [
+        5,
+        2
+      ],
+      "correct": [
+        4.0,
+        0.0
+      ],
+      "random_success": 0.8815789473684211,
+      "always_a_success": 0.894736842105263,
+      "conditional_success": 0.8947368421052633,
+      "conditional_gain": {
+        "point": 0.013157894736842105,
+        "ci": [
+          -0.039473684210526314,
+          0.06578947368421052
+        ]
+      },
+      "vs_original": {
+        "point": 2.220446049250313e-16,
+        "ci": [
+          -1.1102230246251565e-16,
+          2.220446049250313e-16
+        ]
+      },
+      "vs_global": {
+        "point": 0.02631578947368421,
+        "ci": [
+          -0.05263157894736842,
+          0.10526315789473684
+        ]
+      },
+      "vs_local": {
+        "point": 0.0,
+        "ci": [
+          -0.07894736842105263,
+          0.07894736842105263
+        ]
+      },
+      "seed_gain": [
+        0.07894736842105263,
+        -0.05263157894736842
+      ],
+      "choose_original": 14
+    }
+  },
+  "exclusions": {
+    "tworooms": {
+      "donor_present": 10,
+      "flips": 0
+    },
+    "reacher": {
+      "donor_present": 2,
+      "flips": 1
+    },
+    "pusht": {
+      "donor_present": 7,
+      "flips": 0
+    },
+    "cube": {
+      "donor_present": 7,
+      "flips": 2
+    }
+  }
+}
