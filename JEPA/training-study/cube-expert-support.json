@@ -1,0 +1,12 @@
+{
+  "episodes": 1024,
+  "eligible_starts": 180224,
+  "distinct_physical_starts": 180224,
+  "repeated_start_groups": 0,
+  "multiple_logged_sequences": 0,
+  "multiple_sequences_with_outcomes_over_40mm": 0,
+  "fields": [
+    "qpos",
+    "qvel"
+  ]
+}

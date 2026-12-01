@@ -1,0 +1,280 @@
+{
+  "test_episodes": 192,
+  "informative": 114,
+  "before_goal_informative": 43,
+  "stop_at_20_errors_in_informative": 5,
+  "arms": {
+    "observed": {
+      "wrong_stop": 0.0,
+      "wrong_stop_excluding_goal_informative": 0.0,
+      "stop_distance_mm": 0.0,
+      "failed_pair_ranking": 0.0,
+      "wrong_nearest_goal": 0.0,
+      "wrong_random_goal": 0.0
+    },
+    "native": {
+      "wrong_stop": 0.0,
+      "wrong_stop_excluding_goal_informative": 0.0,
+      "stop_distance_mm": 0.16102221429785551,
+      "failed_pair_ranking": 0.0,
+      "wrong_nearest_goal": 0.0,
+      "wrong_random_goal": 0.0
+    },
+    "endpoint": {
+      "wrong_stop": 0.0,
+      "wrong_stop_excluding_goal_informative": 0.0,
+      "stop_distance_mm": 0.1610222142978564,
+      "failed_pair_ranking": 0.0,
+      "wrong_nearest_goal": 0.0,
+      "wrong_random_goal": 0.0
+    },
+    "extra_endpoint": {
+      "wrong_stop": 0.0,
+      "wrong_stop_excluding_goal_informative": 0.0,
+      "stop_distance_mm": 0.11562707646781017,
+      "failed_pair_ranking": 0.0,
+      "wrong_nearest_goal": 0.0,
+      "wrong_random_goal": 0.0
+    },
+    "linear_prefix": {
+      "wrong_stop": 0.0,
+      "wrong_stop_excluding_goal_informative": 0.0,
+      "stop_distance_mm": 0.18338490370636742,
+      "failed_pair_ranking": 0.0,
+      "wrong_nearest_goal": 0.0,
+      "wrong_random_goal": 0.0
+    },
+    "real_prefix": {
+      "wrong_stop": 0.0,
+      "wrong_stop_excluding_goal_informative": 0.0,
+      "stop_distance_mm": 0.23961700032703487,
+      "failed_pair_ranking": 0.0,
+      "wrong_nearest_goal": 0.0,
+      "wrong_random_goal": 0.0
+    }
+  },
+  "paired_delta": {
+    "endpoint": {
+      "wrong_stop": {
+        "reduction": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "individual": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "wrong_stop_excluding_goal_informative": {
+        "reduction": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "individual": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "stop_distance_mm": {
+        "reduction": -0.07859478602917848,
+        "ci95": [
+          -0.2142318837167777,
+          0.030452233095583352
+        ],
+        "individual": [
+          -0.19093753606202835,
+          9.658599162719768e-16,
+          -0.044846822025508076
+        ]
+      },
+      "failed_pair_ranking": {
+        "reduction": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "individual": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "wrong_nearest_goal": {
+        "reduction": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "individual": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "wrong_random_goal": {
+        "reduction": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "individual": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "extra_endpoint": {
+      "wrong_stop": {
+        "reduction": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "individual": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "wrong_stop_excluding_goal_informative": {
+        "reduction": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "individual": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "stop_distance_mm": {
+        "reduction": -0.1239899238592247,
+        "ci95": [
+          -0.26244910156871737,
+          -0.02269756891452351
+        ],
+        "individual": [
+          -0.2590302428070977,
+          -0.06809270674506836,
+          -0.04484682202550807
+        ]
+      },
+      "failed_pair_ranking": {
+        "reduction": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "individual": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "wrong_nearest_goal": {
+        "reduction": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "individual": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "wrong_random_goal": {
+        "reduction": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "individual": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "linear_prefix": {
+      "wrong_stop": {
+        "reduction": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "individual": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "wrong_stop_excluding_goal_informative": {
+        "reduction": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "individual": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "stop_distance_mm": {
+        "reduction": -0.05623209662066745,
+        "ci95": [
+          -0.21020684111935023,
+          0.08221822167392932
+        ],
+        "individual": [
+          -0.20330234602535646,
+          0.14754558493543027,
+          -0.11293952877207619
+        ]
+      },
+      "failed_pair_ranking": {
+        "reduction": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "individual": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "wrong_nearest_goal": {
+        "reduction": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "individual": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "wrong_random_goal": {
+        "reduction": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "individual": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  }
+}

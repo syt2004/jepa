@@ -1,0 +1,2132 @@
+{
+  "n": 64,
+  "criteria": "tick1 separation >=10 mm; close terminal <=5 mm",
+  "groups": {
+    "all": {
+      "starts": 64,
+      "choices": 128,
+      "correct": {
+        "native": 75.0,
+        "terminal_labels": 83.0,
+        "tick1_labels": 93.0,
+        "true_terminal_image": 124.0,
+        "true_tick1_image": 128.0,
+        "true_terminal_xyz": 99.0
+      },
+      "native_correct_for_own_tick5_goals": 69.0,
+      "mean_extra_mm_for_wrong_choice": {
+        "native": 12.207397501678617,
+        "terminal_labels": 8.032015106574255,
+        "tick1_labels": 7.249561511433836,
+        "true_terminal_image": 0.7145235004987776,
+        "true_tick1_image": 0.0,
+        "true_terminal_xyz": 1.0129851522002902
+      },
+      "delta_accuracy_pp": 7.8125,
+      "ci95_fixed_predictions_pp": [
+        -0.78125,
+        17.1875
+      ],
+      "median_tick1_gap_mm": 37.74391827918874,
+      "median_terminal_gap_mm": 5.0965169314214105
+    },
+    "moving": {
+      "starts": 40,
+      "choices": 80,
+      "correct": {
+        "native": 38.0,
+        "terminal_labels": 53.0,
+        "tick1_labels": 55.0,
+        "true_terminal_image": 76.0,
+        "true_tick1_image": 80.0,
+        "true_terminal_xyz": 75.0
+      },
+      "native_correct_for_own_tick5_goals": 42.0,
+      "mean_extra_mm_for_wrong_choice": {
+        "native": 19.495159595663797,
+        "terminal_labels": 12.814547763496813,
+        "tick1_labels": 11.562622011272143,
+        "true_terminal_image": 1.143237600798044,
+        "true_tick1_image": 0.0,
+        "true_terminal_xyz": 1.4438493334439422
+      },
+      "delta_accuracy_pp": 2.5,
+      "ci95_fixed_predictions_pp": [
+        -8.78124999999999,
+        16.25
+      ],
+      "median_tick1_gap_mm": 39.69087120975507,
+      "median_terminal_gap_mm": 6.290859348658673
+    },
+    "close": {
+      "starts": 10,
+      "choices": 20,
+      "correct": {
+        "native": 15.0,
+        "terminal_labels": 17.0,
+        "tick1_labels": 15.0,
+        "true_terminal_image": 20.0,
+        "true_tick1_image": 20.0,
+        "true_terminal_xyz": 20.0
+      },
+      "native_correct_for_own_tick5_goals": 14.0,
+      "mean_extra_mm_for_wrong_choice": {
+        "native": 9.985256659447707,
+        "terminal_labels": 6.253635562433029,
+        "tick1_labels": 10.366947719119526,
+        "true_terminal_image": 0.0,
+        "true_tick1_image": 0.0,
+        "true_terminal_xyz": 0.0
+      },
+      "delta_accuracy_pp": -10.0,
+      "ci95_fixed_predictions_pp": [
+        -30.0,
+        15.0
+      ],
+      "median_tick1_gap_mm": 40.78649936277522,
+      "median_terminal_gap_mm": 4.264982371344421
+    },
+    "first": {
+      "starts": 22,
+      "choices": 44,
+      "correct": {
+        "native": 18.0,
+        "terminal_labels": 31.0,
+        "tick1_labels": 32.0,
+        "true_terminal_image": 42.0,
+        "true_tick1_image": 44.0,
+        "true_terminal_xyz": 41.0
+      },
+      "native_correct_for_own_tick5_goals": 19.0,
+      "mean_extra_mm_for_wrong_choice": {
+        "native": 21.54298514486976,
+        "terminal_labels": 11.929669391355828,
+        "tick1_labels": 10.214064190786486,
+        "true_terminal_image": 1.0048163306709381,
+        "true_tick1_image": 0.0,
+        "true_terminal_xyz": 1.6764442380506075
+      },
+      "delta_accuracy_pp": 2.272727272727273,
+      "ci95_fixed_predictions_pp": [
+        -11.363636363636363,
+        18.181818181818183
+      ],
+      "median_tick1_gap_mm": 39.572549458612805,
+      "median_terminal_gap_mm": 6.19247060799573
+    },
+    "second": {
+      "starts": 18,
+      "choices": 36,
+      "correct": {
+        "native": 20.0,
+        "terminal_labels": 22.0,
+        "tick1_labels": 23.0,
+        "true_terminal_image": 34.0,
+        "true_tick1_image": 36.0,
+        "true_terminal_xyz": 34.0
+      },
+      "native_correct_for_own_tick5_goals": 23.0,
+      "mean_extra_mm_for_wrong_choice": {
+        "native": 16.992261702189843,
+        "terminal_labels": 13.89606577389135,
+        "tick1_labels": 13.210859347421279,
+        "true_terminal_image": 1.312419153175618,
+        "true_tick1_image": 0.0,
+        "true_terminal_xyz": 1.1595666722580174
+      },
+      "delta_accuracy_pp": 2.7777777777777777,
+      "ci95_fixed_predictions_pp": [
+        -16.666666666666664,
+        25.0
+      ],
+      "median_tick1_gap_mm": 39.792025131913775,
+      "median_terminal_gap_mm": 6.515112918844842
+    }
+  },
+  "cases": [
+    {
+      "episode": 134,
+      "tick1_gap_mm": 39.8026936857387,
+      "end_gap_mm": 4.257525274864192,
+      "decisions": {
+        "native": [
+          1.0,
+          1.0
+        ],
+        "terminal_labels": [
+          1.0,
+          1.0
+        ],
+        "tick1_labels": [
+          0.0,
+          1.0
+        ],
+        "true_terminal_image": [
+          1.0,
+          1.0
+        ],
+        "true_tick1_image": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_xyz": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "episode": 170,
+      "tick1_gap_mm": 39.885323865023665,
+      "end_gap_mm": 6.330525178968987,
+      "decisions": {
+        "native": [
+          0.0,
+          0.0
+        ],
+        "terminal_labels": [
+          0.0,
+          0.0
+        ],
+        "tick1_labels": [
+          0.0,
+          0.0
+        ],
+        "true_terminal_image": [
+          1.0,
+          1.0
+        ],
+        "true_tick1_image": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_xyz": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "episode": 88,
+      "tick1_gap_mm": 9.808958701071488,
+      "end_gap_mm": 9.625861071720356,
+      "decisions": {
+        "native": [
+          1.0,
+          1.0
+        ],
+        "terminal_labels": [
+          1.0,
+          1.0
+        ],
+        "tick1_labels": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_image": [
+          1.0,
+          1.0
+        ],
+        "true_tick1_image": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_xyz": [
+          1.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "episode": 155,
+      "tick1_gap_mm": 40.34030810969563,
+      "end_gap_mm": 5.014268474881952,
+      "decisions": {
+        "native": [
+          0.0,
+          0.0
+        ],
+        "terminal_labels": [
+          1.0,
+          1.0
+        ],
+        "tick1_labels": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_image": [
+          1.0,
+          1.0
+        ],
+        "true_tick1_image": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_xyz": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "episode": 65,
+      "tick1_gap_mm": 34.932363632216635,
+      "end_gap_mm": 7.5188212350222,
+      "decisions": {
+        "native": [
+          0.0,
+          0.0
+        ],
+        "terminal_labels": [
+          1.0,
+          1.0
+        ],
+        "tick1_labels": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_image": [
+          1.0,
+          1.0
+        ],
+        "true_tick1_image": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_xyz": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "episode": 252,
+      "tick1_gap_mm": 0.0,
+      "end_gap_mm": 0.0,
+      "decisions": {
+        "native": [
+          0.0,
+          1.0
+        ],
+        "terminal_labels": [
+          0.0,
+          0.0
+        ],
+        "tick1_labels": [
+          0.0,
+          0.0
+        ],
+        "true_terminal_image": [
+          1.0,
+          1.0
+        ],
+        "true_tick1_image": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_xyz": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    {
+      "episode": 229,
+      "tick1_gap_mm": 39.55663777754875,
+      "end_gap_mm": 8.301573979641335,
+      "decisions": {
+        "native": [
+          0.0,
+          0.0
+        ],
+        "terminal_labels": [
+          1.0,
+          1.0
+        ],
+        "tick1_labels": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_image": [
+          1.0,
+          1.0
+        ],
+        "true_tick1_image": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_xyz": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "episode": 96,
+      "tick1_gap_mm": 38.981966605987196,
+      "end_gap_mm": 6.25119351834836,
+      "decisions": {
+        "native": [
+          1.0,
+          0.0
+        ],
+        "terminal_labels": [
+          0.0,
+          0.0
+        ],
+        "tick1_labels": [
+          1.0,
+          0.0
+        ],
+        "true_terminal_image": [
+          1.0,
+          1.0
+        ],
+        "true_tick1_image": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_xyz": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "episode": 198,
+      "tick1_gap_mm": 39.746581419052404,
+      "end_gap_mm": 4.918899083928381,
+      "decisions": {
+        "native": [
+          1.0,
+          1.0
+        ],
+        "terminal_labels": [
+          1.0,
+          1.0
+        ],
+        "tick1_labels": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_image": [
+          1.0,
+          1.0
+        ],
+        "true_tick1_image": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_xyz": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "episode": 83,
+      "tick1_gap_mm": 11.415360476545153,
+      "end_gap_mm": 44.11851461613774,
+      "decisions": {
+        "native": [
+          0.0,
+          0.0
+        ],
+        "terminal_labels": [
+          1.0,
+          1.0
+        ],
+        "tick1_labels": [
+          1.0,
+          0.0
+        ],
+        "true_terminal_image": [
+          0.0,
+          1.0
+        ],
+        "true_tick1_image": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_xyz": [
+          1.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "episode": 71,
+      "tick1_gap_mm": 6.45354437866309e-14,
+      "end_gap_mm": 6.254634441385502e-14,
+      "decisions": {
+        "native": [
+          1.0,
+          1.0
+        ],
+        "terminal_labels": [
+          1.0,
+          1.0
+        ],
+        "tick1_labels": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_image": [
+          1.0,
+          1.0
+        ],
+        "true_tick1_image": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_xyz": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    {
+      "episode": 209,
+      "tick1_gap_mm": 38.901800934867424,
+      "end_gap_mm": 3.851200031442176,
+      "decisions": {
+        "native": [
+          0.0,
+          0.0
+        ],
+        "terminal_labels": [
+          1.0,
+          1.0
+        ],
+        "tick1_labels": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_image": [
+          1.0,
+          1.0
+        ],
+        "true_tick1_image": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_xyz": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "episode": 69,
+      "tick1_gap_mm": 2.878137824170392,
+      "end_gap_mm": 8.958764051057802,
+      "decisions": {
+        "native": [
+          1.0,
+          1.0
+        ],
+        "terminal_labels": [
+          1.0,
+          1.0
+        ],
+        "tick1_labels": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_image": [
+          1.0,
+          1.0
+        ],
+        "true_tick1_image": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_xyz": [
+          1.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "episode": 186,
+      "tick1_gap_mm": 39.57359308794644,
+      "end_gap_mm": 5.994620114653833,
+      "decisions": {
+        "native": [
+          1.0,
+          1.0
+        ],
+        "terminal_labels": [
+          0.0,
+          0.0
+        ],
+        "tick1_labels": [
+          0.0,
+          0.0
+        ],
+        "true_terminal_image": [
+          1.0,
+          1.0
+        ],
+        "true_tick1_image": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_xyz": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "episode": 154,
+      "tick1_gap_mm": 38.34969148548639,
+      "end_gap_mm": 5.865834541875929,
+      "decisions": {
+        "native": [
+          0.0,
+          0.0
+        ],
+        "terminal_labels": [
+          1.0,
+          1.0
+        ],
+        "tick1_labels": [
+          0.0,
+          1.0
+        ],
+        "true_terminal_image": [
+          1.0,
+          1.0
+        ],
+        "true_tick1_image": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_xyz": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "episode": 217,
+      "tick1_gap_mm": 32.796558072976126,
+      "end_gap_mm": 14.250973951252064,
+      "decisions": {
+        "native": [
+          1.0,
+          1.0
+        ],
+        "terminal_labels": [
+          1.0,
+          1.0
+        ],
+        "tick1_labels": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_image": [
+          1.0,
+          0.0
+        ],
+        "true_tick1_image": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_xyz": [
+          1.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "episode": 99,
+      "tick1_gap_mm": 42.29571403674382,
+      "end_gap_mm": 7.847164116949738,
+      "decisions": {
+        "native": [
+          0.0,
+          0.0
+        ],
+        "terminal_labels": [
+          0.0,
+          0.0
+        ],
+        "tick1_labels": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_image": [
+          1.0,
+          1.0
+        ],
+        "true_tick1_image": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_xyz": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "episode": 223,
+      "tick1_gap_mm": 39.48705503138394,
+      "end_gap_mm": 6.547488546665247,
+      "decisions": {
+        "native": [
+          0.0,
+          0.0
+        ],
+        "terminal_labels": [
+          1.0,
+          1.0
+        ],
+        "tick1_labels": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_image": [
+          1.0,
+          1.0
+        ],
+        "true_tick1_image": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_xyz": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "episode": 73,
+      "tick1_gap_mm": 44.02094636874559,
+      "end_gap_mm": 4.5660885120541135,
+      "decisions": {
+        "native": [
+          0.0,
+          1.0
+        ],
+        "terminal_labels": [
+          1.0,
+          0.0
+        ],
+        "tick1_labels": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_image": [
+          1.0,
+          1.0
+        ],
+        "true_tick1_image": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_xyz": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "episode": 74,
+      "tick1_gap_mm": 39.929446632182284,
+      "end_gap_mm": 6.133747697643102,
+      "decisions": {
+        "native": [
+          1.0,
+          1.0
+        ],
+        "terminal_labels": [
+          1.0,
+          1.0
+        ],
+        "tick1_labels": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_image": [
+          1.0,
+          1.0
+        ],
+        "true_tick1_image": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_xyz": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "episode": 24,
+      "tick1_gap_mm": 0.0,
+      "end_gap_mm": 0.0,
+      "decisions": {
+        "native": [
+          1.0,
+          1.0
+        ],
+        "terminal_labels": [
+          1.0,
+          1.0
+        ],
+        "tick1_labels": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_image": [
+          1.0,
+          1.0
+        ],
+        "true_tick1_image": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_xyz": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    {
+      "episode": 72,
+      "tick1_gap_mm": 0.0,
+      "end_gap_mm": 0.0,
+      "decisions": {
+        "native": [
+          1.0,
+          1.0
+        ],
+        "terminal_labels": [
+          1.0,
+          1.0
+        ],
+        "tick1_labels": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_image": [
+          1.0,
+          1.0
+        ],
+        "true_tick1_image": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_xyz": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    {
+      "episode": 34,
+      "tick1_gap_mm": 29.55162792470545,
+      "end_gap_mm": 23.060055966118792,
+      "decisions": {
+        "native": [
+          0.0,
+          0.0
+        ],
+        "terminal_labels": [
+          1.0,
+          1.0
+        ],
+        "tick1_labels": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_image": [
+          1.0,
+          1.0
+        ],
+        "true_tick1_image": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_xyz": [
+          1.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "episode": 129,
+      "tick1_gap_mm": 41.663965956925246,
+      "end_gap_mm": 4.984441785575104,
+      "decisions": {
+        "native": [
+          1.0,
+          1.0
+        ],
+        "terminal_labels": [
+          1.0,
+          1.0
+        ],
+        "tick1_labels": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_image": [
+          1.0,
+          1.0
+        ],
+        "true_tick1_image": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_xyz": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "episode": 145,
+      "tick1_gap_mm": 40.08116918862979,
+      "end_gap_mm": 3.9290541133755124,
+      "decisions": {
+        "native": [
+          1.0,
+          1.0
+        ],
+        "terminal_labels": [
+          1.0,
+          1.0
+        ],
+        "tick1_labels": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_image": [
+          1.0,
+          1.0
+        ],
+        "true_tick1_image": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_xyz": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "episode": 201,
+      "tick1_gap_mm": 0.0,
+      "end_gap_mm": 0.0,
+      "decisions": {
+        "native": [
+          1.0,
+          1.0
+        ],
+        "terminal_labels": [
+          0.0,
+          1.0
+        ],
+        "tick1_labels": [
+          1.0,
+          0.0
+        ],
+        "true_terminal_image": [
+          1.0,
+          1.0
+        ],
+        "true_tick1_image": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_xyz": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    {
+      "episode": 227,
+      "tick1_gap_mm": 42.11147240467814,
+      "end_gap_mm": 4.196388363737055,
+      "decisions": {
+        "native": [
+          1.0,
+          1.0
+        ],
+        "terminal_labels": [
+          1.0,
+          0.0
+        ],
+        "tick1_labels": [
+          0.0,
+          0.0
+        ],
+        "true_terminal_image": [
+          1.0,
+          1.0
+        ],
+        "true_tick1_image": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_xyz": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "episode": 103,
+      "tick1_gap_mm": 0.0,
+      "end_gap_mm": 0.0,
+      "decisions": {
+        "native": [
+          0.0,
+          1.0
+        ],
+        "terminal_labels": [
+          0.0,
+          0.0
+        ],
+        "tick1_labels": [
+          0.0,
+          0.0
+        ],
+        "true_terminal_image": [
+          1.0,
+          1.0
+        ],
+        "true_tick1_image": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_xyz": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    {
+      "episode": 149,
+      "tick1_gap_mm": 0.0,
+      "end_gap_mm": 0.0,
+      "decisions": {
+        "native": [
+          1.0,
+          0.0
+        ],
+        "terminal_labels": [
+          1.0,
+          0.0
+        ],
+        "tick1_labels": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_image": [
+          1.0,
+          1.0
+        ],
+        "true_tick1_image": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_xyz": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    {
+      "episode": 182,
+      "tick1_gap_mm": 38.156827596272244,
+      "end_gap_mm": 6.345733363697855,
+      "decisions": {
+        "native": [
+          0.0,
+          0.0
+        ],
+        "terminal_labels": [
+          1.0,
+          0.0
+        ],
+        "tick1_labels": [
+          1.0,
+          0.0
+        ],
+        "true_terminal_image": [
+          1.0,
+          1.0
+        ],
+        "true_tick1_image": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_xyz": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "episode": 246,
+      "tick1_gap_mm": 1.1102230246251565e-13,
+      "end_gap_mm": 6.496432426335389,
+      "decisions": {
+        "native": [
+          1.0,
+          1.0
+        ],
+        "terminal_labels": [
+          1.0,
+          1.0
+        ],
+        "tick1_labels": [
+          0.0,
+          1.0
+        ],
+        "true_terminal_image": [
+          1.0,
+          1.0
+        ],
+        "true_tick1_image": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_xyz": [
+          1.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "episode": 179,
+      "tick1_gap_mm": 39.57150582927917,
+      "end_gap_mm": 6.765562292976235,
+      "decisions": {
+        "native": [
+          0.0,
+          0.0
+        ],
+        "terminal_labels": [
+          0.0,
+          0.0
+        ],
+        "tick1_labels": [
+          0.0,
+          1.0
+        ],
+        "true_terminal_image": [
+          1.0,
+          1.0
+        ],
+        "true_tick1_image": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_xyz": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "episode": 112,
+      "tick1_gap_mm": 0.0,
+      "end_gap_mm": 0.0,
+      "decisions": {
+        "native": [
+          1.0,
+          1.0
+        ],
+        "terminal_labels": [
+          1.0,
+          0.0
+        ],
+        "tick1_labels": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_image": [
+          1.0,
+          1.0
+        ],
+        "true_tick1_image": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_xyz": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    {
+      "episode": 220,
+      "tick1_gap_mm": 39.635161000457735,
+      "end_gap_mm": 7.049795164146625,
+      "decisions": {
+        "native": [
+          0.0,
+          0.0
+        ],
+        "terminal_labels": [
+          0.0,
+          1.0
+        ],
+        "tick1_labels": [
+          0.0,
+          1.0
+        ],
+        "true_terminal_image": [
+          1.0,
+          1.0
+        ],
+        "true_tick1_image": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_xyz": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "episode": 63,
+      "tick1_gap_mm": 37.40276930289602,
+      "end_gap_mm": 9.50552886597407,
+      "decisions": {
+        "native": [
+          0.0,
+          0.0
+        ],
+        "terminal_labels": [
+          1.0,
+          0.0
+        ],
+        "tick1_labels": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_image": [
+          1.0,
+          1.0
+        ],
+        "true_tick1_image": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_xyz": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "episode": 138,
+      "tick1_gap_mm": 39.822751889318425,
+      "end_gap_mm": 6.078840073904823,
+      "decisions": {
+        "native": [
+          1.0,
+          1.0
+        ],
+        "terminal_labels": [
+          1.0,
+          0.0
+        ],
+        "tick1_labels": [
+          0.0,
+          0.0
+        ],
+        "true_terminal_image": [
+          1.0,
+          1.0
+        ],
+        "true_tick1_image": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_xyz": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "episode": 17,
+      "tick1_gap_mm": 0.0,
+      "end_gap_mm": 0.0,
+      "decisions": {
+        "native": [
+          1.0,
+          1.0
+        ],
+        "terminal_labels": [
+          1.0,
+          0.0
+        ],
+        "tick1_labels": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_image": [
+          1.0,
+          1.0
+        ],
+        "true_tick1_image": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_xyz": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    {
+      "episode": 156,
+      "tick1_gap_mm": 0.0,
+      "end_gap_mm": 0.0,
+      "decisions": {
+        "native": [
+          1.0,
+          1.0
+        ],
+        "terminal_labels": [
+          1.0,
+          1.0
+        ],
+        "tick1_labels": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_image": [
+          1.0,
+          1.0
+        ],
+        "true_tick1_image": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_xyz": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    {
+      "episode": 84,
+      "tick1_gap_mm": 38.94029247523685,
+      "end_gap_mm": 4.27243946782465,
+      "decisions": {
+        "native": [
+          0.0,
+          0.0
+        ],
+        "terminal_labels": [
+          1.0,
+          0.0
+        ],
+        "tick1_labels": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_image": [
+          1.0,
+          1.0
+        ],
+        "true_tick1_image": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_xyz": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "episode": 91,
+      "tick1_gap_mm": 0.0,
+      "end_gap_mm": 1.4785450026000009,
+      "decisions": {
+        "native": [
+          0.0,
+          0.0
+        ],
+        "terminal_labels": [
+          1.0,
+          1.0
+        ],
+        "tick1_labels": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_image": [
+          1.0,
+          1.0
+        ],
+        "true_tick1_image": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_xyz": [
+          1.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "episode": 67,
+      "tick1_gap_mm": 0.0,
+      "end_gap_mm": 0.0,
+      "decisions": {
+        "native": [
+          1.0,
+          1.0
+        ],
+        "terminal_labels": [
+          1.0,
+          0.0
+        ],
+        "tick1_labels": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_image": [
+          1.0,
+          1.0
+        ],
+        "true_tick1_image": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_xyz": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    {
+      "episode": 245,
+      "tick1_gap_mm": 36.598811230868606,
+      "end_gap_mm": 8.876418335303315,
+      "decisions": {
+        "native": [
+          0.0,
+          0.0
+        ],
+        "terminal_labels": [
+          1.0,
+          1.0
+        ],
+        "tick1_labels": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_image": [
+          1.0,
+          1.0
+        ],
+        "true_tick1_image": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_xyz": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "episode": 225,
+      "tick1_gap_mm": 41.491829536920655,
+      "end_gap_mm": 4.504497812213934,
+      "decisions": {
+        "native": [
+          1.0,
+          1.0
+        ],
+        "terminal_labels": [
+          1.0,
+          1.0
+        ],
+        "tick1_labels": [
+          1.0,
+          0.0
+        ],
+        "true_terminal_image": [
+          1.0,
+          1.0
+        ],
+        "true_tick1_image": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_xyz": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "episode": 137,
+      "tick1_gap_mm": 0.0,
+      "end_gap_mm": 0.0,
+      "decisions": {
+        "native": [
+          0.0,
+          1.0
+        ],
+        "terminal_labels": [
+          1.0,
+          0.0
+        ],
+        "tick1_labels": [
+          0.0,
+          1.0
+        ],
+        "true_terminal_image": [
+          1.0,
+          1.0
+        ],
+        "true_tick1_image": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_xyz": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    {
+      "episode": 203,
+      "tick1_gap_mm": 18.120855444127507,
+      "end_gap_mm": 25.345689085975657,
+      "decisions": {
+        "native": [
+          1.0,
+          0.0
+        ],
+        "terminal_labels": [
+          1.0,
+          0.0
+        ],
+        "tick1_labels": [
+          0.0,
+          0.0
+        ],
+        "true_terminal_image": [
+          1.0,
+          1.0
+        ],
+        "true_tick1_image": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_xyz": [
+          1.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "episode": 218,
+      "tick1_gap_mm": 0.0,
+      "end_gap_mm": 0.0,
+      "decisions": {
+        "native": [
+          1.0,
+          1.0
+        ],
+        "terminal_labels": [
+          1.0,
+          0.0
+        ],
+        "tick1_labels": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_image": [
+          1.0,
+          1.0
+        ],
+        "true_tick1_image": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_xyz": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    {
+      "episode": 50,
+      "tick1_gap_mm": 0.0,
+      "end_gap_mm": 0.0,
+      "decisions": {
+        "native": [
+          1.0,
+          0.0
+        ],
+        "terminal_labels": [
+          1.0,
+          0.0
+        ],
+        "tick1_labels": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_image": [
+          1.0,
+          1.0
+        ],
+        "true_tick1_image": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_xyz": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    {
+      "episode": 62,
+      "tick1_gap_mm": 40.087487501080524,
+      "end_gap_mm": 6.554607776590884,
+      "decisions": {
+        "native": [
+          0.0,
+          0.0
+        ],
+        "terminal_labels": [
+          1.0,
+          0.0
+        ],
+        "tick1_labels": [
+          1.0,
+          0.0
+        ],
+        "true_terminal_image": [
+          1.0,
+          1.0
+        ],
+        "true_tick1_image": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_xyz": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "episode": 244,
+      "tick1_gap_mm": 0.0,
+      "end_gap_mm": 0.0,
+      "decisions": {
+        "native": [
+          1.0,
+          0.0
+        ],
+        "terminal_labels": [
+          1.0,
+          0.0
+        ],
+        "tick1_labels": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_image": [
+          1.0,
+          1.0
+        ],
+        "true_tick1_image": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_xyz": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    {
+      "episode": 166,
+      "tick1_gap_mm": 0.0,
+      "end_gap_mm": 0.0,
+      "decisions": {
+        "native": [
+          1.0,
+          1.0
+        ],
+        "terminal_labels": [
+          1.0,
+          1.0
+        ],
+        "tick1_labels": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_image": [
+          1.0,
+          1.0
+        ],
+        "true_tick1_image": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_xyz": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    {
+      "episode": 157,
+      "tick1_gap_mm": 38.08506725548146,
+      "end_gap_mm": 5.178765387960869,
+      "decisions": {
+        "native": [
+          1.0,
+          1.0
+        ],
+        "terminal_labels": [
+          1.0,
+          0.0
+        ],
+        "tick1_labels": [
+          0.0,
+          0.0
+        ],
+        "true_terminal_image": [
+          1.0,
+          1.0
+        ],
+        "true_tick1_image": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_xyz": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "episode": 206,
+      "tick1_gap_mm": 39.761298374509124,
+      "end_gap_mm": 6.475618061098801,
+      "decisions": {
+        "native": [
+          1.0,
+          1.0
+        ],
+        "terminal_labels": [
+          0.0,
+          0.0
+        ],
+        "tick1_labels": [
+          0.0,
+          0.0
+        ],
+        "true_terminal_image": [
+          1.0,
+          1.0
+        ],
+        "true_tick1_image": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_xyz": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "episode": 240,
+      "tick1_gap_mm": 41.82148635037486,
+      "end_gap_mm": 3.8690456018058805,
+      "decisions": {
+        "native": [
+          1.0,
+          1.0
+        ],
+        "terminal_labels": [
+          1.0,
+          1.0
+        ],
+        "tick1_labels": [
+          1.0,
+          0.0
+        ],
+        "true_terminal_image": [
+          1.0,
+          1.0
+        ],
+        "true_tick1_image": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_xyz": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "episode": 162,
+      "tick1_gap_mm": 23.623544757161124,
+      "end_gap_mm": 21.241299680956818,
+      "decisions": {
+        "native": [
+          1.0,
+          1.0
+        ],
+        "terminal_labels": [
+          0.0,
+          0.0
+        ],
+        "tick1_labels": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_image": [
+          0.0,
+          0.0
+        ],
+        "true_tick1_image": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_xyz": [
+          1.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "episode": 22,
+      "tick1_gap_mm": 38.42707634383051,
+      "end_gap_mm": 6.0079913170621175,
+      "decisions": {
+        "native": [
+          1.0,
+          1.0
+        ],
+        "terminal_labels": [
+          1.0,
+          1.0
+        ],
+        "tick1_labels": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_image": [
+          1.0,
+          1.0
+        ],
+        "true_tick1_image": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_xyz": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "episode": 27,
+      "tick1_gap_mm": 40.012157276803514,
+      "end_gap_mm": 6.847863616789512,
+      "decisions": {
+        "native": [
+          0.0,
+          0.0
+        ],
+        "terminal_labels": [
+          1.0,
+          1.0
+        ],
+        "tick1_labels": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_image": [
+          1.0,
+          1.0
+        ],
+        "true_tick1_image": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_xyz": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "episode": 57,
+      "tick1_gap_mm": 0.0,
+      "end_gap_mm": 0.0,
+      "decisions": {
+        "native": [
+          1.0,
+          0.0
+        ],
+        "terminal_labels": [
+          1.0,
+          0.0
+        ],
+        "tick1_labels": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_image": [
+          1.0,
+          1.0
+        ],
+        "true_tick1_image": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_xyz": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    {
+      "episode": 172,
+      "tick1_gap_mm": 1.4670562808797254,
+      "end_gap_mm": 3.882663926957717,
+      "decisions": {
+        "native": [
+          0.0,
+          0.0
+        ],
+        "terminal_labels": [
+          0.0,
+          0.0
+        ],
+        "tick1_labels": [
+          0.0,
+          0.0
+        ],
+        "true_terminal_image": [
+          1.0,
+          1.0
+        ],
+        "true_tick1_image": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_xyz": [
+          1.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "episode": 234,
+      "tick1_gap_mm": 46.297155877101744,
+      "end_gap_mm": 8.189424339077048,
+      "decisions": {
+        "native": [
+          0.0,
+          1.0
+        ],
+        "terminal_labels": [
+          1.0,
+          1.0
+        ],
+        "tick1_labels": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_image": [
+          1.0,
+          1.0
+        ],
+        "true_tick1_image": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_xyz": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "episode": 135,
+      "tick1_gap_mm": 40.252370652147974,
+      "end_gap_mm": 5.986768278312658,
+      "decisions": {
+        "native": [
+          1.0,
+          1.0
+        ],
+        "terminal_labels": [
+          1.0,
+          1.0
+        ],
+        "tick1_labels": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_image": [
+          1.0,
+          1.0
+        ],
+        "true_tick1_image": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_xyz": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "episode": 97,
+      "tick1_gap_mm": 0.0,
+      "end_gap_mm": 0.0,
+      "decisions": {
+        "native": [
+          1.0,
+          1.0
+        ],
+        "terminal_labels": [
+          1.0,
+          0.0
+        ],
+        "tick1_labels": [
+          0.0,
+          1.0
+        ],
+        "true_terminal_image": [
+          1.0,
+          1.0
+        ],
+        "true_tick1_image": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_xyz": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    {
+      "episode": 75,
+      "tick1_gap_mm": 40.975026191459285,
+      "end_gap_mm": 5.35984675568829,
+      "decisions": {
+        "native": [
+          0.0,
+          0.0
+        ],
+        "terminal_labels": [
+          1.0,
+          0.0
+        ],
+        "tick1_labels": [
+          1.0,
+          0.0
+        ],
+        "true_terminal_image": [
+          1.0,
+          1.0
+        ],
+        "true_tick1_image": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_xyz": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "episode": 230,
+      "tick1_gap_mm": 0.0,
+      "end_gap_mm": 0.0,
+      "decisions": {
+        "native": [
+          1.0,
+          1.0
+        ],
+        "terminal_labels": [
+          1.0,
+          0.0
+        ],
+        "tick1_labels": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_image": [
+          1.0,
+          1.0
+        ],
+        "true_tick1_image": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_xyz": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    {
+      "episode": 226,
+      "tick1_gap_mm": 40.20963526834514,
+      "end_gap_mm": 6.8530281267210835,
+      "decisions": {
+        "native": [
+          1.0,
+          1.0
+        ],
+        "terminal_labels": [
+          0.0,
+          0.0
+        ],
+        "tick1_labels": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_image": [
+          1.0,
+          1.0
+        ],
+        "true_tick1_image": [
+          1.0,
+          1.0
+        ],
+        "true_terminal_xyz": [
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ]
+}

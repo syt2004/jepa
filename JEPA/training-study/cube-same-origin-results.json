@@ -1,0 +1,108 @@
+{
+  "n": 144,
+  "n_early": 22,
+  "settings": {
+    "history": {
+      "width": 0.5,
+      "ridge": 1.0
+    },
+    "native": {
+      "width": 0.5,
+      "ridge": 1.0
+    },
+    "true_end": {
+      "width": 0.5,
+      "ridge": 1.0
+    },
+    "true_middle": {
+      "width": 0.5,
+      "ridge": 1.0
+    }
+  },
+  "shape_mae": {
+    "uniform_speed": [
+      0.1016922891823358,
+      0.082499562852062,
+      0.12300906325039312
+    ],
+    "history": [
+      0.09832197078532814,
+      0.08013263290956574,
+      0.11818889424138605
+    ],
+    "native": [
+      0.09628970222766545,
+      0.07833026363855015,
+      0.1159857306853436
+    ],
+    "true_end": [
+      0.09645754430470661,
+      0.07843848169895651,
+      0.11616400908142692
+    ],
+    "true_middle": [
+      0.0968480387838911,
+      0.0788445297702421,
+      0.1163623568465822
+    ]
+  },
+  "half_tick": {
+    "uniform_speed": {
+      "wrong_tick": 47,
+      "early_correct": 0,
+      "late_correct": 122,
+      "wrong_binary": 22
+    },
+    "history": {
+      "wrong_tick": 49,
+      "early_correct": 0,
+      "late_correct": 121,
+      "wrong_binary": 23
+    },
+    "native": {
+      "wrong_tick": 47,
+      "early_correct": 0,
+      "late_correct": 121,
+      "wrong_binary": 23
+    },
+    "true_end": {
+      "wrong_tick": 47,
+      "early_correct": 0,
+      "late_correct": 121,
+      "wrong_binary": 23
+    },
+    "true_middle": {
+      "wrong_tick": 48,
+      "early_correct": 0,
+      "late_correct": 121,
+      "wrong_binary": 23
+    }
+  },
+  "differences": {
+    "native_minus_history": [
+      -0.002032268557662686,
+      -0.0034908727540362743,
+      -0.000608240468097959
+    ],
+    "native_minus_uniform_speed": [
+      -0.005402586954670341,
+      -0.009314839735907073,
+      -0.0016095437153934744
+    ],
+    "native_minus_true_middle": [
+      -0.0005583365562256482,
+      -0.0018504071344173096,
+      0.0006855013766130228
+    ],
+    "true_middle_minus_history": [
+      -0.0014739320014370376,
+      -0.0030388399842442475,
+      8.036060075810609e-06
+    ],
+    "native_minus_true_end": [
+      -0.00016784207704117102,
+      -0.0003073115667729629,
+      -2.8112659370978812e-05
+    ]
+  }
+}

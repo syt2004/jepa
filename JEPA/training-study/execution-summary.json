@@ -1,0 +1,334 @@
+{
+  "tasks": {
+    "cube": {
+      "queries": 96,
+      "clusters": 96,
+      "natural": 96,
+      "expanded": 89,
+      "losses": 7,
+      "gains": 0,
+      "splits": [
+        [
+          48,
+          45
+        ],
+        [
+          48,
+          44
+        ]
+      ],
+      "chosen_search": 95,
+      "original_retained": 92,
+      "smaller_cost_on_losses": 7,
+      "delta": -0.07291666666666667,
+      "ci": [
+        -0.125,
+        -0.03125
+      ],
+      "oracle": {
+        "native": 89.0,
+        "archive_start": 89.0,
+        "any5": 89.0,
+        "reset10": 95.0,
+        "wrong10": 93.0,
+        "observed25": 96.0,
+        "observed_any5": 96.0,
+        "physical25": 96.0,
+        "physical5": 96.0,
+        "physical_all": 96.0
+      },
+      "decomposition": {
+        "native": 89.0,
+        "midpoint": 91.0,
+        "action_contrast": 96.0,
+        "both": 96.0,
+        "equal_midpoint": 91.0,
+        "equal_contrast": 96.0
+      },
+      "recorded_goal_hit": 96,
+      "first25_search_succeeded": 89,
+      "natural_only": {
+        "available": 53,
+        "selected": 43.0,
+        "any5": 47.0,
+        "viewed": 48.0,
+        "view_any5": 49.0
+      },
+      "matched_menu": [
+        96,
+        96,
+        89
+      ],
+      "cold": {
+        "n": 24,
+        "logged": 24,
+        "first": 13,
+        "final": 13,
+        "fail_preferred": 7,
+        "fail_rescuable_by_native_choice": 4,
+        "failed_episodes": [
+          385,
+          407,
+          454,
+          430,
+          396,
+          320,
+          278,
+          303,
+          288,
+          481,
+          427
+        ],
+        "misordered_episodes": [
+          407,
+          454,
+          396,
+          320,
+          303,
+          288,
+          481
+        ]
+      }
+    },
+    "pusht": {
+      "queries": 96,
+      "clusters": 57,
+      "natural": 96,
+      "expanded": 81,
+      "losses": 15,
+      "gains": 0,
+      "splits": [
+        [
+          48,
+          40
+        ],
+        [
+          48,
+          41
+        ]
+      ],
+      "chosen_search": 90,
+      "original_retained": 95,
+      "smaller_cost_on_losses": 15,
+      "delta": -0.15625,
+      "ci": [
+        -0.2530158609120024,
+        -0.07142857142857142
+      ],
+      "oracle": {
+        "native": 81.0,
+        "archive_start": 80.0,
+        "any5": 81.0,
+        "reset10": 88.0,
+        "wrong10": 88.0,
+        "observed25": 96.0,
+        "observed_any5": 96.0,
+        "physical25": 96.0,
+        "physical5": 96.0,
+        "physical_all": 96.0
+      },
+      "decomposition": {
+        "native": 81.0,
+        "midpoint": 93.0,
+        "action_contrast": 83.0,
+        "both": 96.0,
+        "equal_midpoint": 84.0,
+        "equal_contrast": 83.0
+      },
+      "recorded_goal_hit": 96,
+      "first25_search_succeeded": 80,
+      "natural_only": {
+        "available": 11,
+        "selected": 8.0,
+        "any5": 8.0,
+        "viewed": 7.0,
+        "view_any5": 8.0
+      },
+      "matched_menu": [
+        96,
+        96,
+        81
+      ],
+      "cold": {
+        "n": 24,
+        "logged": 24,
+        "first": 18,
+        "final": 20,
+        "fail_preferred": 2,
+        "fail_rescuable_by_native_choice": 2,
+        "failed_episodes": [
+          16160,
+          909,
+          1313,
+          8888
+        ],
+        "misordered_episodes": [
+          909,
+          8888
+        ]
+      }
+    },
+    "tworooms": {
+      "queries": 96,
+      "clusters": 96,
+      "natural": 93,
+      "expanded": 83,
+      "losses": 12,
+      "gains": 2,
+      "splits": [
+        [
+          47,
+          41
+        ],
+        [
+          46,
+          42
+        ]
+      ],
+      "chosen_search": 81,
+      "original_retained": 91,
+      "smaller_cost_on_losses": 12,
+      "delta": -0.10416666666666667,
+      "ci": [
+        -0.17708333333333334,
+        -0.03125
+      ],
+      "oracle": {
+        "native": 83.0,
+        "archive_start": 83.0,
+        "any5": 83.0,
+        "reset10": 96.0,
+        "wrong10": 83.0,
+        "observed25": 96.0,
+        "observed_any5": 96.0,
+        "physical25": 96.0,
+        "physical5": 96.0,
+        "physical_all": 96.0
+      },
+      "decomposition": {
+        "native": 83.0,
+        "midpoint": 90.0,
+        "action_contrast": 90.0,
+        "both": 96.0,
+        "equal_midpoint": 87.0,
+        "equal_contrast": 89.0
+      },
+      "recorded_goal_hit": 96,
+      "first25_search_succeeded": 81,
+      "natural_only": {
+        "available": 51,
+        "selected": 38.0,
+        "any5": 43.0,
+        "viewed": 36.0,
+        "view_any5": 44.0
+      },
+      "matched_menu": [
+        93,
+        93,
+        83
+      ],
+      "cold": {
+        "n": 24,
+        "logged": 24,
+        "first": 16,
+        "final": 20,
+        "fail_preferred": 1,
+        "fail_rescuable_by_native_choice": 3,
+        "failed_episodes": [
+          454,
+          278,
+          409,
+          424
+        ],
+        "misordered_episodes": [
+          278
+        ]
+      }
+    },
+    "reacher": {
+      "queries": 96,
+      "clusters": 96,
+      "natural": 80,
+      "expanded": 42,
+      "losses": 40,
+      "gains": 2,
+      "splits": [
+        [
+          40,
+          26
+        ],
+        [
+          40,
+          16
+        ]
+      ],
+      "chosen_search": 69,
+      "original_retained": 71,
+      "smaller_cost_on_losses": 40,
+      "delta": -0.3958333333333333,
+      "ci": [
+        -0.5,
+        -0.2916666666666667
+      ],
+      "oracle": {
+        "native": 43.0,
+        "archive_start": 28.0,
+        "any5": 43.0,
+        "reset10": 75.0,
+        "wrong10": 56.0,
+        "observed25": 93.0,
+        "observed_any5": 91.0,
+        "physical25": 96.0,
+        "physical5": 96.0,
+        "physical_all": 96.0
+      },
+      "decomposition": {
+        "native": 43.0,
+        "midpoint": 70.0,
+        "action_contrast": 56.0,
+        "both": 93.0,
+        "equal_midpoint": 43.0,
+        "equal_contrast": 51.0
+      },
+      "recorded_goal_hit": 96,
+      "first25_search_succeeded": 27,
+      "natural_only": {
+        "available": 30,
+        "selected": 13.0,
+        "any5": 19.0,
+        "viewed": 15.0,
+        "view_any5": 20.0
+      },
+      "matched_menu": [
+        81,
+        80,
+        42
+      ],
+      "cold": {
+        "n": 24,
+        "logged": 24,
+        "first": 12,
+        "final": 21,
+        "fail_preferred": 3,
+        "fail_rescuable_by_native_choice": 0,
+        "failed_episodes": [
+          429,
+          430,
+          275
+        ],
+        "misordered_episodes": [
+          429,
+          430,
+          275
+        ]
+      }
+    }
+  },
+  "macro": {
+    "delta": -0.18229166666666669,
+    "ci": [
+      -0.2252159753987802,
+      -0.14163608375342296
+    ]
+  }
+}

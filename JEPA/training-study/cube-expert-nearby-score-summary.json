@@ -1,0 +1,153 @@
+{
+  "pairs": 20,
+  "target_markers_within_40mm": 6,
+  "scores": {
+    "native": {
+      "factual": {
+        "agreement": 1.0,
+        "small_marker_gap": 1.0
+      },
+      "start_only": {
+        "agreement": 0.55,
+        "small_marker_gap": 0.5833333333333334
+      },
+      "displacement": {
+        "agreement": 1.0,
+        "small_marker_gap": 1.0
+      },
+      "common_image": {
+        "agreement": 1.0,
+        "small_marker_gap": 1.0
+      },
+      "paired_assignment": {
+        "agreement": 1.0,
+        "small_marker_gap": 1.0
+      }
+    },
+    "endpoint": {
+      "factual": {
+        "agreement": 1.0,
+        "small_marker_gap": 1.0
+      },
+      "start_only": {
+        "agreement": 0.55,
+        "small_marker_gap": 0.5833333333333334
+      },
+      "displacement": {
+        "agreement": 1.0,
+        "small_marker_gap": 1.0
+      },
+      "common_image": {
+        "agreement": 1.0,
+        "small_marker_gap": 1.0
+      },
+      "paired_assignment": {
+        "agreement": 1.0,
+        "small_marker_gap": 1.0
+      }
+    },
+    "extra_endpoint": {
+      "factual": {
+        "agreement": 1.0,
+        "small_marker_gap": 1.0
+      },
+      "start_only": {
+        "agreement": 0.55,
+        "small_marker_gap": 0.5833333333333334
+      },
+      "displacement": {
+        "agreement": 1.0,
+        "small_marker_gap": 1.0
+      },
+      "common_image": {
+        "agreement": 1.0,
+        "small_marker_gap": 1.0
+      },
+      "paired_assignment": {
+        "agreement": 1.0,
+        "small_marker_gap": 1.0
+      }
+    },
+    "linear_prefix": {
+      "factual": {
+        "agreement": 1.0,
+        "small_marker_gap": 1.0
+      },
+      "start_only": {
+        "agreement": 0.55,
+        "small_marker_gap": 0.5833333333333334
+      },
+      "displacement": {
+        "agreement": 1.0,
+        "small_marker_gap": 1.0
+      },
+      "common_image": {
+        "agreement": 1.0,
+        "small_marker_gap": 1.0
+      },
+      "paired_assignment": {
+        "agreement": 1.0,
+        "small_marker_gap": 1.0
+      }
+    },
+    "real_prefix": {
+      "factual": {
+        "agreement": 1.0,
+        "small_marker_gap": 1.0
+      },
+      "start_only": {
+        "agreement": 0.55,
+        "small_marker_gap": 0.5833333333333334
+      },
+      "displacement": {
+        "agreement": 1.0,
+        "small_marker_gap": 1.0
+      },
+      "common_image": {
+        "agreement": 1.0,
+        "small_marker_gap": 1.0
+      },
+      "paired_assignment": {
+        "agreement": 1.0,
+        "small_marker_gap": 1.0
+      }
+    }
+  },
+  "effect_vs_endpoint": {
+    "factual": {
+      "pp": 0.0,
+      "ci95_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    "start_only": {
+      "pp": 0.0,
+      "ci95_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    "displacement": {
+      "pp": 0.0,
+      "ci95_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    "common_image": {
+      "pp": 0.0,
+      "ci95_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    "paired_assignment": {
+      "pp": 0.0,
+      "ci95_pp": [
+        0.0,
+        0.0
+      ]
+    }
+  }
+}

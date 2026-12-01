@@ -1,0 +1,135 @@
+{
+  "episodes": [
+    512,
+    1024
+  ],
+  "ticks": [
+    5,
+    10,
+    15,
+    20,
+    25,
+    30,
+    35,
+    40,
+    45,
+    50,
+    55,
+    60,
+    65,
+    70,
+    75,
+    80,
+    85,
+    90,
+    95,
+    100,
+    105,
+    110,
+    115,
+    120,
+    125,
+    130,
+    135,
+    140,
+    145,
+    150,
+    155,
+    160,
+    165,
+    170,
+    175
+  ],
+  "reports": {
+    "0.005": {
+      "close": 0,
+      "distinct_controls": 0,
+      "separated40": 0,
+      "separated80": 0,
+      "distinct_episode_pairs": 0,
+      "pairs_separated80": 0
+    },
+    "0.01": {
+      "close": 13,
+      "distinct_controls": 13,
+      "separated40": 6,
+      "separated80": 5,
+      "distinct_episode_pairs": 9,
+      "pairs_separated80": 4
+    },
+    "0.02": {
+      "close": 109,
+      "distinct_controls": 109,
+      "separated40": 40,
+      "separated80": 25,
+      "distinct_episode_pairs": 32,
+      "pairs_separated80": 17
+    }
+  },
+  "independent_pairs": [
+    {
+      "episodes": [
+        600,
+        691
+      ],
+      "t": 30,
+      "rows": [
+        120630,
+        138921
+      ],
+      "mismatch_mm": 5.855280920060399,
+      "cube_mm": 5.199673015698147,
+      "hand_mm": 2.5085534358562165,
+      "outcome_mm": 98.56019127555813,
+      "marker_mm": 120.82041783741285
+    },
+    {
+      "episodes": [
+        760,
+        795
+      ],
+      "t": 115,
+      "rows": [
+        152875,
+        159910
+      ],
+      "mismatch_mm": 7.78890501685649,
+      "cube_mm": 7.730107518148622,
+      "hand_mm": 7.78890501685649,
+      "outcome_mm": 84.46207027425584,
+      "marker_mm": 14.319753208000293
+    },
+    {
+      "episodes": [
+        672,
+        961
+      ],
+      "t": 30,
+      "rows": [
+        135102,
+        193191
+      ],
+      "mismatch_mm": 7.9337461904695985,
+      "cube_mm": 7.9337461904695985,
+      "hand_mm": 7.4134702307278735,
+      "outcome_mm": 506.69487237264286,
+      "marker_mm": 508.87091501678185
+    },
+    {
+      "episodes": [
+        819,
+        946
+      ],
+      "t": 110,
+      "rows": [
+        164729,
+        190256
+      ],
+      "mismatch_mm": 8.174232856389542,
+      "cube_mm": 8.174232856389542,
+      "hand_mm": 8.110542958250427,
+      "outcome_mm": 109.79920100763438,
+      "marker_mm": 15.501485591679048
+    }
+  ]
+}
